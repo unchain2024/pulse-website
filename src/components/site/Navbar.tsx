@@ -10,7 +10,7 @@ export function Navbar() {
   return (
     <header className="nav">
       <div className="wrap">
-        <Link className="logo" href={`/${locale}`} aria-label={t("pulseUnchain")}>
+        <Link className="logo pulse-logo" href={`/${locale}`} aria-label={t("pulseUnchain")}>
           <PulseMark/>
           {t("pulse")}
         </Link>

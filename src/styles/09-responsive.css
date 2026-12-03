@@ -103,3 +103,14 @@ html.g-scrolled .nav>.wrap{border:1.5px solid #b8c8d4;box-shadow:0 4px 16px #1d3
   .pill-nav > .nav-drop > summary::after,
   .nav-drop[open] > .nav-pop { transition: none; animation: none; }
 }
+
+/* One Pulse logo (2026-12-03): the header and the footer showed the name in two
+ * styles ("PULSE" in caps from the prototype's base .logo, "Pulse" at another
+ * weight and size in the footer). Both now use this lockup. The a.pulse-logo and
+ * .nav a.pulse-logo selectors outrank .logo, .nav .logo and the footer module. */
+a.pulse-logo, .nav a.pulse-logo {
+  display: inline-flex; align-items: center; gap: 9px;
+  font-family: var(--sans); font-weight: 700; font-size: 26px; line-height: 1;
+  letter-spacing: -1.2px; text-transform: none; color: #214766;
+}
+a.pulse-logo > .pulse-brand-mark, .nav a.pulse-logo > .pulse-brand-mark { width: 28px; height: 28px; }
