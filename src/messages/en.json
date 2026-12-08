@@ -1101,7 +1101,7 @@
     "privacy": {
       "block1": {
         "title": "Privacy policy",
-        "updated": "Last Updated: November 4, 2026",
+        "updated": "Last Updated: December 8, 2026",
         "intro": [
           "UNCHAIN, Inc. (“we”) handles personal information in the meeting-notes service “Pulse” (the web app, the desktop apps, our sign-in service “Pulse ID” and this website; together, the “Service”) in accordance with Japan's Act on the Protection of Personal Information (the “APPI”) and other applicable laws, as set out in this policy."
         ],
@@ -1139,7 +1139,7 @@
                   "<b>Billing information</b>: the payer's email address, plan, number of seats, and invoice and payment records. Card details are entered on the screen of our payment processor (Stripe); we never receive them",
                   "<b>Usage information</b>: actions in the web app and the desktop apps' window (pages viewed, clicks and use of input fields, with all on-screen and typed text masked), session recordings with all text masked, error details, browser, operating system and screen size, and an identifier stored in a cookie or local storage. After you sign in, this is linked to your user ID, name, email address, and your organisation's ID and name",
                   "<b>Desktop app logs</b>: records of how the app runs (counts, reasons, error codes, the connection type of audio devices). They never contain names, meeting titles, note text or the names of audio devices",
-                  "<b>Customer Data</b>: meeting audio (deleted after transcription), transcripts, live captions, notes, memos, meeting events and their participants, events, email and messages imported from services a user connects (such as Google Calendar, Gmail, Microsoft 365 and Slack), files uploaded to the library, the people, companies and facts extracted from these, and information about external people and companies gathered from public web pages before a meeting (an organisation can turn this off)",
+                  "<b>Customer Data</b>: meeting audio, transcripts, live captions, notes, memos, meeting events and their participants, events, email and messages imported from services a user connects (such as Google Calendar, Gmail, Microsoft 365 and Slack), files uploaded to the library, the people, companies and facts extracted from these, and information about external people and companies gathered from public web pages before a meeting (an organisation can turn this off)",
                   "<b>Enquiries</b>: the name, company, email address, role and message you send through this website's form or by email, and the parameters showing how you reached this website (such as utm_source)"
                 ]
               }
@@ -1272,7 +1272,7 @@
             "heading": "7. How long we keep information",
             "blocks": [
               {
-                "p": "We keep personal information for as long as its purposes require and then delete it. The main periods are:"
+                "p": "We keep personal information for as long as its purposes require. By default, Customer Data (meeting audio included) may be kept without a time limit. When an organisation's admin sets a retention period, or data is deleted, it is deleted as the table below sets out. The main periods are:"
               },
               {
                 "table": {
@@ -1283,7 +1283,7 @@
                   "rows": [
                     [
                       "Notes, transcripts, imported email and chat records",
-                      "The organisation's retention period (12 months by default; an admin can choose 6, 12, 24 or 36 months, or keep forever). Notes past the period move to the trash and are permanently deleted 30 days later; email and chat records past the period are deleted"
+                      "May be kept without a time limit. When an organisation's admin sets a retention period (6, 12, 24 or 36 months), notes past the period move to the trash and are permanently deleted 30 days later, and email and chat records past the period are deleted"
                     ],
                     [
                       "Extracted people, companies and facts",
@@ -1295,7 +1295,7 @@
                     ],
                     [
                       "Meeting audio",
-                      "Deleted right after transcription. Pieces of a failed upload are deleted within 24 hours (the desktop app keeps the original file of a recording it could not send on your computer)"
+                      "May be kept without a time limit. When an organisation's admin sets a retention period, audio past the period is deleted. The desktop app keeps the original file of a recording it could not send on your computer"
                     ],
                     [
                       "Sign-in records (Pulse ID)",
@@ -1507,8 +1507,8 @@
         "modelTraining": "Model training",
         "doNotAllowThird": "We do not allow third parties (like OpenAI or Anthropic) to use your data to train their AI models.",
         "pulseDoesNotTrain": "Pulse does not train on your data either.",
-        "noStoredRecordings": "No stored recordings",
-        "pulseDoesnTStore": "Pulse doesn't store the audio from meetings - it transcribes in real time and discards temporarily cached audio after processing. It only stores the transcript and any notes you provide from a call.",
+        "retentionYouDecide": "You decide how long data is kept",
+        "retentionDefaultBody": "By default, Pulse may keep your data, including meeting audio, transcripts and notes, without a time limit. To opt out, an admin sets your organisation's retention period (6, 12, 24 or 36 months), and data older than that is deleted automatically. You can also delete notes or your account at any time.",
         "controlWhoSeesNotes": "You control who sees your notes",
         "userControlWhoSees": "As a user, you control who sees your notes. Notes are private by default, until you choose to share them with others.",
         "canDeleteIndividualNotes": "You can delete individual notes, or request deletion of all your data at any time.",
@@ -1535,7 +1535,7 @@
         "howDoesPulseSecure": "How does Pulse secure customer data?",
         "encryptionRestTransitLeast": "Encryption at rest and in transit, least-privilege access, two-step verification, audit logs and vulnerability scanning.",
         "doesPulseWorkLocally": "Does Pulse work locally or send data to the cloud?",
-        "audioCapturedLocallySent": "Audio is captured locally and sent encrypted to the cloud only for transcription and summarization. Audio is not stored.",
+        "audioCapturedLocallySent": "Audio is captured locally and sent encrypted to the cloud for transcription and summarization.",
         "howDoesPulseManage": "How does Pulse manage security vulnerabilities?",
         "regularDependencyScanningPublic": "Regular dependency scanning and a public vulnerability disclosure policy.",
         "doesPulseConductPenetration": "Does Pulse conduct penetration testing?",
@@ -1554,7 +1554,7 @@
         "whichSubprocessorsDoUse": "Which subprocessors do you use?",
         "publishListTranscriptionAi": "We publish our transcription, AI and infrastructure providers on our <a>subprocessor list</a> and, as a rule, announce changes at least 30 days in advance.",
         "howLongDataRetained": "How long is data retained?",
-        "orgRetentionPeriod": "Data is deleted automatically after your organisation's retention period, 12 months by default. Admins can choose 6, 12, 24 or 36 months, or keep forever. Notes in the trash are permanently deleted after 30 days.",
+        "orgRetentionPeriod": "By default, data may be kept without a time limit. When an admin sets your organisation's retention period (6, 12, 24 or 36 months), data older than that is deleted automatically; the current setting is in Settings → Workspace → General. Notes in the trash are permanently deleted after 30 days.",
         "canIExportMy": "Can I export my data?",
         "exportOwnAndOrgData": "Yes. Anyone can download their own data in Settings, and admins can export all of the organisation's notes as Markdown and its data as JSON."
       },

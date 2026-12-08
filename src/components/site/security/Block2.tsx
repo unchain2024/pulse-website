@@ -43,11 +43,11 @@ export function Block2() {
               </li>
             </ul>
             <h2>
-              {t("noStoredRecordings")}
+              {t("retentionYouDecide")}
             </h2>
             <ul>
               <li>
-                {t("pulseDoesnTStore")}
+                {t("retentionDefaultBody")}
               </li>
             </ul>
             <h2>
