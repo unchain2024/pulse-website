@@ -1,0 +1,166 @@
+/* "Ontology" section (Figma 23538:140984). */
+
+:global(.hp) .section {
+  padding: 80px 0;
+  margin: 0;
+  background: var(--hp-gray-50);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.panelWrap,
+.faqWrap {
+  width: 100%;
+}
+
+/* Figma wraps the title naturally ("…behind your / work, connected."), not balanced. */
+:global(.hp) h2.title {
+  text-wrap: wrap;
+}
+
+/* Figma 23538:140989: empty Gray/100 panel, 1160 × 455, radius 12. */
+.panel {
+  width: 100%;
+  aspect-ratio: 1160 / 455;
+  border-radius: 12px;
+  background: var(--hp-gray-100);
+}
+
+/* ---------- FAQ disclosure card (23538:140990) ---------- */
+
+.faq {
+  width: 100%;
+  padding: 16px 24px;
+  border: 1px solid var(--hp-gray-200);
+  border-radius: 12px;
+  background: var(--hp-white);
+}
+
+:global(.hp) .faqHeading {
+  margin: 0;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 30px;
+  letter-spacing: 0;
+}
+
+:global(.hp) .faqToggle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: none;
+  color: var(--hp-gray-950);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.faqToggle:focus-visible {
+  outline: 2px solid var(--hp-green);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.faqIcon {
+  display: flex;
+  flex: none;
+  align-items: center;
+  padding: 10px;
+  border-radius: 100px;
+  background: var(--hp-green-50);
+}
+
+.faqIcon img {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.faqQuestion {
+  flex: 1 0 0;
+  min-width: 1px;
+  word-break: break-word;
+}
+
+.faqChevron {
+  display: block;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  transform: rotate(180deg);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faqOpen .faqChevron {
+  transform: none;
+}
+
+/* Height animation: grid row 0fr ↔ 1fr. */
+.faqPanel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faqOpen .faqPanel {
+  grid-template-rows: 1fr;
+}
+
+.faqPanelInner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.faqBody {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 16px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--hp-gray-800);
+  word-break: break-word;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.faqOpen .faqBody {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faqChevron,
+  .faqPanel,
+  .faqBody {
+    transition: none;
+  }
+}
+
+@media (max-width: 720px) {
+  :global(.hp) .section {
+    padding: 64px 0;
+  }
+
+  .inner {
+    gap: 32px;
+  }
+
+  .faq {
+    padding: 16px;
+  }
+
+  :global(.hp) .faqHeading {
+    font-size: 18px;
+    line-height: 28px;
+  }
+}

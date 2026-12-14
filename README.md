@@ -29,6 +29,9 @@ src/app/api/help/search/        full-text article search
 src/middleware.ts               next-intl locale routing
 
 src/components/site/            one folder per page, one file per section
+src/components/site/homepage/   the homepage (Figma "Website · Draft 3"): its own header and footer,
+                                CSS Modules under a `.hp` root, strings in `site.homepage.*`
+src/components/site/SiteChrome.tsx  hides the site-wide Navbar/Footer on the homepage only
 src/components/site/runtime/    the prototype's behaviour, as startable modules
 src/components/site/legal/      one renderer for the legal pages (privacy, terms, subprocessors, external-transmission)
 src/messages/{ja,en}.json       every user-visible string, key-for-key identical

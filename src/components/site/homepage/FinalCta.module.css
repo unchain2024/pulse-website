@@ -1,0 +1,210 @@
+/* Figma 23538:141556: 1440x670, light green, 56px top/bottom, 40px title-to-cards. */
+.section {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  padding: 56px 0;
+  background: #d9eee3;
+}
+
+/* Decorative circles, blobs and stripes (Figma group 23538:141557), pinned to the 1440 frame. */
+.shapes {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 50%;
+  width: 1440px;
+  height: 670px;
+  margin-left: -720px;
+  pointer-events: none;
+  user-select: none;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 508px));
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 9px 9px 25px;
+  border-radius: 16px;
+  background: var(--hp-white);
+  box-shadow: var(--hp-shadow-xs);
+}
+
+/* ---------- Media (490 x 260 at desktop, scales with the card) ---------- */
+
+.media {
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  aspect-ratio: 490 / 260;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--hp-gray-50);
+}
+
+.devices {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* One design pixel of the 490px-wide frame. */
+.scene {
+  --u: calc(100cqw / 490);
+  position: absolute;
+  inset: 0;
+}
+
+/* "Aoba Inc. / Workspace · 7 members" chip: centered on the 218px Figma frame at x=128. */
+.chip {
+  position: absolute;
+  left: calc(237 * var(--u));
+  top: calc(43 * var(--u));
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: calc(12 * var(--u));
+  min-width: calc(218 * var(--u));
+  min-height: calc(62 * var(--u));
+  padding: calc(9 * var(--u)) calc(13 * var(--u));
+  border: max(1px, calc(1 * var(--u))) solid var(--hp-gray-200);
+  border-radius: calc(10 * var(--u));
+  background: var(--hp-white);
+  white-space: nowrap;
+}
+
+.space {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: calc(36 * var(--u));
+  height: calc(36 * var(--u));
+  border-radius: calc(8 * var(--u));
+  background: #2e90fa;
+  color: var(--hp-white);
+  font-size: calc(16 * var(--u));
+  font-weight: 600;
+  line-height: 1;
+}
+
+.chipText {
+  display: flex;
+  flex-direction: column;
+  gap: calc(-2 * var(--u));
+}
+
+.chipName {
+  font-size: calc(18 * var(--u));
+  font-weight: 600;
+  line-height: calc(28 * var(--u));
+  color: var(--hp-gray-950);
+}
+
+.chipMeta {
+  display: flex;
+  align-items: center;
+  gap: calc(6 * var(--u));
+  font-size: calc(12 * var(--u));
+  line-height: calc(18 * var(--u));
+  color: var(--hp-gray-500);
+}
+
+.dot {
+  width: calc(3 * var(--u));
+  height: calc(3 * var(--u));
+  border-radius: 50%;
+  background: currentColor;
+}
+
+/* ---------- Text + button ---------- */
+
+.body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  padding-inline: 16px;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  min-height: 92px;
+}
+
+:global(.hp) .cardTitle {
+  margin: 0;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  letter-spacing: 0;
+  color: var(--hp-gray-950);
+}
+
+.cardBody {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--hp-gray-800);
+  text-wrap: pretty;
+}
+
+/* Figma uses the 16px "Available on" row here. */
+.card .avail {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.card .avail img {
+  width: 16px;
+  height: 16px;
+}
+
+@media (max-width: 960px) {
+  .cards {
+    grid-template-columns: minmax(0, 508px);
+  }
+}
+
+@media (max-width: 720px) {
+  .section {
+    padding: 48px 0;
+  }
+
+  .inner {
+    gap: 32px;
+  }
+
+  .body {
+    padding-inline: 8px;
+  }
+
+  .card .avail {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .card .avail img {
+    width: 14px;
+    height: 14px;
+  }
+}

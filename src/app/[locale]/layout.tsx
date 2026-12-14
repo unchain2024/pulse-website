@@ -8,6 +8,7 @@ import { Navbar } from "@/components/site/Navbar";
 import { Footer } from "@/components/site/Footer";
 import { ImageDialog } from "@/components/site/ImageDialog";
 import { SiteRuntime } from "@/components/site/SiteRuntime";
+import { SiteChrome } from "@/components/site/SiteChrome";
 import { UtmCapture } from "@/components/site/UtmCapture";
 import { routing } from "@/i18n/routing";
 
@@ -78,11 +79,15 @@ export default async function LocaleLayout({
         </a>
         <NextIntlClientProvider>
           <div className={`lang lang-${locale}`}>
-            <Navbar />
+            <SiteChrome>
+              <Navbar />
+            </SiteChrome>
             <main id="main-content" tabIndex={-1}>
               {children}
             </main>
-            <Footer />
+            <SiteChrome>
+              <Footer />
+            </SiteChrome>
           </div>
           <ImageDialog />
           <UtmCapture />
