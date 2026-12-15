@@ -1,15 +1,15 @@
-/* "Ontology" section (Figma 23538:140984). */
+/* "Ontology" section. */
 
 :global(.hp) .section {
   padding: 80px 0;
   margin: 0;
-  background: var(--hp-gray-50);
+  background: var(--hp-surface);
 }
 
 .inner {
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  gap: 56px;
 }
 
 .panelWrap,
@@ -17,17 +17,16 @@
   width: 100%;
 }
 
-/* Figma wraps the title naturally ("…behind your / work, connected."), not balanced. */
 :global(.hp) h2.title {
-  text-wrap: wrap;
+  text-wrap: balance;
 }
 
 /* ---------- FAQ disclosure card (23538:140990) ---------- */
 
 .faq {
   width: 100%;
-  padding: 16px 24px;
-  border: 1px solid var(--hp-gray-200);
+  padding: 10px 20px 10px 18px;
+  border: 1px solid #d9e7e1;
   border-radius: 12px;
   background: var(--hp-white);
 }
@@ -35,10 +34,10 @@
 :global(.hp) .faqHeading {
   margin: 0;
   font-family: inherit;
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 600;
-  line-height: 30px;
-  letter-spacing: 0;
+  line-height: 28px;
+  letter-spacing: -0.2px;
 }
 
 :global(.hp) .faqToggle {
@@ -50,7 +49,7 @@
   margin: 0;
   border: 0;
   background: none;
-  color: var(--hp-gray-950);
+  color: #101417;
   font: inherit;
   text-align: left;
   cursor: pointer;
@@ -66,7 +65,7 @@
   display: flex;
   flex: none;
   align-items: center;
-  padding: 10px;
+  padding: 6px;
   border-radius: 100px;
   background: var(--hp-green-50);
 }
@@ -116,11 +115,11 @@
   display: flex;
   flex-direction: column;
   gap: 16px;
-  padding-top: 16px;
+  padding: 16px 0 14px 2px;
   font-size: 16px;
   font-weight: 400;
   line-height: 24px;
-  color: var(--hp-gray-800);
+  color: #475851;
   word-break: break-word;
   opacity: 0;
   transition: opacity 0.25s ease;

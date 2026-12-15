@@ -34,13 +34,14 @@
 .logo {
   display: block;
   flex: none;
-  width: 100px;
-  height: 36.585px;
+  width: 107.6px;
+  height: 26.33px;
+  margin-right: 6px;
 }
 
 .logo img {
-  width: 100px;
-  height: 36.585px;
+  width: 107.6px;
+  height: 26.33px;
 }
 
 .nav {
@@ -60,7 +61,7 @@
 
 .navLink:hover,
 .navLink:focus-visible {
-  color: var(--hp-green);
+  color: var(--hp-ink);
 }
 
 .right {

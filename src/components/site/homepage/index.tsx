@@ -1,5 +1,3 @@
-import { Inter } from "next/font/google";
-
 import { Header } from "./Header";
 import { Hero } from "./Hero";
 import { Problems } from "./Problems";
@@ -12,11 +10,10 @@ import { Integrations } from "./Integrations";
 import { Security } from "./Security";
 import { FinalCta } from "./FinalCta";
 import { Footer } from "./Footer";
+import { inter } from "./font";
 import s from "./Homepage.module.css";
 
-const inter = Inter({ subsets: ["latin"], variable: "--hp-font-inter", display: "swap" });
-
-/** Homepage, from Figma "Website · Draft 3 / Pulse Green". */
+/** Homepage (Neuron design). */
 export function HomePage() {
   return (
     <div className={`page home-v3 on hp ${inter.variable} ${s.root}`}>

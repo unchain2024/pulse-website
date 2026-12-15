@@ -6,10 +6,10 @@ import s from "./Security.module.css";
 
 /** Figma 23538:141525 "Security & control". */
 const ITEMS = [
-  { key: "item1", icon: "user-plus" },
-  { key: "item2", icon: "shield-tick" },
-  { key: "item3", icon: "lock" },
-  { key: "item4", icon: "microphone-off" },
+  { key: "item1", icon: "private" },
+  { key: "item2", icon: "training" },
+  { key: "item3", icon: "permissions" },
+  { key: "item4", icon: "audio" },
 ] as const;
 
 export function Security() {
@@ -29,7 +29,7 @@ export function Security() {
             {ITEMS.map(({ key, icon }) => (
               <li key={key} className={s.card}>
                 <span className={s.iconWrap}>
-                  <img src={`/assets/home/security/${icon}.svg`} alt="" width={32} height={32} />
+                  <img src={`/assets/home/security/${icon}.svg`} alt="" width={64} height={64} />
                 </span>
                 <div className={s.text}>
                   <h3 className={s.cardTitle}>{t(`${key}Title`)}</h3>

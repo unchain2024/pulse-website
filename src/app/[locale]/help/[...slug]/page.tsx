@@ -34,12 +34,12 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
 
   if (slug[0] === "category") {
     const name = categories(locale)[slug[1]];
-    return { title: name ? `${name} — Pulse ${t("breadcrumbHelp")}` : t("title") };
+    return { title: name ? `${name} — Neuron ${t("breadcrumbHelp")}` : t("title") };
   }
 
   const article = getArticle(slug.join("/"), locale);
   return {
-    title: article ? `${substitute(article.title, locale)} — Pulse ${t("breadcrumbHelp")}` : t("notFound"),
+    title: article ? `${substitute(article.title, locale)} — Neuron ${t("breadcrumbHelp")}` : t("notFound"),
     description: article ? substitute(article.description, locale) : undefined,
   };
 }

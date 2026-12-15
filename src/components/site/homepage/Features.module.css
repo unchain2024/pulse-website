@@ -8,7 +8,7 @@
 .inner {
   display: flex;
   flex-direction: column;
-  gap: 52px;
+  gap: 60px;
 }
 
 /* ---------- Feature rows ---------- */
@@ -53,36 +53,46 @@
   gap: 16px;
 }
 
-.iconCircle {
+/* Illustrated icons (drawn at the circle size, transparent around the art). */
+.iconCircle,
+.moreIcon {
   display: flex;
   flex: none;
   align-items: center;
   justify-content: center;
-  width: 72px;
-  height: 72px;
+  width: 50px;
+  height: 50px;
   border-radius: 100px;
-  background: var(--hp-green-50);
+  background: #eaf5ef;
 }
 
-.iconCircle img {
-  width: 40px;
-  height: 40px;
+.iconCircle img,
+.moreIcon img {
+  width: 100%;
+  height: 100%;
+}
+
+.moreIcon {
+  width: 67px;
+  height: 67px;
 }
 
 :global(.hp) .label {
   margin: 0;
   color: var(--hp-gray-950);
   font-size: 14px;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 20px;
 }
 
 :global(.hp) .rowTitle {
+  --hp-heading-weight: 500;
   margin: 0;
-  color: var(--hp-gray-950);
-  font-size: 24px;
-  line-height: 32px;
-  letter-spacing: 0;
+  color: var(--hp-ink);
+  font-size: 26px;
+  line-height: 28px;
+  letter-spacing: -0.52px;
+  text-wrap: wrap;
 }
 
 :global(.lang-ja) :global(.hp) .rowTitle {
@@ -136,15 +146,17 @@
 .more {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 14px;
+  margin-top: -2px;
 }
 
 :global(.hp) .moreTitle {
+  --hp-heading-weight: 500;
   margin: 0;
-  color: var(--hp-gray-950);
-  font-size: 24px;
+  color: var(--hp-ink);
+  font-size: 26px;
   line-height: 32px;
-  letter-spacing: 0;
+  letter-spacing: -0.52px;
   text-align: center;
 }
 
@@ -162,9 +174,8 @@
   flex-direction: column;
   align-items: center;
   gap: 24px;
-  min-height: 234px;
-  padding: 32px 24px;
-  border: 1px solid var(--hp-gray-200);
+  padding: 32px 24px 24px;
+  border: 1px solid var(--hp-border-cool);
   border-radius: 12px;
   background: var(--hp-white);
   text-align: center;
@@ -177,7 +188,7 @@
 }
 
 .moreCardTitle {
-  color: var(--hp-gray-950);
+  color: var(--hp-ink);
   font-size: 18px;
   font-weight: 600;
   line-height: 28px;
@@ -202,9 +213,6 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .moreCard {
-    min-height: 0;
-  }
 }
 
 @media (max-width: 960px) {
@@ -237,19 +245,14 @@
     gap: 12px;
   }
 
-  .iconCircle {
-    width: 56px;
-    height: 56px;
-  }
-
-  .iconCircle img {
-    width: 32px;
-    height: 32px;
-  }
-
   :global(.hp) .rowTitle {
     font-size: 22px;
     line-height: 30px;
+  }
+
+  .moreIcon {
+    width: 56px;
+    height: 56px;
   }
 
   .moreGrid {

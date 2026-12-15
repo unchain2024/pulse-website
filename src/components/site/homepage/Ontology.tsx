@@ -6,7 +6,7 @@ import { Reveal } from "./Reveal";
 import { Container, SectionHeading, richTags } from "./ui";
 import s from "./Ontology.module.css";
 
-/** "Ontology" section (Figma 23538:140984). */
+/** "Ontology" section. */
 export function Ontology() {
   const t = useTranslations("site.homepage.ontology");
 
@@ -18,7 +18,7 @@ export function Ontology() {
             eyebrow={t("eyebrow")}
             title={<span id="ontology-title">{t.rich("title", richTags)}</span>}
             subtitle={t.rich("subtitle", richTags)}
-            maxWidth={700}
+            maxWidth={1100}
             titleClassName={s.title}
           />
         </Reveal>

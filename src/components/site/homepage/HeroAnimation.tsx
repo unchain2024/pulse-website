@@ -30,6 +30,10 @@ import s from "./HeroAnimation.module.css";
  * `data-step`; this component only advances the step on a timer. The timer pauses offscreen and in
  * hidden tabs. With prefers-reduced-motion the window shows step 4 statically.
  * `?heroStep=N` (0-7) freezes the animation on one step, for screenshots and QA.
+ *
+ * The two call tiles are looping videos (CALL_FEEDS) with the stills as posters, so the stills show
+ * while a video is missing or loading. They play only while the call widget is on screen and the
+ * animation is running (never with reduced motion or a frozen step).
  */
 
 const STEP_MS = [700, 2800, 1700, 2600, 2900, 1900, 2100, 4800];
@@ -70,6 +74,15 @@ function Img({ src, size, className }: { src: string; size: number; className?: 
 }
 
 const A = "/assets/home/hero-animation";
+const AV = "/assets/home/avatars";
+
+/** Speaker photo per transcript line. */
+const LINE_AVATARS = [`${AV}/ken-sato.webp`, `${AV}/suzuki.webp`, `${AV}/ken-sato.webp`, `${AV}/ken-sato.webp`];
+
+const CALL_FEEDS = [
+  { video: `${A}/Neuron-Call-Top-10s.mp4`, poster: "/assets/home/call-person-1.webp" },
+  { video: `${A}/Neuron-Call-Bottom-10s.mp4`, poster: "/assets/home/call-person-2.webp" },
+];
 
 export function HeroAnimation() {
   const t = useTranslations("site.homepage.heroAnimation");
@@ -78,6 +91,7 @@ export function HeroAnimation() {
   const rootRef = useRef<HTMLDivElement>(null);
   const stageRef = useRef<HTMLDivElement>(null);
   const measureRef = useRef<HTMLSpanElement>(null);
+  const videoRefs = useRef<Array<HTMLVideoElement | null>>([]);
 
   const [step, setStep] = useState(0);
   const [frozen, setFrozen] = useState(false);
@@ -187,6 +201,16 @@ export function HeroAnimation() {
     return () => anims.forEach((a) => a.cancel());
   }, [step, frozen]);
 
+  // Call videos: play while the widget is visible (steps 0-2) and the animation runs.
+  const videosOn = playing && step < 3;
+  useEffect(() => {
+    videoRefs.current.forEach((v) => {
+      if (!v) return;
+      if (videosOn) v.play().catch(() => {});
+      else v.pause();
+    });
+  }, [videosOn]);
+
   const flags = AT.filter((_, i) => step >= i + 1);
   const tabVars = tabW ? vars({ "--hpa-tab-t": `${tabW.t}px`, "--hpa-tab-a": `${tabW.a}px` }) : undefined;
 
@@ -202,12 +226,6 @@ export function HeroAnimation() {
       <div ref={stageRef} className={s.stage} aria-hidden="true">
         {/* ---------- App window ---------- */}
         <div className={s.window}>
-          <div className={s.nav}>
-            <span className={s.dot} style={{ background: "#ff5c60" }} />
-            <span className={s.dot} style={{ background: "#fac800" }} />
-            <span className={s.dot} style={{ background: "#35c759" }} />
-          </div>
-
           <div className={s.main}>
             <div className={s.meetingHead}>
               <p className={s.meetingTitle}>{t("meetingTitle")}</p>
@@ -255,7 +273,7 @@ export function HeroAnimation() {
                         <span className={s.time}>{t(`line${n}Time`)}</span>
                         <div className={s.bubble}>
                           <div className={s.speaker}>
-                            <span className={s.avatar}>{t(`line${n}Initial`)}</span>
+                            <Img src={LINE_AVATARS[i]} size={22} className={s.avatar} />
                             <span className={s.speakerName}>{t(`line${n}Speaker`)}</span>
                           </div>
                           <p className={s.lineText}>{t(`line${n}Text`)}</p>
@@ -347,7 +365,7 @@ export function HeroAnimation() {
                             )}
                           </span>
                           <span className={s.userBadge}>
-                            <Img src={`${A}/user.svg`} size={12.196} />
+                            <Img src={`${AV}/suzuki.webp`} size={12} className={s.userAvatar} />
                             <span>{t("assignee")}</span>
                           </span>
                           <span className={s.statusBadge}>{t("needsApproval")}</span>
@@ -452,14 +470,27 @@ export function HeroAnimation() {
         {/* Video call widget (steps 0-2) */}
         <div className={s.call}>
           <div className={s.callFeeds}>
-            <div className={s.feed}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/assets/home/call-person-1.webp" alt="" width={107} height={129} style={{ top: "-14.93%" }} />
-            </div>
-            <div className={s.feed}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/assets/home/call-person-2.webp" alt="" width={107} height={129} style={{ top: "-18.1%" }} />
-            </div>
+            {CALL_FEEDS.map((f, i) => (
+              <div key={f.video} className={s.feed}>
+                <video
+                  ref={(el) => {
+                    videoRefs.current[i] = el;
+                  }}
+                  className={s.feedVideo}
+                  style={vars({ "--hpa-feed-y": i === 0 ? "22%" : "26.6%" })}
+                  poster={f.poster}
+                  muted
+                  loop
+                  playsInline
+                  preload="metadata"
+                  aria-hidden="true"
+                  tabIndex={-1}
+                  disablePictureInPicture
+                >
+                  <source src={f.video} type="video/mp4" />
+                </video>
+              </div>
+            ))}
           </div>
           <div className={s.callControls}>
             <span className={s.callBtn}>

@@ -55,12 +55,15 @@ export function Header() {
     return () => document.removeEventListener("keydown", onKey);
   }, [menuOpen]);
 
+  // Section anchors: in-page on the homepage, back to the homepage from other pages (use cases).
+  const isHome = rest === "" || rest === "/";
+  const section = (id: string) => (isHome ? `#${id}` : `/${locale}#${id}`);
   const links = [
-    { key: "features", href: "#features" },
-    { key: "ontology", href: "#ontology" },
-    { key: "whyChooseUs", href: "#why-pulse" },
+    { key: "features", href: section("features") },
+    { key: "ontology", href: section("ontology") },
+    { key: "whyChooseUs", href: section("why-pulse") },
     { key: "pricing", href: `/${locale}/pricing` },
-    { key: "security", href: "#security" },
+    { key: "security", href: section("security") },
   ] as const;
 
   const languages = [
@@ -73,7 +76,7 @@ export function Header() {
       <div className={s.bar}>
         <div className={s.left}>
           <Link className={s.logo} href={`/${locale}`} aria-label={t("home")}>
-            <img src="/assets/pulse-lockup.svg" alt="" width={100} height={36.585} />
+            <img src="/assets/neuron-logo.svg" alt="" width={108} height={26} />
           </Link>
           <nav className={s.nav} aria-label={t("mainNavigation")}>
             {links.map((link) =>

@@ -5,9 +5,9 @@ import { useId, useState } from "react";
 import { cx } from "./ui";
 import s from "./Ontology.module.css";
 
-/** "How does Pulse make these connections?" disclosure card (Figma 23538:140990), open by default. */
+/** "How does Neuron make these connections?" disclosure card, closed by default. */
 export function OntologyFaq({ question, answers }: { question: string; answers: string[] }) {
-  const [open, setOpen] = useState(true);
+  const [open, setOpen] = useState(false);
   const id = useId();
   const panelId = `${id}-panel`;
 

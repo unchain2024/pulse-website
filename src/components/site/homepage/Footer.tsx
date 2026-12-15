@@ -6,7 +6,7 @@ import s from "./Footer.module.css";
 
 type Column = { heading: string; links: Array<{ key: string; href: string }> };
 
-/** Figma 23538:141922 (component 23538:141937): logo + tagline, four link columns, copyright + social. */
+/** Site footer: logo + tagline, four link columns, copyright + social. */
 export function Footer() {
   const t = useTranslations("site.homepage.footer");
   const locale = useLocale();
@@ -17,10 +17,10 @@ export function Footer() {
       heading: "product",
       links: [
         { key: "download", href: p("download") },
-        { key: "meetingBriefs", href: "#features" },
-        { key: "recording", href: "#features" },
-        { key: "approvalActions", href: "#features" },
-        { key: "askPulse", href: "#features" },
+        { key: "meetingBriefs", href: `/${locale}#features` },
+        { key: "recording", href: `/${locale}#features` },
+        { key: "approvalActions", href: `/${locale}#features` },
+        { key: "askPulse", href: `/${locale}#features` },
         { key: "integrations", href: p("integrations") },
       ],
     },
@@ -59,7 +59,7 @@ export function Footer() {
         <div className={s.top}>
           <div className={s.brand}>
             <Link href={p("")} className={s.logo} aria-label={t("homeLabel")}>
-              <img src="/assets/pulse-lockup.svg" alt="" width={100} height={36.585} />
+              <img src="/assets/neuron-logo.svg" alt="" width={108} height={26} />
             </Link>
             <p className={s.tagline}>{t("tagline")}</p>
           </div>

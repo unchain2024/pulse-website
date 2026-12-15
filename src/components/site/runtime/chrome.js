@@ -1,6 +1,6 @@
 /* Site chrome: the nav dropdowns, the mobile burger and the request form.
  *
- * Ported from the Pulse single-file prototype. The form still composes a mailto:
+ * Ported from the Neuron single-file prototype. The form still composes a mailto:
  * draft rather than posting anywhere, exactly as the prototype did.
  */
 
@@ -59,8 +59,8 @@ export function init() {
 
       const isEn = document.documentElement.lang === "en";
       let body = isEn
-        ? "Hello, I would like to learn more about Pulse.\n\n"
-        : "お世話になっております。Pulseについて申し込みを希望します。\n\n";
+        ? "Hello, I would like to learn more about Neuron.\n\n"
+        : "お世話になっております。Neuronについて申し込みを希望します。\n\n";
 
       for (const field of form.querySelectorAll("input,select,textarea")) {
         if (!field.name) continue;
@@ -69,7 +69,7 @@ export function init() {
       }
 
       const onDemoPage = !!form.closest('[data-page="demo"]');
-      const subject = onDemoPage ? "Pulse デモのご相談" : "Pulse ベータ利用の申し込み";
+      const subject = onDemoPage ? "Neuron デモのご相談" : "Neuron ベータ利用の申し込み";
       const mail =
         "mailto:" + CONTACT_EMAIL +
         "?subject=" + encodeURIComponent(subject) +

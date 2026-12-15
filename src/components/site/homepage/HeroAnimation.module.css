@@ -61,21 +61,6 @@
     0 11.966px 26.325px 0 #0000001a;
 }
 
-.nav {
-  flex: none;
-  display: flex;
-  align-items: center;
-  gap: 5.141px;
-  padding: 10px;
-}
-
-.dot {
-  width: 7.997px;
-  height: 7.997px;
-  border-radius: 50%;
-  border: 0.286px solid #00000073;
-}
-
 .main {
   flex: 1 1 0;
   min-height: 0;
@@ -83,7 +68,8 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 8px;
-  padding: 4px 10px 10px;
+  /* No title bar (the design's traffic-light dots are left out): the title sits at the top padding. */
+  padding: 10px;
   transition: opacity 0.5s ease 0.1s;
 }
 
@@ -243,9 +229,10 @@
   overflow: clip;
 }
 
+/* Step 6: the notes and actions fade back while the entities float out as chips. */
 .at6 .panel {
-  filter: blur(5px);
-  transition: filter 0.6s ease;
+  opacity: 0.7;
+  transition: opacity 0.6s ease;
 }
 
 .left {
@@ -339,16 +326,11 @@
 
 .avatar {
   flex: none;
-  display: grid;
-  place-items: center;
-  width: 21.703px;
-  height: 21.703px;
+  width: 22px;
+  height: 22px;
   border-radius: 50%;
+  object-fit: cover;
   background: #f3e9e1;
-  font-size: 9.617px;
-  line-height: 14.425px;
-  font-weight: 600;
-  color: #73555a;
 }
 
 .speakerName,
@@ -498,7 +480,13 @@
   white-space: nowrap;
 }
 
-/* Sections that grow in (0fr -> 1fr) */
+/* Second "Agreed" bullet follows the first without the note gap. */
+.noteAgreed > .collapse {
+  margin-top: -4px;
+}
+
+/* Sections that grow in (0fr -> 1fr). Spacing lives inside the clipped content (not as padding on
+ * .collapseInner), so a collapsed section takes no height. */
 .collapse {
   display: grid;
   grid-template-rows: 0fr;
@@ -517,13 +505,13 @@
   gap: 4px;
 }
 
-.collapseNext .collapseInner,
-.collapseOpen .collapseInner {
+.collapseNext .note,
+.collapseOpen .note {
   padding-top: 12px;
 }
 
-.collapseAnalysis .collapseInner {
-  padding-top: 6px;
+.collapseAnalysis .analysis {
+  margin-top: 6px;
 }
 
 .at4 .collapse {
@@ -643,6 +631,17 @@
 
 .at5 .ent[data-ent="tanaka"] {
   transition-delay: 1s;
+}
+
+/* Step 6: the highlights have lifted out into the chips. */
+.at6 .ent {
+  padding: 0;
+  background-size: 0% 100%;
+  color: inherit;
+  transition:
+    padding 0.3s ease 0.15s,
+    background-size 0.3s ease 0.15s,
+    color 0.3s ease 0.15s;
 }
 
 /* ------------------------------------------------------------------ actions panel */
@@ -766,11 +765,19 @@
 }
 
 .userBadge {
-  gap: 1.524px;
+  gap: 3px;
   padding: 1.524px 6.098px 1.524px 4.573px;
   background: #fcfaf8;
   border: 0.762px solid #e6dbd5;
   color: #583840;
+}
+
+.userAvatar {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .statusBadge {
@@ -808,7 +815,7 @@
 .chip {
   position: absolute;
   z-index: 3;
-  top: 288.7px;
+  top: 266.7px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -836,13 +843,13 @@
 
 .chipNs {
   left: 175px;
-  top: 390.6px;
+  top: 368.6px;
   background: #08745b;
 }
 
 .chipTanaka {
   right: 175px;
-  top: 390.6px;
+  top: 368.6px;
   background: #17b26a;
 }
 
@@ -935,12 +942,17 @@
   overflow: hidden;
 }
 
-.feed img {
+/* Same crop as the original stills: cover, focused a little above centre (also applies to the poster). */
+.feedVideo {
   position: absolute;
-  left: 0;
+  inset: 0;
+  display: block;
   width: 100%;
-  height: 167.94%;
+  height: 100%;
   object-fit: cover;
+  object-position: 50% var(--hpa-feed-y, 22%);
+  background: #2a2023;
+  pointer-events: none;
 }
 
 .callControls {
@@ -966,7 +978,9 @@
 /* ------------------------------------------------------------------ relationship graph (step 7) */
 
 .graph {
-  /* Positioned so its coordinates are stage coordinates (window padding box = stage 56,58). */
+  /* Positioned so its coordinates are stage coordinates (window padding box = stage 56,58). The
+   * header and board sit 22px higher than the Figma frame (no title bar); the board is 22px taller
+   * and its contents move up by half of that. */
   position: absolute;
   left: -56px;
   top: -58px;
@@ -996,7 +1010,7 @@
 
 .company {
   left: 66px;
-  top: 93px;
+  top: 71px;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -1050,12 +1064,18 @@
 
 .board {
   left: 66px;
-  top: 149px;
+  top: 127px;
   width: 519px;
-  height: 398px;
+  height: 420px;
   background: #f9f5f2;
   border: 1px solid #e6dbd5;
   border-radius: 8px;
+}
+
+.group,
+.node,
+.links {
+  margin-top: -11px;
 }
 
 .group {
@@ -1084,6 +1104,7 @@
 
 .links {
   position: absolute;
+  z-index: 1; /* knots sit on the node edges, above the cards */
   left: 0;
   top: 0;
   overflow: visible;

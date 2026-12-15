@@ -1,13 +1,13 @@
 {
   "meta": {
-    "title": "Pulse — 議事録から始まるコンテキストAIエージェント",
-    "description": "Pulseは、議事録から始まるコンテキストAIエージェント。会話・社内情報・判断の背景をつなぎ、会議の準備から次のアクションまで支えます。"
+    "title": "Neuron — 議事録から始まるコンテキストAIエージェント",
+    "description": "Neuronは、議事録から始まるコンテキストAIエージェント。会話・社内情報・判断の背景をつなぎ、会議の準備から次のアクションまで支えます。"
   },
   "site": {
     "careers": {
       "block2": {
         "buildToolsHelpHumans": "人が<em>考える</em>力を高める<br></br>ツールをつくる",
-        "reBuildingCategoryDefining": "私たちは、東京でカテゴリーを定義するプロダクトを作っています。Pulseは日々、営業・CS・経営の現場で使われています。下の言葉に少しでも心が動いたら、連絡してください。"
+        "reBuildingCategoryDefining": "私たちは、東京でカテゴリーを定義するプロダクトを作っています。Neuronは日々、営業・CS・経営の現場で使われています。下の言葉に少しでも心が動いたら、連絡してください。"
       },
       "block3": {
         "makeDentUniverse": "私たちの一撃を、世界に",
@@ -15,7 +15,7 @@
         "reHumansBuildingHumans": "人間が、人間のために作る",
         "buildingGreatProductRare": "良いプロダクトを作るのは難しい。それには、作る人の側に多くの配慮、愛、努力が必要です。私たちは互いを気にかけ、より良くし合う人間の集まりです。",
         "designedTokyoBuiltJapanese": "東京で設計し、日本の業務のために",
-        "japaneseMeetingsJapaneseBusiness": "日本語の会議、日本の業務ツール、日本の同意の取り方。Pulseは最初から日本の現場のために作られています。",
+        "japaneseMeetingsJapaneseBusiness": "日本語の会議、日本の業務ツール、日本の同意の取り方。Neuronは最初から日本の現場のために作られています。",
         "design": "デザイン",
         "pd": "PD",
         "productDesignerTokyo": "<b>プロダクトデザイナー</b><small>東京</small>",
@@ -66,8 +66,8 @@
     },
     "customers": {
       "block1": {
-        "pulseTeam": "PULSE FOR YOUR TEAM",
-        "everyConversationHasNext": "会話のある仕事に、Pulseを。",
+        "pulseTeam": "NEURON FOR YOUR TEAM",
+        "everyConversationHasNext": "会話のある仕事に、Neuronを。",
         "sales": "営業",
         "meetingPrepCrmUpdates": "商談の準備から、CRM更新とフォローアップまで。",
         "customerSuccess": "カスタマーサクセス",
@@ -84,9 +84,9 @@
     },
     "enterprise": {
       "heroL": {
-        "pulseEnterprise": "エンタープライズ向け Pulse",
+        "pulseEnterprise": "エンタープライズ向け Neuron",
         "turnMeetingNotesInto": "会議ノートを、<br></br>会社の知識に変える",
-        "pulseCapturesWhatMatters": "Pulseは会議の重要な内容を記録し、チームのアプリとAIツールにつなぎ、全員が同じ文脈で働けるようにします。すべての会議形式とプラットフォームで動き、ITの負荷を減らすセキュリティとガバナンスを備えています。",
+        "pulseCapturesWhatMatters": "Neuronは会議の重要な内容を記録し、チームのアプリとAIツールにつなぎ、全員が同じ文脈で働けるようにします。すべての会議形式とプラットフォームで動き、ITの負荷を減らすセキュリティとガバナンスを備えています。",
         "talkSales": "営業に相談"
       },
       "block2": {
@@ -95,8 +95,8 @@
         "transcriptRedactionDeletionAvailable": "文字起こしの編集と削除に対応",
         "conversationDataNeverUsed": "会話データはAIモデルの学習に使いません",
         "chooseWhereDataGoes": "データの送信先（MCP、API、連携）を選択可能",
-        "notifyOthersWhenPulse": "Pulseがノートを取っていることを通知",
-        "automaticNotificationsWhenPulse": "Pulseの利用を自動で通知",
+        "notifyOthersWhenPulse": "Neuronがノートを取っていることを通知",
+        "automaticNotificationsWhenPulse": "Neuronの利用を自動で通知",
         "adminsCanTurnNotifications": "管理者がワークスペース全体の通知を有効化",
         "soc2TypeIi": "<span><i></i>SOC 2 Type II</span><span><i></i>ISMS</span><span><i></i>GDPR</span><span><i></i>個人情報保護法</span>",
         "reAboutDetails": "細部にこそ、<br></br>こだわる",
@@ -110,11 +110,11 @@
         "donTJustFeed": "文字起こしをAIに流すだけではありません。意図、トーン、強調を捕まえるための独自の基盤を作りました。",
         "zoomMeetT": "<i>zoom</i><i>Meet</i><i>T</i>",
         "builtWhereverConversationHappens": "会話が起きる場所のために",
-        "whetherSZoomTeams": "Zoom、Teams、Meet、対面、電話、Slackハドル。どこでもPulseがノートを取れます。"
+        "whetherSZoomTeams": "Zoom、Teams、Meet、対面、電話、Slackハドル。どこでもNeuronがノートを取れます。"
       },
       "block3": {
         "transparencySecurityAdminControls": "透明性、<br></br>セキュリティ、<br></br>管理者機能",
-        "mostImportantConversationsHappen": "最も重要な会話は会議で起こります。その情報を安全に保つことが重要です。Pulseはすべての企業の基準を満たし、参加者に知らせ、管理者がデータの扱いを制御できる仕組みを組み込んでいます。",
+        "mostImportantConversationsHappen": "最も重要な会話は会議で起こります。その情報を安全に保つことが重要です。Neuronはすべての企業の基準を満たし、参加者に知らせ、管理者がデータの扱いを制御できる仕組みを組み込んでいます。",
         "orgWideControls": "組織全体の管理",
         "controlSharingIntegrationsRetention": "共有・連携・保持期間をワークスペース単位で制御。",
         "ssoScim": "SSO · SCIM",
@@ -123,7 +123,7 @@
         "prepBriefJotLine": "ブリーフで準備し、会議中は一言のメモで、終了後はアクションとフォローが用意されています。導入後の定着がはやいのは、覚えることが少ないからです。",
         "seeNotepad": "ノートパッドを見る",
         "goodToolsSpreadPerson": "良いツールは、<br></br>人から人へ広がる",
-        "pulseSpreadsBottomUp": "Pulseはボトムアップで広がります。ひとりが使い始め、共有されたノートを見た同僚が使い始める。IT部門は管理者機能で、この広がりを安全な範囲に保てます。"
+        "pulseSpreadsBottomUp": "Neuronはボトムアップで広がります。ひとりが使い始め、共有されたノートを見た同僚が使い始める。IT部門は管理者機能で、この広がりを安全な範囲に保てます。"
       },
       "block4": {
         "questionsAnswers": "質問と回答",
@@ -171,11 +171,11 @@
       "unchain2": "UNCHAIN株式会社",
       "unchain3": "UNCHAIN",
       "unchainInc2026": "© UNCHAIN株式会社 2026",
-      "pulse": "Pulse",
+      "pulse": "Neuron",
       "tagline": "議事録から始まるコンテキストAIエージェント。"
     },
     "help": {
-      "breadcrumb": "Pulse / ヘルプセンター",
+      "breadcrumb": "Neuron / ヘルプセンター",
       "articleList": "記事一覧",
       "darkMode": "ダーク表示",
       "lightMode": "ライト表示",
@@ -189,7 +189,7 @@
       "toHelpCentre": "ヘルプセンターへ →",
       "breadcrumbHelp": "ヘルプ",
       "lastUpdated": "最終更新：",
-      "eyebrow": "PULSE HELP CENTER",
+      "eyebrow": "NEURON HELP CENTER",
       "homeTitle": "どんなことをお探しですか？",
       "homeLead": "はじめての設定も、いつもの使い方も。",
       "searchLabel": "ヘルプ記事を検索",
@@ -202,11 +202,11 @@
       "articleCount": "件の記事 ↗",
       "backToHelp": "← ヘルプセンター",
       "searchHomeLink": "検索・ヘルプホーム　⌕",
-      "title": "ヘルプセンター — Pulse"
+      "title": "ヘルプセンター — Neuron"
     },
     "home": {
       "gOpening": {
-        "betaPulseTakesNext": "<span>BETA</span>会議の前後を進める、Pulse <span2>→</span2>",
+        "betaPulseTakesNext": "<span>BETA</span>会議の前後を進める、Neuron <span2>→</span2>",
         "meetingPrepNotesFollow": "議事録から始まる<br></br>コンテキスト<br></br>AIエージェント",
         "aiNotepadConnectsConversations": "会話と社内情報から、仕事の背景を理解。<br></br>ブリーフ、議事録、次のアクションまで。",
         "getStartedFreeSee": "<a>無料で始める <span>→</span></a>",
@@ -230,7 +230,7 @@
         "myNotes": "自分のメモ",
         "enhanced": "整理したノート",
         "sampleVideoCall": "会議のデモ",
-        "stayConversationPulse": "<span><i></i><i></i><i></i><i></i><i></i></span><span2>会話に集中</span2><small>Pulse</small>",
+        "stayConversationPulse": "<span><i></i><i></i><i></i><i></i><i></i></span><span2>会話に集中</span2><small>Neuron</small>",
         "participantPresentation": "プレゼンテーションの参加者A",
         "participantBPresentation": "プレゼンテーションの参加者B",
         "toggleDemoMicrophone": "デモのマイクを切り替える",
@@ -267,7 +267,7 @@
         "builtAroundWork": "いつもの働き方に",
         "whereverMeetHoweverWork": "会話がある場所で、<br></br>いつものように。",
         "text": "01",
-        "captureWithoutMeetingBot": "<strong>ボットを招待せず、記録。</strong><span>会議に参加するのは人だけ。説明と同意を確認したうえで、端末の音声をPulseが記録します。</span>",
+        "captureWithoutMeetingBot": "<strong>ボットを招待せず、記録。</strong><span>会議に参加するのは人だけ。説明と同意を確認したうえで、端末の音声をNeuronが記録します。</span>",
         "text2": "02",
         "useUsualMeetingApp": "<strong>いつもの会議アプリで。</strong><span>Zoom、Google Meet、Microsoft Teams。端末の音声から記録するので、会議アプリを切り替えても同じノートパッドを使えます。</span>",
         "text3": "03",
@@ -280,7 +280,7 @@
         "salesTeamSync2": "<span>営業チーム定例</span><b>参加者 2名</b>",
         "participantPresentation": "プレゼンテーションの参加者A",
         "participantBPresentation": "プレゼンテーションの参加者B",
-        "pulseNotepad": "Pulse Notepad",
+        "pulseNotepad": "Neuron Notepad",
         "salesTeamSync": "営業チーム定例",
         "reviewPilotConditionsNext": "・試用条件を来週までに確認<br></br>・次回は導入の担当者も参加",
         "transcribingDeviceAudio": "<span><i></i><i></i><i></i><i></i><i></i></span><span2>端末の音声を文字起こし中</span2>",
@@ -289,7 +289,7 @@
         "googleMeet": "Google Meet",
         "microsoftTeams": "Microsoft Teams",
         "text6": "<i></i><i></i><i></i>",
-        "pulseZoomConversationsSame": "<span><i></i><i></i><i></i><i></i><i></i></span><strong>Pulse</strong><span2>Zoomの会話を、同じノートへ。</span2>",
+        "pulseZoomConversationsSame": "<span><i></i><i></i><i></i><i></i><i></i></span><strong>Neuron</strong><span2>Zoomの会話を、同じノートへ。</span2>",
         "whoCanAccessNote": "共有範囲",
         "onlyMe": "自分のみ",
         "chooseWhatShare": "共有する内容を選ぶ",
@@ -306,11 +306,11 @@
         "th": "TH",
         "kt": "KT",
         "re2": "RE",
-        "pulse": "<b>Pulse</b><span><i></i><i></i><i></i><i></i><i></i></span>",
+        "pulse": "<b>Neuron</b><span><i></i><i></i><i></i><i></i><i></i></span>",
         "captureComputerMicrophoneMeeting": "<strong>PCのマイクから記録</strong><span>会議室での打ち合わせ</span>",
         "personInterviewNotes": "対面ヒアリング / メモ",
         "reviewImplementationRequirementsDiscuss": "導入の条件を確認。<br></br>営業20名を対象に、試用の進め方を相談。",
-        "pulseTodaySMeetings": "<span>Pulse</span><span>今日の会議</span><span>09:58</span>",
+        "pulseTodaySMeetings": "<span>Neuron</span><span>今日の会議</span><span>09:58</span>",
         "text7": "10:00",
         "startingSoon": "まもなく開始",
         "hokuseiTradingDiscovery2": "北星商事との導入相談",
@@ -318,7 +318,7 @@
         "briefReady": "ブリーフの準備完了",
         "text8": "<i></i><i></i><i></i><i></i><i></i>",
         "meetingDetected": "会議を検知しました",
-        "pulseStartedRecordingDevice": "Pulseが端末で記録を始めました。",
+        "pulseStartedRecordingDevice": "Neuronが端末で記録を始めました。",
         "recording0008": "記録中 · 00:08",
         "stopDemoRecording": "デモの記録を停止",
         "interactiveSampleNoReal": "操作できるサンプルです。実際の音声は記録しません。",
@@ -333,14 +333,14 @@
         "howContextLayerWorks": "文脈をつくる技術を見る ↗"
       },
       "pulseAiHandoff": {
-        "pulseMcp": "Pulse × MCP",
+        "pulseMcp": "Neuron × MCP",
         "connectContextAiThrough": "蓄積した文脈を、<br></br>MCPでAIへ。",
         "makeConnectedMeetingsDocuments": "会議・資料・判断のつながりを、普段使うAIから参照。過去の合意や未確認事項を含む文脈を引き継ぎます。",
         "exploreIntegrationsTechnology": "連携とテクノロジーを見る ↗",
         "claude": "Claude",
         "chatgpt": "ChatGPT",
         "cursor": "Cursor",
-        "pulseMeetingContext": "<span>Pulse</span><span>会議の文脈 ↗</span>",
+        "pulseMeetingContext": "<span>Neuron</span><span>会議の文脈 ↗</span>",
         "helpPrepareNextProposal": "北星商事への次の提案を、整理して。",
         "contextCarryForward": "AIに引き継ぐ前提",
         "hokuseiPilotEvaluation": "北星商事 / 導入検討",
@@ -353,7 +353,7 @@
         "diagramAi": "いつものAI",
         "diagramRequest": "文脈を参照",
         "diagramResponse": "根拠とともに回答",
-        "diagramLayer": "Pulse コンテキストレイヤー",
+        "diagramLayer": "Neuron コンテキストレイヤー",
         "diagramMeaning": "意味をそろえる",
         "diagramRelations": "関係・理由をつなぐ",
         "diagramSources": "出典を残す",
@@ -368,8 +368,8 @@
         "firstTimeSetupConnect": "<a>初期セットアップガイド <span>↗</span></a><a2>カレンダーを連携する <span>↗</span></a2><a3>録音と同意について <span>↗</span></a3>"
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Pulseを試してみる。",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Neuronを試してみる。",
         "startFreeTrialBook": "<a>無料トライアルを申し込む</a>"
       },
       "capabilityViews": {
@@ -380,7 +380,7 @@
         "sub0": "9月25日 · 13:00 · 非公開",
         "eyebrow1": "いつもの会議アプリ",
         "title1": "会議の場所は、そのまま。",
-        "sub1": "どのアプリでも、ノートはPulseに。",
+        "sub1": "どのアプリでも、ノートはNeuronに。",
         "eyebrow2": "共有とアクセス",
         "title2": "共有する内容を選ぶ",
         "sub2": "北星商事との打ち合わせ",
@@ -510,7 +510,7 @@
         "bot": "記録ボット",
         "person": "参加者",
         "noBot": "ボットの参加は不要",
-        "local": "Pulseが端末で記録",
+        "local": "Neuronが端末で記録",
         "appTitle": "会議の場所を、変えない。",
         "appNote": "いつもの会議アプリから、ひとつのノートへ。",
         "privateTitle": "知識は自分に。文脈は、選んだ相手へ。",
@@ -530,8 +530,8 @@
         "quoteC": "条件の資料を用意します。",
         "quoteD": "金曜までに共有しましょう。",
         "toolsTitle": "仕事の情報が、ひとつにつながる。",
-        "toolsNote": "CRM、メール、チャット、資料。いつものツールをPulseの文脈に。",
-        "context": "Pulse の文脈",
+        "toolsNote": "CRM、メール、チャット、資料。いつものツールをNeuronの文脈に。",
+        "context": "Neuron の文脈",
         "toolsFoot": "会議の準備 → 会話の理解 → 次の対応",
         "scroll": "スクロールで次のシーンへ",
         "sample": "機能を説明するイラスト"
@@ -629,7 +629,7 @@
         "friday": "金曜日",
         "apply": "Salesforceに反映",
         "applied": "反映済み（サンプル）",
-        "knowledge": "判断の理由と出典は、Pulseの知識にも保存されます。",
+        "knowledge": "判断の理由と出典は、Neuronの知識にも保存されます。",
         "footerLine": "議事録から始まるコンテキストAIエージェント。",
         "attendees": "参加者 3名",
         "pause": "動きを止める",
@@ -672,14 +672,14 @@
     },
     "integrations": {
       "v6PageHero": {
-        "pulseConnectors": "PULSE CONNECTORS",
+        "pulseConnectors": "NEURON CONNECTORS",
         "over100ConnectorsConfigured": "100種類以上の連携を、<br></br>御社の業務に合わせて。",
         "moreThan100Connectors": "100種類以上のコネクターを用意しています。<br></br>御社のツール構成・データ項目・業務フローに合わせてカスタマイズします。",
         "discussIntegrationsExploreTechnology": "<a>連携を相談する</a><a2>テクノロジーを見る</a2>"
       },
       "v6Catalog": {
         "selectionConnectors": "コネクターの一部をご紹介。",
-        "bringEmailCustomerData": "メール、顧客情報、社内資料を、Pulseの文脈へ。",
+        "bringEmailCustomerData": "メール、顧客情報、社内資料を、Neuronの文脈へ。",
         "searchConnectors": "コネクターを検索",
         "searchConnectors2": "コネクターを検索",
         "connectorCategory": "連携の種類",
@@ -783,7 +783,7 @@
         "decision": "判断",
         "nextAction": "次の対応",
         "sourceRecordsPeopleProjects": "<span>会議・メール・資料</span><span2>人物・案件・用語</span2><span3>発言・判断・対応</span3><small>ノードを選ぶと、関係と根拠を表示します。</small>",
-        "pulseContextLayer": "Pulse<br></br><small>CONTEXT LAYER</small>",
+        "pulseContextLayer": "Neuron<br></br><small>CONTEXT LAYER</small>",
         "attended": "参加",
         "recordsStatement": "発言を記録",
         "matchesProject": "案件を照合",
@@ -858,8 +858,8 @@
         "checkConnectedInformationSources": "ブリーフやノートで、情報と出典のつながりを確認。"
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Pulseを試してみる。",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Neuronを試してみる。",
         "startFreeTrialBook": "<a>無料トライアルを申し込む</a>"
       },
       "ontology": {
@@ -915,8 +915,8 @@
       }
     },
     "navbar": {
-      "pulseUnchain": "Pulse by UNCHAIN",
-      "pulse": "Pulse",
+      "pulseUnchain": "Neuron by UNCHAIN",
+      "pulse": "Neuron",
       "mainNavigation": "主要メニュー",
       "product": "製品",
       "solutions": "活用シーン",
@@ -933,7 +933,7 @@
     },
     "notepad": {
       "v6PageHero": {
-        "pulseNotepad": "PULSE NOTEPAD",
+        "pulseNotepad": "NEURON NOTEPAD",
         "recordConversationConnectContext": "会議を記録し、<br></br>文脈とつなぐ。",
         "prepareCalendarOrganizeConversations": "カレンダーから準備を始め、会話とメモを整理。<br></br>フォロー、知識の共有、AIでの参照までをひとつのノートパッドで。",
         "startFreeTrialIntegrations": "<a>無料トライアルを申し込む</a><a2>連携とテクノロジーを見る</a2>",
@@ -957,7 +957,7 @@
         "detectCalendarEventsMeetings": "カレンダーの予定と端末上の会議を検知し、記録を開始します。記録状態はいつでも確認・停止できます。",
         "noBotInvitationsOr": "ボットの招待や、会議リンクの貼り付けは不要。",
         "seeRecordingStatusStop": "記録の状態を確認でき、いつでも停止できる。",
-        "pulseTodaySMeetings": "<span>Pulse</span><span>今日の会議</span><span>09:58</span>",
+        "pulseTodaySMeetings": "<span>Neuron</span><span>今日の会議</span><span>09:58</span>",
         "text": "10:00",
         "startingSoon": "まもなく開始",
         "hokuseiTradingDiscovery": "北星商事との導入相談",
@@ -965,7 +965,7 @@
         "briefReady": "ブリーフの準備完了",
         "text2": "<i></i><i></i><i></i><i></i><i></i>",
         "meetingDetected": "会議を検知しました",
-        "pulseStartedRecordingDevice": "Pulseが端末で記録を始めました。",
+        "pulseStartedRecordingDevice": "Neuronが端末で記録を始めました。",
         "recording0008": "記録中 · 00:08",
         "stopDemoRecording": "デモの記録を停止",
         "interactiveSampleNoReal": "操作できるサンプルです。実際の音声は記録しません。"
@@ -983,7 +983,7 @@
       "terminology": {
         "companyIndustryContext": "社内・業界の文脈を理解",
         "companySLanguageIndustry": "社内だけの言葉も、<br></br>業界の専門用語も。",
-        "internalShorthandKnownFew": "一部の人だけが知る社内の呼び方や、業界特有の言い回し。Pulseは会議・メール・CRM・社内資料の関係から、その言葉が何を指し、どの業務で使われるかを捉えます。",
+        "internalShorthandKnownFew": "一部の人だけが知る社内の呼び方や、業界特有の言い回し。Neuronは会議・メール・CRM・社内資料の関係から、その言葉が何を指し、どの業務で使われるかを捉えます。",
         "organizeMeaningsPronunciationsConnected": "つながった情報から意味と読みを辞書に整理し、文字起こし、ノート、ブリーフィングに反映します。",
         "howContextLayerWorks": "文脈をつくる技術を見る ↗"
       },
@@ -998,11 +998,11 @@
         "askAboutAccountHistory": "複数の会議と関連資料をたどり、案件の経緯や確認事項を根拠とともに回答。本人に共有された情報の範囲で参照します。"
       },
       "pulseAiHandoff": {
-        "pulseMcp": "Pulse × MCP",
+        "pulseMcp": "Neuron × MCP",
         "connectContextAiThrough": "蓄積した文脈を、<br></br>MCPでAIへ。",
         "makeConnectedMeetingsDocuments": "会議・資料・判断のつながりを、普段使うAIから参照。過去の合意や未確認事項を含む文脈を引き継ぎます。",
         "exploreIntegrationsTechnology": "連携とテクノロジーを見る ↗",
-        "pulseMeetingContext": "<span>Pulse</span><span>会議の文脈 ↗</span>",
+        "pulseMeetingContext": "<span>Neuron</span><span>会議の文脈 ↗</span>",
         "helpPrepareNextProposal": "北星商事への次の提案を、整理して。",
         "contextCarryForward": "AIに引き継ぐ前提",
         "hokuseiPilotEvaluation": "北星商事 / 導入検討",
@@ -1014,15 +1014,15 @@
         "copyContext": "文脈をコピー"
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Pulseを試してみる。",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Neuronを試してみる。",
         "startFreeTrialBook": "<a>無料トライアルを申し込む</a>"
       }
     },
     "pricing": {
       "v6PageHero": {
         "pricing": "PRICING",
-        "plansPulse": "Pulseの料金プラン。",
+        "plansPulse": "Neuronの料金プラン。",
         "startFreeTrial": "無料トライアルから始められます。"
       },
       "v6PlansSection": {
@@ -1093,8 +1093,8 @@
         "reviewTeamSizeTools": "ご利用人数、接続するツール、管理・共有の要件を伺い、御社に合わせた構成をご提案します。 <a>お問い合わせ ↗</a>"
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Pulseを試してみる。",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Neuronを試してみる。",
         "startFreeTrialBook": "<a>無料トライアルを申し込む</a>"
       }
     },
@@ -1103,7 +1103,7 @@
         "title": "プライバシーポリシー",
         "updated": "最終更新：2026年12月8日",
         "intro": [
-          "UNCHAIN株式会社（以下「当社」）は、会議ノートサービス「Pulse」（Webアプリ、デスクトップアプリ、ログインのための「Pulse ID」および本Webサイトを含みます。以下「本サービス」）における個人情報を、個人情報の保護に関する法律（以下「個人情報保護法」）その他の関係法令を守り、このプライバシーポリシーのとおり取り扱います。"
+          "UNCHAIN株式会社（以下「当社」）は、会議ノートサービス「Neuron」（Webアプリ、デスクトップアプリ、ログインのための「Neuron ID」および本Webサイトを含みます。以下「本サービス」）における個人情報を、個人情報の保護に関する法律（以下「個人情報保護法」）その他の関係法令を守り、このプライバシーポリシーのとおり取り扱います。"
         ],
         "sections": [
           {
@@ -1242,7 +1242,7 @@
                 "h3": "データの保存場所"
               },
               {
-                "p": "本サービスのデータベース（Pulse ID を含みます）、アプリケーションの実行環境、会議音声とライブラリのファイルの保存先、データベースのバックアップは、いずれも日本国内（東京）にあります。これらの事業者（Supabase、Vercel、Wasabi）は米国の企業です。"
+                "p": "本サービスのデータベース（Neuron ID を含みます）、アプリケーションの実行環境、会議音声とライブラリのファイルの保存先、データベースのバックアップは、いずれも日本国内（東京）にあります。これらの事業者（Supabase、Vercel、Wasabi）は米国の企業です。"
               },
               {
                 "h3": "外国で取り扱われる情報"
@@ -1298,7 +1298,7 @@
                       "期間を定めずに保存することがあります。組織の管理者が保存期間を設定した場合は、期間を過ぎた音声を削除します。デスクトップアプリは、送信できなかった録音の元のファイルを利用者のパソコンに残します"
                     ],
                     [
-                      "ログインの記録（Pulse ID）",
+                      "ログインの記録（Neuron ID）",
                       "90日"
                     ],
                     [
@@ -1441,7 +1441,7 @@
                 "h3": "外部の方（会議の相手方など）"
               },
               {
-                "p": "会議の参加者や商談の相手方など、Pulse を利用する組織の外の方に関する情報は、その組織のお客様データです。開示、訂正、削除、利用停止などのご請求は、その情報を記録した組織にご連絡ください。当社に直接ご連絡いただいた場合は、該当する組織にご請求を伝え、その組織の対応に協力します。"
+                "p": "会議の参加者や商談の相手方など、Neuron を利用する組織の外の方に関する情報は、その組織のお客様データです。開示、訂正、削除、利用停止などのご請求は、その情報を記録した組織にご連絡ください。当社に直接ご連絡いただいた場合は、該当する組織にご請求を伝え、その組織の対応に協力します。"
               },
               {
                 "p": "組織の管理者は、本サービスで、特定の人物に関するデータを書き出し（JSON形式）、その人物に関するデータをすべて削除できます。削除した人物は、以後の会議から情報が再び作られないよう、記録の対象から除外されます。"
@@ -1455,7 +1455,7 @@
                 "p": "本Webサイト（www.pulse.co.jp）では、アクセス解析や広告のためのCookieを使用していません。訪問の経路を示すパラメータ（utm_source など）は、閲覧中に限りブラウザのセッションストレージに保存し、お問い合わせの際に一緒に送信します。"
               },
               {
-                "p": "Webアプリと Pulse ID では、ログインの状態や表示の設定を保つためにCookieを使用します。Webアプリでは、利用状況の分析のために PostHog のCookieとローカルストレージも使用します。ブラウザの設定でCookieを無効にすると、ログインできなくなる場合があります。"
+                "p": "Webアプリと Neuron ID では、ログインの状態や表示の設定を保つためにCookieを使用します。Webアプリでは、利用状況の分析のために PostHog のCookieとローカルストレージも使用します。ブラウザの設定でCookieを無効にすると、ログインできなくなる場合があります。"
               },
               {
                 "p": "利用者の端末から外部の事業者に送信される情報、送信先、利用目的は、<external>外部送信に関する公表事項</external>で公表しています。"
@@ -1500,15 +1500,15 @@
       },
       "block2": {
         "basics": "基本",
-        "pulseAppDesktopMacos": "Pulseはデスクトップ（macOS・Windows）向けのアプリです。Google アカウント、またはメールアドレスとパスワードでログインし、Google カレンダーや Microsoft 365 のカレンダーと連携します。",
-        "haveManuallyStartPulse": "録音は、あなたがクリックしたときに始まります。「自動で録音を始める」をオンにした場合に限り（初期設定はオフ）、予定のある会議の通話が始まると録音が始まります。PulseはPCの音声とマイクにアクセスし、文字起こしを行います。ボットが会議に参加することはありません。",
+        "pulseAppDesktopMacos": "Neuronはデスクトップ（macOS・Windows）向けのアプリです。Google アカウント、またはメールアドレスとパスワードでログインし、Google カレンダーや Microsoft 365 のカレンダーと連携します。",
+        "haveManuallyStartPulse": "録音は、あなたがクリックしたときに始まります。「自動で録音を始める」をオンにした場合に限り（初期設定はオフ）、予定のある会議の通話が始まると録音が始まります。NeuronはPCの音声とマイクにアクセスし、文字起こしを行います。ボットが会議に参加することはありません。",
         "pulseWorksAnyMeeting": "Zoom、Meet、Teams など、どの会議プラットフォームでも動きます。",
         "pulseUsesBestClass": "文字起こしには実績のある音声認識プロバイダーを、要約にはAIプロバイダーを利用しています。",
         "modelTraining": "モデルの学習",
         "doNotAllowThird": "第三者（OpenAI や Anthropic など）が、あなたのデータをモデルの学習に使うことを許可していません。",
-        "pulseDoesNotTrain": "Pulse自体もあなたのデータで学習しません。",
+        "pulseDoesNotTrain": "Neuron自体もあなたのデータで学習しません。",
         "retentionYouDecide": "保存期間は組織で決められます",
-        "retentionDefaultBody": "Pulseは、会議の音声、文字起こし、ノートを含むお客様のデータを、初期設定では期間を定めずに保存することがあります。保存しておきたくない場合は、組織の管理者が保存期間（6・12・24・36か月）を設定すると、期間を過ぎたデータは自動で削除されます。ノートやアカウントは、いつでも削除できます。",
+        "retentionDefaultBody": "Neuronは、会議の音声、文字起こし、ノートを含むお客様のデータを、初期設定では期間を定めずに保存することがあります。保存しておきたくない場合は、組織の管理者が保存期間（6・12・24・36か月）を設定すると、期間を過ぎたデータは自動で削除されます。ノートやアカウントは、いつでも削除できます。",
         "controlWhoSeesNotes": "誰がノートを見るかは、あなたが決める",
         "userControlWhoSees": "ユーザーとして、ノートを見られる人を制御できます。ノートは初期状態で非公開で、共有を選んだときだけ共有されます。",
         "canDeleteIndividualNotes": "個々のノートを削除したり、すべてのデータの削除をいつでも依頼できます。",
@@ -1532,7 +1532,7 @@
       },
       "block3": {
         "dataSecurity": "データセキュリティ",
-        "howDoesPulseSecure": "Pulseは顧客データをどう保護しますか？",
+        "howDoesPulseSecure": "Neuronは顧客データをどう保護しますか？",
         "encryptionRestTransitLeast": "保存時・転送時の暗号化、最小権限のアクセス制御、二段階認証、監査ログ、脆弱性スキャンを運用しています。",
         "doesPulseWorkLocally": "ローカルで動きますか、クラウドに送りますか？",
         "audioCapturedLocallySent": "音声はローカルで取得し、文字起こし・要約のために暗号化してクラウドへ送信します。",
@@ -1545,7 +1545,7 @@
         "howCanIReport": "脆弱性の報告方法は？",
         "emailSecurityLlFollow": "security@ 宛にご連絡ください。開示ポリシーに沿って対応します。",
         "twoStepVerification": "二段階認証に対応していますか？",
-        "twoStepVerificationAnswer": "はい。Pulse ID で、認証アプリによる二段階認証（確認コードとバックアップコード）を有効にできます。有効にすると、パスワードでログインするときに確認コードを求めます。当社の管理用ツールでは二段階認証が必須です。SSO/SAML には現在対応していません。"
+        "twoStepVerificationAnswer": "はい。Neuron ID で、認証アプリによる二段階認証（確認コードとバックアップコード）を有効にできます。有効にすると、パスワードでログインするときに確認コードを求めます。当社の管理用ツールでは二段階認証が必須です。SSO/SAML には現在対応していません。"
       },
       "block4": {
         "dataStorageProcessing": "データの保存と処理",
@@ -1579,14 +1579,14 @@
     },
     "shell": {
       "skipToContent": "本文へスキップ",
-      "productScreen": "Pulseの製品画面",
+      "productScreen": "Neuronの製品画面",
       "close": "閉じる ✕"
     },
     "solutions_customer_success": {
       "v6PageHero": {
         "useCases": "活用シーン",
         "salesCustomerSuccessMarketing": "<a>営業</a><a2>カスタマーサクセス</a2><a3>マーケティング</a3><a4>経営・業務</a4><a5>採用・人事</a5><a6>プロダクト・開発</a6>",
-        "pulseCustomerSuccess": "PULSE / カスタマーサクセス",
+        "pulseCustomerSuccess": "NEURON / カスタマーサクセス",
         "customerConversationsOrganizedAccount": "顧客との会話を、案件ごとに整理。",
         "recordCheckInsOnboarding": "定例や導入支援の会話を記録し、顧客の要望と対応状況をまとめます。",
         "bookDemoExploreProduct": "<a2>製品の詳細を見る</a2>"
@@ -1604,8 +1604,8 @@
         "interactiveProductExample": "画面は操作できる機能サンプルです。"
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Pulseを試してみる。",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Neuronを試してみる。",
         "startFreeTrialBook": "<a>無料トライアルを申し込む</a>"
       }
     },
@@ -1613,7 +1613,7 @@
       "v6PageHero": {
         "useCases": "活用シーン",
         "salesCustomerSuccessMarketing": "<a>営業</a><a2>カスタマーサクセス</a2><a3>マーケティング</a3><a4>経営・業務</a4><a5>採用・人事</a5><a6>プロダクト・開発</a6>",
-        "pulseHrTalent": "PULSE / 採用・人事",
+        "pulseHrTalent": "NEURON / 採用・人事",
         "notesInterviewsOneOnes": "面接と1on1の会話を記録。",
         "organizeConversationsNotesThen": "会話とメモを整理し、確認事項や次の連絡を準備します。",
         "bookDemoExploreProduct": "<a2>製品の詳細を見る</a2>"
@@ -1631,8 +1631,8 @@
         "interactiveProductExample": "画面は操作できる機能サンプルです。"
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Pulseを試してみる。",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Neuronを試してみる。",
         "startFreeTrialBook": "<a>無料トライアルを申し込む</a>"
       }
     },
@@ -1640,7 +1640,7 @@
       "v6PageHero": {
         "useCases": "活用シーン",
         "salesCustomerSuccessMarketing": "<a>営業</a><a2>カスタマーサクセス</a2><a3>マーケティング</a3><a4>経営・業務</a4><a5>採用・人事</a5><a6>プロダクト・開発</a6>",
-        "pulseMarketing": "PULSE / マーケティング",
+        "pulseMarketing": "NEURON / マーケティング",
         "recordInterviewsReferenceSource": "インタビューを記録し、発言を参照。",
         "organizeCustomerInterviewsRelated": "顧客インタビューと関連資料を整理し、テーマごとに発言を確認できます。",
         "bookDemoExploreProduct": "<a2>製品の詳細を見る</a2>"
@@ -1658,8 +1658,8 @@
         "interactiveProductExample": "画面は操作できる機能サンプルです。"
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Pulseを試してみる。",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Neuronを試してみる。",
         "startFreeTrialBook": "<a>無料トライアルを申し込む</a>"
       }
     },
@@ -1667,7 +1667,7 @@
       "v6PageHero": {
         "useCases": "活用シーン",
         "salesCustomerSuccessMarketing": "<a>営業</a><a2>カスタマーサクセス</a2><a3>マーケティング</a3><a4>経営・業務</a4><a5>採用・人事</a5><a6>プロダクト・開発</a6>",
-        "pulseOperations": "PULSE / 経営・業務",
+        "pulseOperations": "NEURON / 経営・業務",
         "recordDecisionsOutstandingActions": "会議の判断と、未完了の対応を記録。",
         "organizeAgreementsDecisionSources": "定例やプロジェクト会議の合意、判断の根拠、次の対応を整理します。",
         "bookDemoExploreProduct": "<a2>製品の詳細を見る</a2>"
@@ -1685,8 +1685,8 @@
         "interactiveProductExample": "画面は操作できる機能サンプルです。"
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Pulseを試してみる。",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Neuronを試してみる。",
         "startFreeTrialBook": "<a>無料トライアルを申し込む</a>"
       }
     },
@@ -1694,7 +1694,7 @@
       "v6PageHero": {
         "useCases": "活用シーン",
         "salesCustomerSuccessMarketing": "<a>営業</a><a2>カスタマーサクセス</a2><a3>マーケティング</a3><a4>経営・業務</a4><a5>採用・人事</a5><a6>プロダクト・開発</a6>",
-        "pulseProductEngineering": "PULSE / プロダクト・開発",
+        "pulseProductEngineering": "NEURON / プロダクト・開発",
         "linkRequirementsDecisionsConversations": "要件と判断を、会話に紐づける。",
         "organizeDecisionsOpenQuestions": "顧客との会話やレビューから、決定事項・未決定事項・確認が必要な条件を整理します。",
         "bookDemoExploreProduct": "<a2>製品の詳細を見る</a2>"
@@ -1712,8 +1712,8 @@
         "interactiveProductExample": "画面は操作できる機能サンプルです。"
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Pulseを試してみる。",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Neuronを試してみる。",
         "startFreeTrialBook": "<a>無料トライアルを申し込む</a>"
       }
     },
@@ -1721,7 +1721,7 @@
       "v6PageHero": {
         "useCases": "活用シーン",
         "salesCustomerSuccessMarketing": "<a>営業</a><a2>カスタマーサクセス</a2><a3>マーケティング</a3><a4>経営・業務</a4><a5>採用・人事</a5><a6>プロダクト・開発</a6>",
-        "pulseSales": "PULSE / 営業",
+        "pulseSales": "NEURON / 営業",
         "meetingPrepNotesFollow": "議事録から始まる<br></br>コンテキスト<br></br>AIエージェント",
         "prepareBriefsCustomerContext": "顧客情報からブリーフを作成し、商談を記録。メールとCRMの更新案を用意します。",
         "bookDemoExploreProduct": "<a2>製品の詳細を見る</a2>"
@@ -1739,8 +1739,8 @@
         "interactiveProductExample": "画面は操作できる機能サンプルです。"
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Pulseを試してみる。",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Neuronを試してみる。",
         "startFreeTrialBook": "<a>無料トライアルを申し込む</a>"
       }
     },
@@ -1749,7 +1749,7 @@
         "title": "サブプロセッサー一覧",
         "updated": "最終更新：2026年11月9日",
         "intro": [
-          "UNCHAIN株式会社（以下「当社」）は、Pulse の提供のため、お客様データ（会議の音声、文字起こし、ノート、取り込んだ予定・メール・チャットなど）とアカウントの情報の取扱いの一部を、次の事業者（サブプロセッサー）に委託しています。",
+          "UNCHAIN株式会社（以下「当社」）は、Neuron の提供のため、お客様データ（会議の音声、文字起こし、ノート、取り込んだ予定・メール・チャットなど）とアカウントの情報の取扱いの一部を、次の事業者（サブプロセッサー）に委託しています。",
           "データベース、アプリケーションの実行環境、音声とファイルの保存先、バックアップは、いずれも日本国内（東京）にあります。AIによる処理、文字起こし、ライブ字幕、利用状況の分析、決済は、米国の事業者が主に米国で行います。ただし、一部の事業者は処理を行う国を固定しておらず、米国以外の国で処理することがあります（下の表の「処理の場所」をご覧ください）。お知らせのメールは日本（東京）から送信します。外国にある第三者への提供については、<privacy>プライバシーポリシー</privacy>の「6. 取扱いの委託と外国にある第三者」をご覧ください。"
         ],
         "sections": [
@@ -1767,13 +1767,13 @@
                   "rows": [
                     [
                       "Vercel（米国）",
-                      "Webアプリと Pulse ID の実行環境、会議音声とライブラリのファイルの保存（非公開のストレージ）、AIの事業者への呼び出しの中継（AI Gateway）",
+                      "Webアプリと Neuron ID の実行環境、会議音声とライブラリのファイルの保存（非公開のストレージ）、AIの事業者への呼び出しの中継（AI Gateway）",
                       "本サービスで扱う情報（処理の過程で）、文字起こし前の会議音声、ライブラリのファイル",
                       "日本（東京）。ただし、ワークフローの実行記録（IDと件数など。会議の内容は含みません）は米国に保存されます。AI Gateway は呼び出しを下記のAIの事業者へ中継し、中継の処理を日本以外の Vercel の拠点で行うことがあります。AI Gateway を経由する呼び出しは、処理を行う国を固定していません"
                     ],
                     [
                       "Supabase（米国）",
-                      "データベース（Webアプリと Pulse ID）",
+                      "データベース（Webアプリと Neuron ID）",
                       "保存しているすべての情報",
                       "日本（東京）"
                     ],
@@ -1827,7 +1827,7 @@
                     ],
                     [
                       "Resend（米国）",
-                      "お知らせのメールの送信（アカウント削除の受付、請求先の変更のお知らせなど）、招待のメールの送信（まだ Pulse を利用していない方に送ることがあります）",
+                      "お知らせのメールの送信（アカウント削除の受付、請求先の変更のお知らせなど）、招待のメールの送信（まだ Neuron を利用していない方に送ることがあります）",
                       "宛先のメールアドレス、メールの本文。招待のメールでは、招待した人の名前、組織の名前、招待のリンク（ノートの内容やタイトルは含みません）",
                       "メールの送信は日本（東京）、送信の記録の保存は米国"
                     ]
@@ -1877,7 +1877,7 @@
         "title": "外部送信に関する公表事項",
         "updated": "最終更新：2026年11月3日",
         "intro": [
-          "UNCHAIN株式会社（以下「当社」）は、電気通信事業法第27条の12の定めに沿って、当社のWebサイトと Pulse を利用する方の端末から外部の事業者へ送信される情報について、送信先、送信される情報、利用目的を次のとおり公表します。"
+          "UNCHAIN株式会社（以下「当社」）は、電気通信事業法第27条の12の定めに沿って、当社のWebサイトと Neuron を利用する方の端末から外部の事業者へ送信される情報について、送信先、送信される情報、利用目的を次のとおり公表します。"
         ],
         "sections": [
           {
@@ -1905,10 +1905,10 @@
             ]
           },
           {
-            "heading": "2. Pulse（Webアプリ、Pulse ID、デスクトップアプリ）",
+            "heading": "2. Neuron（Webアプリ、Neuron ID、デスクトップアプリ）",
             "blocks": [
               {
-                "p": "Pulse のWebアプリ（app.pulse.co.jp）、Pulse ID（auth.pulse.co.jp）、デスクトップアプリ（macOS、Windows）からは、次の送信が行われます。"
+                "p": "Neuron のWebアプリ（app.pulse.co.jp）、Neuron ID（auth.pulse.co.jp）、デスクトップアプリ（macOS、Windows）からは、次の送信が行われます。"
               },
               {
                 "table": {
@@ -1961,8 +1961,8 @@
             "blocks": [
               {
                 "ul": [
-                  "<b>PostHog</b>：Pulse の中に送信を止める設定はありません。ブラウザの拡張機能などで app.pulse.co.jp/ingest への通信をブロックすると、ブラウザからは送信されません（デスクトップアプリの画面では止められません）。分析データの削除をご希望の場合は <mail>privacy@the-unchain.com</mail> までご連絡ください。",
-                  "<b>ライブ字幕（ElevenLabs、AssemblyAI）</b>：組織の管理者が、Pulse の設定でライブ字幕を無効にできます。",
+                  "<b>PostHog</b>：Neuron の中に送信を止める設定はありません。ブラウザの拡張機能などで app.pulse.co.jp/ingest への通信をブロックすると、ブラウザからは送信されません（デスクトップアプリの画面では止められません）。分析データの削除をご希望の場合は <mail>privacy@the-unchain.com</mail> までご連絡ください。",
+                  "<b>ライブ字幕（ElevenLabs、AssemblyAI）</b>：組織の管理者が、Neuron の設定でライブ字幕を無効にできます。",
                   "<b>お問い合わせフォーム（Web3Forms）</b>：フォームを使わずに contact@the-unchain.com へメールでお問い合わせいただけます。",
                   "<b>Stripe、Google、連携サービス</b>：これらの機能を使わない限り、送信は行われません。"
                 ]
@@ -1990,7 +1990,7 @@
             "heading": "1. 適用",
             "blocks": [
               {
-                "p": "本規約は、UNCHAIN株式会社（以下「当社」）が提供する会議ノートサービス「Pulse」（以下「本サービス」）の利用条件を定めるものです。利用者は本規約に同意のうえ本サービスを利用するものとします。"
+                "p": "本規約は、UNCHAIN株式会社（以下「当社」）が提供する会議ノートサービス「Neuron」（以下「本サービス」）の利用条件を定めるものです。利用者は本規約に同意のうえ本サービスを利用するものとします。"
               }
             ]
           },
@@ -2150,26 +2150,26 @@
       }
     },
     "titles": {
-      "home": "Pulse — 議事録から始まるコンテキストAIエージェント",
-      "notepad": "Pulse — 議事録から始まるコンテキストAIエージェント",
-      "integrations": "Integrations — Pulse",
-      "pricing": "Pricing — Pulse",
-      "enterprise": "Enterprise — Pulse",
-      "security": "Security — Pulse",
-      "demo": "Book a demo — Pulse",
-      "waitlist": "Waitlist — Pulse",
-      "customers": "活用シーン — Pulse",
-      "careers": "Careers — Pulse",
-      "terms": "Terms — Pulse",
-      "privacy": "Privacy — Pulse",
-      "subprocessors": "サブプロセッサー — Pulse",
-      "external_transmission": "外部送信 — Pulse",
-      "solutions_sales": "Sales — Pulse",
-      "solutions_customer_success": "Customer Success — Pulse",
-      "solutions_marketing": "Marketing — Pulse",
-      "solutions_operations": "Operations — Pulse",
-      "solutions_hr": "Hr — Pulse",
-      "solutions_product": "Product — Pulse"
+      "home": "Neuron — 議事録から始まるコンテキストAIエージェント",
+      "notepad": "Neuron — 議事録から始まるコンテキストAIエージェント",
+      "integrations": "Integrations — Neuron",
+      "pricing": "Pricing — Neuron",
+      "enterprise": "Enterprise — Neuron",
+      "security": "Security — Neuron",
+      "demo": "Book a demo — Neuron",
+      "waitlist": "Waitlist — Neuron",
+      "customers": "活用シーン — Neuron",
+      "careers": "Careers — Neuron",
+      "terms": "Terms — Neuron",
+      "privacy": "Privacy — Neuron",
+      "subprocessors": "サブプロセッサー — Neuron",
+      "external_transmission": "外部送信 — Neuron",
+      "solutions_sales": "Sales — Neuron",
+      "solutions_customer_success": "Customer Success — Neuron",
+      "solutions_marketing": "Marketing — Neuron",
+      "solutions_operations": "Operations — Neuron",
+      "solutions_hr": "Hr — Neuron",
+      "solutions_product": "Product — Neuron"
     },
     "waitlist": {
       "block1": {
@@ -2205,6 +2205,7 @@
     },
     "contact": {
       "title": "お問い合わせ",
+      "eyebrow": "導入のご相談",
       "intro": "無料トライアル、導入のご相談、製品についてのご質問はこちらから。",
       "name": "お名前",
       "company": "会社名",
@@ -2246,7 +2247,7 @@
         "yourBrief": "あなたのブリーフ",
         "open": "今回、確かめること",
         "notes": "自分のメモ",
-        "organized": "Pulseで整理",
+        "organized": "Neuronで整理",
         "decided": "合意・判断",
         "next": "次の対応",
         "sources": "元の会話と資料",
@@ -2266,7 +2267,7 @@
         "apply": "更新を反映",
         "applied": "反映済み（サンプル）",
         "ready": "会議から更新案を作成",
-        "question": "Pulseに聞く",
+        "question": "Neuronに聞く",
         "ask": "回答を見る",
         "answer": "関連する会話をもとに回答",
         "evidence": "参照したノート",
@@ -2275,7 +2276,7 @@
         "exampleBefore": "会話にあった情報",
         "exampleAfter": "仕事に使える文脈",
         "platforms": "会議の場所を、\n変える必要はありません。",
-        "platformsBody": "Zoom、Google Meet、Microsoft Teams。オンラインでも対面でも、いつもの会話をPulseのノートに。",
+        "platformsBody": "Zoom、Google Meet、Microsoft Teams。オンラインでも対面でも、いつもの会話をNeuronのノートに。",
         "toolsHeading": "予定も、資料も、\n会話の背景に。",
         "toolsBody": "カレンダーの予定から会議を準備。CRM・チャット・資料の背景をつなぎ、会話のあとには次の仕事へ引き継ぎます。",
         "prepared": "次の会議を準備しました",
@@ -2296,7 +2297,7 @@
         "security5": "導入前に相談できる",
         "security5Body": "運用や情報管理の要件は、導入前にご相談ください。",
         "rolesTitle": "チームの、それぞれの仕事に。",
-        "endTitle": "次の会話から、\nPulseと。",
+        "endTitle": "次の会話から、\nNeuronと。",
         "endBody": "会議の準備から、その後の仕事まで。あなたのチームでの使い方をご相談ください。",
         "pricing": "料金を見る",
         "preview": "操作サンプルです。メール送信や外部ツールの更新は行いません。",
@@ -2317,7 +2318,7 @@
       "sales": {
         "label": "営業",
         "headline": "商談の熱を、\n次の一手へ。",
-        "intro": "顧客の背景をつかんで商談へ。会話を根拠付きのノートに整理し、フォローメールとCRM更新までつなげる、営業チームのためのPulse。",
+        "intro": "顧客の背景をつかんで商談へ。会話を根拠付きのノートに整理し、フォローメールとCRM更新までつなげる、営業チームのためのNeuron。",
         "meeting": "北星商事との導入相談",
         "briefBody": "前回の懸念、決裁者、未完了の約束。CRMと過去の会話から、今日の商談で確かめることをまとめます。",
         "briefText": "田中氏は営業20名での試用を検討。部長承認が必要で、料金とセキュリティ資料を希望しています。",
@@ -2356,7 +2357,7 @@
       "customer-success": {
         "label": "カスタマーサクセス",
         "headline": "顧客との約束を、\n長く続く信頼へ。",
-        "intro": "導入時の目標から日々の相談まで。顧客の変化と約束をつなぎ、フォローとチームへの共有を進める、CSチームのためのPulse。",
+        "intro": "導入時の目標から日々の相談まで。顧客の変化と約束をつなぎ、フォローとチームへの共有を進める、CSチームのためのNeuron。",
         "meeting": "青葉フーズ · 活用状況レビュー",
         "briefBody": "導入時の目標、前回の宿題、最近の問い合わせ。顧客の状況を読み直す時間を減らし、意味のある定例へ。",
         "briefText": "導入から1か月。管理者設定は完了し、現場向けの説明会が未実施。担当の佐藤氏は週次利用の定着を重視しています。",
@@ -2395,7 +2396,7 @@
       "product": {
         "label": "プロダクト",
         "headline": "ユーザーの声を、\n判断の根拠に。",
-        "intro": "インタビュー、仕様の相談、開発レビュー。会話から見えた課題と判断の理由をつなぐ、プロダクトチームのためのPulse。",
+        "intro": "インタビュー、仕様の相談、開発レビュー。会話から見えた課題と判断の理由をつなぐ、プロダクトチームのためのNeuron。",
         "meeting": "新しい承認フロー · ユーザーヒアリング",
         "briefBody": "前回のフィードバック、検証したい仮説、関連する仕様。インタビューの前に、聞くべきことをそろえます。",
         "briefText": "経理チームは承認待ちの状況が見えず、確認に時間がかかっています。今回は通知のタイミングと一覧画面の使い方を確認します。",
@@ -2434,7 +2435,7 @@
       "marketing": {
         "label": "マーケティング",
         "headline": "アイデアの背景まで、\nチームの力に。",
-        "intro": "企画会議、顧客の声、代理店とのすり合わせ。決めたこととその理由をつなぎ、実行へ進めるマーケティングチームのためのPulse。",
+        "intro": "企画会議、顧客の声、代理店とのすり合わせ。決めたこととその理由をつなぎ、実行へ進めるマーケティングチームのためのNeuron。",
         "meeting": "秋のキャンペーン · 企画レビュー",
         "briefBody": "キャンペーンの目的、前回の案、未確認の条件。散らばった資料を会話の前にまとめます。",
         "briefText": "今回は既存顧客の活用促進が目的。事例コンテンツを軸に、メールとウェビナーを連動させる案を検討しています。",
@@ -2473,7 +2474,7 @@
       "operations": {
         "label": "オペレーション",
         "headline": "引き継ぎで、\n仕事を止めない。",
-        "intro": "部門をまたぐ会議、手順の見直し、日々の引き継ぎ。背景と担当をつなぐ、オペレーションチームのためのPulse。",
+        "intro": "部門をまたぐ会議、手順の見直し、日々の引き継ぎ。背景と担当をつなぐ、オペレーションチームのためのNeuron。",
         "meeting": "受発注フロー · 改善ミーティング",
         "briefBody": "前回決めた改善、まだ残る例外、対応の担当。会議の前に論点をそろえ、同じ確認を繰り返さない。",
         "briefText": "月次締め後の修正依頼が増加。変更履歴と承認手順を整理し、営業と管理部の担当範囲を確認する予定です。",
@@ -2512,7 +2513,7 @@
       "hr": {
         "label": "人事",
         "headline": "人の話に、\n向き合う時間を。",
-        "intro": "面談、採用のすり合わせ、オンボーディング。大切な対話を丁寧に記録し、選んだ範囲で引き継ぐ、人事チームのためのPulse。",
+        "intro": "面談、採用のすり合わせ、オンボーディング。大切な対話を丁寧に記録し、選んだ範囲で引き継ぐ、人事チームのためのNeuron。",
         "meeting": "新入社員オンボーディング · 振り返り",
         "briefBody": "前回の相談と、まだ解決していないことを確認。相手が何度も同じ説明をしなくてよい面談へ。",
         "briefText": "入社2週目。研修は完了し、相談先と最初の担当業務を確認したいとのこと。今回はチームでの進め方をすり合わせます。",
@@ -2550,19 +2551,19 @@
       }
     },
     "download": {
-      "title": "Pulseをダウンロード",
-      "eyebrow": "PULSE / DOWNLOAD",
-      "intro": "チームについて簡単に教えてください。macOS・Windows向けのPulseデスクトップアプリをご利用いただけます。",
+      "title": "Neuronをダウンロード",
+      "eyebrow": "NEURON / DOWNLOAD",
+      "intro": "チームについて簡単に教えてください。macOS・Windows向けのNeuronデスクトップアプリをご利用いただけます。",
       "benefitOne": "無料で開始。クレジットカードは不要です。",
       "benefitTwo": "ボットを招待せず、いつもの会議アプリで。",
       "benefitThree": "ノートは非公開。必要な文脈だけを選んで共有。",
       "process": "ご入力後の流れ",
       "processBody": "フォームを送信すると、このページにmacOS・Windows版のダウンロードリンクが表示されます。セットアップのご案内もメールでお送りします。",
-      "formTitle": "Pulseアプリを入手する",
-      "initial": "デスクトップでPulseを試してみたいです。",
+      "formTitle": "Neuronアプリを入手する",
+      "initial": "デスクトップでNeuronを試してみたいです。",
       "send": "送信する",
       "note": "送信後すぐにダウンロードリンクが表示されます。",
-      "readyTitle": "準備ができました。Pulseをダウンロードしてください。",
+      "readyTitle": "準備ができました。Neuronをダウンロードしてください。",
       "readyBody": "お使いのプラットフォームを選んでください。セットアップは約1分で完了し、会社メールでサインインできます。",
       "downloadStarted": "{platform}版のダウンロードが自動的に始まります。始まらない場合は、下のボタンをクリックしてください。",
       "otherPlatform": "{current}をお使いでない場合は、{other}版はこちら",
@@ -2573,12 +2574,19 @@
       "recommended": "この端末におすすめ",
       "needHelp": "インストールでお困りですか？",
       "helpLink": "ヘルプセンターを見る",
-      "directIntro": "macOS・Windows向けのPulseデスクトップアプリを入手できます。無料で開始、クレジットカードは不要です。"
+      "directIntro": "macOS・Windows向けのNeuronデスクトップアプリを入手できます。無料で開始、クレジットカードは不要です。"
     },
     "downloadButton": {
       "generic": "無料でダウンロード",
       "for": "{platform}版をダウンロード",
       "comingSoon": "モバイル版は近日公開予定です。MacまたはWindows PCでこのページを開いてください。"
+    },
+    "useCaseDetail": {
+      "allSolutions": "すべての活用例",
+      "exampleScenario": "活用シナリオ",
+      "assistant": "Neuron AI",
+      "mockLabel": "Neuron AIの回答例",
+      "metaTitle": "{title} | Neuron"
     },
     "homepage": {
       "common": {
@@ -2586,11 +2594,11 @@
         "mac": "Mac",
         "windows": "Windows",
         "browser": "ブラウザ",
-        "downloadPulse": "Pulseをダウンロード",
+        "downloadPulse": "Neuronをダウンロード",
         "bookConsultation": "導入相談を予約"
       },
       "header": {
-        "home": "Pulse ホーム",
+        "home": "Neuron ホーム",
         "mainNavigation": "メインナビゲーション",
         "features": "機能",
         "ontology": "オントロジー",
@@ -2604,30 +2612,26 @@
         "menu": "メニュー"
       },
       "hero": {
-        "title": "会話を、明快に。<br></br><g>気づきを、行動に。</g>",
-        "lead": "Pulseは、会議で大切なことを記録し、社内の知識とつなげて、すぐに動けるフォローアップに変えます。"
+        "title": "会話を、明快に。<br></br>気づきを、行動に。",
+        "lead": "Neuronは、会議で大切なことを記録し、社内の知識とつなげて、すぐに動けるフォローアップに変えます。"
       },
       "heroAnimation": {
-        "srDescription": "製品デモのアニメーション：Pulseが青葉株式会社との通話をリアルタイムで文字起こしし、承認待ちのアクション付きのAI議事録にまとめ、登場した人物・案件・ベンダーを関係図としてつなげます。",
+        "srDescription": "製品デモのアニメーション：Neuronが青葉株式会社との通話をリアルタイムで文字起こしし、承認待ちのアクション付きのAI議事録にまとめ、登場した人物・案件・ベンダーを関係図としてつなげます。",
         "meetingTitle": "青葉株式会社 トライアル条件の確認",
         "meetingDate": "12月11日 • 10:20-11:00",
         "participants": "参加者 3名",
         "tabTranscript": "文字起こし",
         "tabSummary": "AI要約",
         "line1Time": "10:30",
-        "line1Initial": "佐",
         "line1Speaker": "佐藤 健",
         "line1Text": "青葉では、10月から小さく試用を始めたいと考えています。",
         "line2Time": "10:31",
-        "line2Initial": "鈴",
         "line2Speaker": "鈴木",
         "line2Text": "試用はどのような形で始めるのがよろしいでしょうか？",
         "line3Time": "10:32",
-        "line3Initial": "佐",
         "line3Speaker": "佐藤 健",
         "line3Text": "North Starでは、前回と同じ条件で、まず10名で試してみたいです。",
         "line4Time": "10:33",
-        "line4Initial": "佐",
         "line4Speaker": "佐藤 健",
         "line4Text": "最終的には田中の承認が必要になります。",
         "generateNotes": "議事録を生成",
@@ -2673,7 +2677,7 @@
         "competitorStatus": "現行ベンダー"
       },
       "problems": {
-        "title": "<g>AIは賢くなっている。</g><br></br>それでも、なぜ仕事はあなたに戻ってくるのか？",
+        "title": "AIは賢くなっている。<br></br>それでも、なぜ仕事はあなたに戻ってくるのか？",
         "card1Title": "<g>なぜ</g>その条件で合意したのか？",
         "card1Body": "議事録には決まったことが書いてある。でもその理由は、以前の会議に埋もれている。",
         "card2Title": "「<g>North Star</g>」って何のこと？",
@@ -2683,11 +2687,11 @@
       },
       "features": {
         "eyebrow": "機能",
-        "title": "Pulseは、<g>議事録の先まで</g>支えます",
+        "title": "Neuronは、議事録の先まで支えます",
         "subtitle": "誰が関わり、なぜそう決まり、次に何をすべきかがわかります。",
         "notes": {
           "label": "議事録",
-          "title": "<g>何が、なぜ決まったか</g>がわかる",
+          "title": "何が、なぜ決まったかがわかる",
           "body": "決まったことと未決の論点を分けて整理。提案段階の計画を、承認済みと取り違えることがありません。",
           "check1": "リアルタイム文字起こし",
           "check2": "日本語と英語で議事録を作成",
@@ -2695,7 +2699,7 @@
         },
         "actions": {
           "label": "AIアクション",
-          "title": "決まったことを<g>タスクに</g>",
+          "title": "決まったことをタスクに",
           "body": "担当者の候補を提案し、関連資料も確認画面にまとめます。フォローを送る前に、内容をしっかり確認できます。",
           "tablistLabel": "AIアクションの例",
           "tab1": "タスクに分解",
@@ -2705,12 +2709,12 @@
         },
         "glossary": {
           "label": "スマート用語集",
-          "title": "<g>社内の言葉の意味</g>がすぐわかる",
+          "title": "社内の言葉の意味がすぐわかる",
           "body": "プロジェクトの呼び名や略語、専門用語を、議事録から離れずに確認できます。"
         },
         "people": {
           "label": "人物と関係性",
-          "title": "誰が関わり、<g>今どうなっているか</g>がわかる",
+          "title": "誰が関わり、今どうなっているかがわかる",
           "body": "連絡する前や仕事を引き継ぐ前に、相手の役割、過去の会議、関連するプロジェクトを確認できます。"
         },
         "more": {
@@ -2721,7 +2725,7 @@
           "multilingualBody": "日本語・英語など、複数の言語で議事録を作成。",
           "briefs": "会議前のブリーフ",
           "briefsBody": "次の会議の前に、前回からの変化を確認。",
-          "ask": "Pulseに質問",
+          "ask": "Neuronに質問",
           "askBody": "過去の会議やデータベースについて質問できます。"
         },
         "mock": {
@@ -2742,9 +2746,7 @@
           "time": "10:33",
           "transcript": "文字起こし",
           "suzuki": "鈴木",
-          "suzukiInitial": "鈴",
           "kenSato": "佐藤 健",
-          "kenInitial": "佐",
           "line1": "トライアルはどのように始めたいですか？",
           "line2": "North Star は、前回と同じ条件で10名から試したいです。",
           "line3": "田中さんの承認が必要です。",
@@ -2759,37 +2761,49 @@
           "previousTermsValue": "前回と同じ2週間のトライアル。田中さんの承認がまだ必要です。",
           "suggestedAttachment": "添付資料の候補",
           "attachmentName": "提案書・導入計画（10名）.pdf",
+          "you": "自分",
+          "dec16": "12月16日",
+          "decline": "却下",
+          "approveSend": "承認して送信",
+          "emailTask": "佐伯様にフォローメールを送る",
           "emailTo": "宛先",
-          "emailToValue": "佐藤 健 様（青葉株式会社）",
+          "emailToValue": "saeki@miraitech.co.jp",
           "emailSubject": "件名",
-          "emailSubjectValue": "North Star トライアルのご提案と導入計画について",
-          "emailBody": "佐藤様<br></br><br></br>本日はお時間をいただき、ありがとうございました。お打ち合わせのとおり、前回と同じ条件で、10名での2週間トライアルを進めさせていただきます。<br></br><br></br>提案書と導入計画を添付いたします。田中様のご承認後、導入スケジュールをお送りします。",
-          "emailTone": "文体：丁寧",
-          "emailEdit": "編集",
-          "crmRecord": "青葉株式会社 · North Star",
-          "crmSource": "「トライアル条件の確認」12月11日 より",
-          "crmField": "項目",
-          "crmProposed": "更新案",
-          "crmStage": "商談フェーズ",
-          "crmStageFrom": "初回相談",
-          "crmStageTo": "トライアル",
-          "crmSize": "トライアル人数",
-          "crmSizeTo": "10名",
-          "crmPeriod": "トライアル期間",
-          "crmPeriodTo": "2週間",
-          "crmApprover": "承認者",
-          "crmApproverTo": "田中 誠",
-          "crmNext": "次の対応",
-          "crmNextTo": "12月18日までに提案書を送付",
-          "crmEmpty": "—",
-          "slotsTitle": "North Star トライアル キックオフ",
-          "slotsMeta": "30分 · 佐藤 健、田中 誠、鈴木",
-          "slotsNote": "接続したカレンダーをもとに、全員の予定が空いている枠を表示しています。",
-          "slot1": "12月16日（火）10:00–10:30",
-          "slot2": "12月17日（水）14:00–14:30",
-          "slot3": "12月18日（木）16:00–16:30",
-          "slotBest": "おすすめ",
-          "slotsSend": "招待を送信",
+          "emailSubjectValue": "9月16日のお打ち合わせのお礼",
+          "emailGreeting": "佐伯様",
+          "emailBody": "本日はお時間をいただき、誠にありがとうございました。<br></br>ご依頼いただいた資料を添付いたします。",
+          "emailItem1": "セキュリティ概要",
+          "emailItem2": "導入事例（営業部門）",
+          "crmTask": "ハルモの顧客情報を更新",
+          "crmTitle": "HubSpotへの変更内容",
+          "crmHint": "不要な項目はチェックを外してください",
+          "crmField1": "アカウント種別",
+          "crmField1From": "見込み客",
+          "crmField1To": "商談中",
+          "crmField2": "商談フェーズ",
+          "crmField2From": "初回相談",
+          "crmField2To": "PoCの範囲検討",
+          "slotsTask": "部長との打ち合わせを設定",
+          "slotsTitle": "ミライテックとの打ち合わせ",
+          "slotsMeta": "30分 • 参加者4名",
+          "day1": "今日",
+          "day1Date": "9月17日（木）",
+          "day2": "明日",
+          "day2Date": "9月18日（金）",
+          "day3": "火曜日",
+          "day3Date": "9月24日（火）",
+          "legendFree": "全員参加可能",
+          "legendMine": "自分の予定",
+          "legendBusy": "他の参加者に予定あり",
+          "slot1Time": "9:00–9:30",
+          "slot1": "チーム朝会",
+          "slot2Time": "9:30–10:30",
+          "slot2": "全員参加可能",
+          "slot3Time": "10:30–11:30",
+          "slot3": "高梨さんに予定あり",
+          "slot4Time": "11:30–12:00",
+          "slot4": "全員参加可能",
+          "recommended": "おすすめ",
           "glossary": "用語集",
           "searchTerms": "用語を検索...",
           "term1": "North Star",
@@ -2832,11 +2846,11 @@
       },
       "ontology": {
         "eyebrow": "オントロジー",
-        "title": "仕事を動かす人と意思決定を、<br></br><g>ひとつにつなぐ。</g>",
-        "subtitle": "Pulseは<b>オントロジー</b>を使い、会議に登場する人、企業、プロジェクト、意思決定を結びつけます。それぞれの関係がひと目でわかり、意思決定がどの会話から生まれたのかもさかのぼって確認できます。",
-        "faqQuestion": "Pulseはどのように情報を結びつけているのですか？",
-        "faqAnswer1": "たとえば顧客からトライアルの提案があると、Pulseはその依頼を顧客、プロジェクト、そして元の会話と結びつけます。誰が提案したのか、何が合意されたのか、何がまだ承認待ちなのかを確認できます。",
-        "faqAnswer2": "Pulseは人物をメールアドレスで、企業をドメインで照合します。重複に見えるものの一致が確実でない2件のレコードは、統合するか別々に残すかをユーザーが判断できます。",
+        "title": "仕事を動かす人と意思決定を、ひとつにつなぐ。",
+        "subtitle": "Neuronは会議をまたいで人、プロジェクト、意思決定を結びつけます。どの意思決定も、その出どころまでさかのぼって確認できます。",
+        "faqQuestion": "Neuronはどのように情報を結びつけているのですか？",
+        "faqAnswer1": "たとえば顧客からトライアルの提案があると、Neuronはその依頼を顧客、プロジェクト、そして元の会話と結びつけます。誰が提案したのか、何が合意されたのか、何がまだ承認待ちなのかを確認できます。",
+        "faqAnswer2": "Neuronは人物をメールアドレスで、企業をドメインで照合します。重複に見えるものの一致が確実でない2件のレコードは、統合するか別々に残すかをユーザーが判断できます。",
         "diagram": {
           "alt": "図：顧客からの依頼が、お使いのツール（会議、メール、チームチャット）からオントロジーへ進み、関係する人、企業、プロジェクトと結びついたうえで、議事録、回答、AIアクション、CRM更新、ダッシュボードといった日々の仕事に活かされる流れ。",
           "play": "アニメーションを再生",
@@ -2860,7 +2874,7 @@
           "kenSato": "佐藤 健",
           "sendProposal": "提案書を送付",
           "notes": "議事録",
-          "askPulse": "Pulseに質問",
+          "askPulse": "Neuronに質問",
           "aiActions": "AIアクション",
           "crmUpdates": "CRM更新",
           "dashboards": "ダッシュボード",
@@ -2869,7 +2883,7 @@
           "connectBody": "会議、メール、チームチャットをまたいで、顧客からの依頼を追いかけます。",
           "modelLabel": "オントロジー",
           "modelTitle": "事実のつながりが見える",
-          "modelBody": "Pulseは、佐藤 健さんの10名トライアルの依頼を、青葉株式会社とNorth Starプロジェクトに結びつけます。",
+          "modelBody": "Neuronは、佐藤 健さんの10名トライアルの依頼を、青葉株式会社とNorth Starプロジェクトに結びつけます。",
           "actLabel": "アクション",
           "actTitle": "意思決定を次のフォローにつなげる",
           "actBody": "合意した内容をもとに、メールの下書きを確認し、CRMの更新を承認できます。"
@@ -2877,93 +2891,224 @@
       },
       "solutions": {
         "eyebrow": "ソリューション",
-        "title": "Pulseが<g>チームの仕事</g>にどう役立つか",
-        "subtitle": "営業提案の準備から、繰り返し起きる不具合の調査まで、実践的な活用例をご紹介します。",
+        "title": "Neuronがチームの仕事にどう役立つか",
+        "subtitle": "日々の会話を、より良い判断と次のアクションにつなげる。チームごとの活用例をご紹介します。",
+        "tabsLabel": "チーム別の活用例",
+        "tabs": {
+          "sales": "営業・カスタマーサクセス",
+          "product": "商品企画・研究開発・設計",
+          "manufacturing": "製造・品質保証・調達",
+          "leadership": "経営・部門責任者・プロジェクト推進"
+        },
         "review": "確認",
         "needsApproval": "承認待ち",
-        "fourParticipants": "参加者4名",
-        "dec11": "12月11日 • 10:20–11:00",
-        "sales": {
-          "category": "営業・カスタマーサクセス",
-          "title": "過去の商談から得た学びを、次の提案に活かす",
-          "assistant": "Pulse AI",
-          "question": "過去のトライアル案件は、何が受注の決め手だった？",
-          "source": "過去の会議4件から",
-          "point1": "段階的な導入で、トライアル4件中3件を受注。",
-          "point1Ref": "北見製作所 • 10:32",
-          "point2": "セキュリティ審査で約2週間延びた。",
-          "point2Ref": "ハルモ化学 • 14:05"
-        },
-        "product": {
-          "category": "プロダクト・研究開発",
-          "title": "過去の実験をもとに、次に検証することを決める",
-          "meeting": "オンボーディング検証の振り返り",
-          "participants": "参加者5名",
-          "tabTranscript": "文字起こし",
-          "tabSummary": "AI要約",
-          "agreed": "合意事項",
-          "agreedItem": "• セットアップチェックリストを継続（+18%）。",
-          "agreedTime": "12:40",
-          "open": "未解決",
-          "openItem": "リマインドメールで継続率が低下。",
-          "openTime": "24:15",
-          "actions": "アクション",
-          "actionTitle": "チェックリスト＋1週目のリマインドメール",
-          "owner": "田中",
-          "due": "12月18日"
-        },
-        "manufacturing": {
-          "category": "製造・品質管理",
-          "title": "不具合が出たとき、最初に確認すべきことがわかる",
-          "meeting": "ブリーフ · ロット2412-B 不具合レビュー",
-          "time": "今日 15:00",
-          "heading": "過去の事例から、まず確認すべきこと",
-          "item1": "段階的な導入で、トライアル4件中3件を受注。",
-          "item1Ref": "品質レビュー • 8月21日",
-          "item2": "サプライヤーの樹脂ロット",
-          "item2Ref": "サプライヤー打合せ • 9月30日",
-          "item3": "2号ラインのセンサー校正",
-          "item3Ref": "ライン定例 • 10月14日"
-        },
-        "leads": {
-          "category": "プロジェクト・部門リーダー",
-          "title": "何が止まっていて、誰の判断が必要かがわかる",
-          "meeting": "ハルモ · PoC計画",
-          "blocked": "停止中のアクション 2件",
-          "action1": "PoCの範囲を確定",
-          "action1Owner": "川島",
-          "action1Due": "12月20日",
-          "action2": "PoC予算を承認",
-          "action2Owner": "誠",
-          "action2Due": "12月22日"
-        },
-        "procurement": {
-          "category": "調達・購買",
-          "title": "サプライヤー変更が何に影響するかを把握する",
-          "graphTitle": "関係性",
-          "changeLabel": "サプライヤー変更",
-          "changeValue": "樹脂A → 樹脂B",
-          "specLabel": "仕様",
-          "specValue": "QS-14 樹脂仕様",
-          "projectLabel": "プロジェクト",
-          "projectValue": "2号ライン試験",
-          "contractLabel": "契約",
-          "contractValue": "更新 · 1月15日",
-          "affects": "影響",
-          "underReview": "確認中",
-          "source": "出典 • サプライヤーレビュー（12月3日）"
+        "cards": {
+          "sales-follow-up": {
+            "category": "営業",
+            "title": "商談後、すぐに次の行動へ移れる",
+            "heading": "青葉 · トライアルの振り返り",
+            "row1": "トライアル提案書を送付",
+            "row1Tag": "鈴木 · 金曜",
+            "row2": "商談ステージを更新",
+            "row2Tag": "提案",
+            "row3": "キックオフを設定",
+            "row3Tag": "確認"
+          },
+          "sales-past-wins": {
+            "category": "営業",
+            "title": "受注に近づく次の一手が分かる",
+            "assistant": "Neuron AI",
+            "question": "過去のトライアル案件は、何が受注の決め手だった？",
+            "source": "過去の会議4件から",
+            "point1": "段階的な導入で、トライアル4件中3件を受注。",
+            "point1Ref": "北見製作所 • 10:32",
+            "point2": "セキュリティ審査で約2週間延びた。",
+            "point2Ref": "ハルモ化学 • 14:05"
+          },
+          "sales-churn-signals": {
+            "category": "カスタマーサクセス",
+            "title": "解約の兆しに、早く手を打てる",
+            "heading": "アカウントの状態 · 北見製作所",
+            "row1": "セットアップが未完了",
+            "row1Tag": "9月4日",
+            "row2": "同じ問い合わせが再発",
+            "row2Tag": "9月9日",
+            "row3": "フォローの面談を設定",
+            "row3Tag": "今日"
+          },
+          "sales-cross-team-opportunities": {
+            "category": "営業",
+            "title": "一つの商談から、他部署の商機が見つかる",
+            "heading": "オフィス移転",
+            "row1": "「10月に移転する予定です」",
+            "row1Tag": "商談",
+            "row2": "フロア図面を共有",
+            "row2Tag": "内装",
+            "row3": "住所の表記を更新",
+            "row3Tag": "Webチーム"
+          },
+          "product-customer-feedback": {
+            "category": "商品企画",
+            "title": "現場の声から、次の商品の種が見つかる",
+            "heading": "チーム横断の要望",
+            "row1": "一括エクスポート",
+            "row1Count": "8チーム",
+            "row2": "保存済みフィルター",
+            "row2Count": "5チーム",
+            "row3": "カスタムラベル",
+            "row3Count": "3チーム"
+          },
+          "product-next-experiment": {
+            "category": "研究開発",
+            "title": "次に試す条件を、絞り込める",
+            "meeting": "オンボーディング検証の振り返り",
+            "date": "12月11日 • 10:20–11:00",
+            "participants": "参加者5名",
+            "tabTranscript": "文字起こし",
+            "tabSummary": "AI要約",
+            "agreed": "合意事項",
+            "agreedItem": "• セットアップチェックリストを継続（+18%）。",
+            "agreedTime": "12:40",
+            "open": "未解決",
+            "openItem": "リマインドメールで継続率が低下。",
+            "openTime": "24:15",
+            "actions": "アクション",
+            "actionTitle": "チェックリスト＋1週目のリマインドメール",
+            "owner": "田中",
+            "due": "12月18日"
+          },
+          "product-spec-conflicts": {
+            "category": "設計",
+            "title": "手戻りになる前に、食い違いに気づける",
+            "heading": "仕様レビュー · 筐体",
+            "row1": "顧客との合意",
+            "row1Tag": "IP67",
+            "row2": "最新の設計",
+            "row2Tag": "IP54",
+            "row3": "防水性能を確認",
+            "row3Tag": "確認"
+          },
+          "product-cross-team-knowledge": {
+            "category": "研究開発",
+            "title": "他チームの知見で、開発の壁を越えられる",
+            "heading": "熱変形 · ハウジング",
+            "row1": "Bチームが樹脂Aを試験",
+            "row1Tag": "変形",
+            "row2": "Bチームが樹脂Bを試験",
+            "row2Tag": "合格",
+            "row3": "80°Cで再試験",
+            "row3Tag": "次の試験"
+          },
+          "manufacturing-defect-triage": {
+            "category": "品質保証",
+            "title": "不具合で、最初に調べる項目が分かる",
+            "meeting": "ブリーフ · ロット2412-B 不具合レビュー",
+            "time": "今日 15:00",
+            "participants": "参加者4名",
+            "heading": "過去の事例から、まず確認すべきこと",
+            "item1": "2号ラインの金型温度",
+            "item1Ref": "品質レビュー • 8月21日",
+            "item2": "サプライヤーの樹脂ロット",
+            "item2Ref": "サプライヤー打合せ • 9月30日",
+            "item3": "2号ラインのセンサー校正",
+            "item3Ref": "ライン定例 • 10月14日"
+          },
+          "manufacturing-change-impact": {
+            "category": "調達",
+            "title": "一つの変更が及ぼす影響を、先に把握できる",
+            "graphTitle": "関係性",
+            "changeLabel": "サプライヤー変更",
+            "changeValue": "樹脂A → 樹脂B",
+            "specLabel": "仕様",
+            "specValue": "QS-14 樹脂仕様",
+            "projectLabel": "プロジェクト",
+            "projectValue": "2号ライン試験",
+            "contractLabel": "契約",
+            "contractValue": "更新 · 1月15日",
+            "affects": "影響",
+            "underReview": "確認中",
+            "source": "出典 • サプライヤーレビュー（12月3日）"
+          },
+          "manufacturing-veteran-knowledge": {
+            "category": "製造",
+            "title": "熟練者の判断を、次の担当者が使える",
+            "heading": "2号ライン · シフト引き継ぎ",
+            "quote": "「異音がしたら、まずベアリングを確認」",
+            "row2": "保全レビュー",
+            "row2Tag": "8月21日",
+            "row3": "次のシフトに共有済み",
+            "row3Tag": "2号ライン"
+          },
+          "manufacturing-quality-to-customer": {
+            "category": "品質保証",
+            "title": "品質の問題を、顧客対応までつなげられる",
+            "heading": "ロット2412-B · フォローアップ",
+            "row1": "影響する出荷を確認",
+            "row1Tag": "2社",
+            "row2": "担当営業に連絡",
+            "row2Tag": "営業",
+            "row3": "顧客向けの案内を作成",
+            "row3Tag": "確認"
+          },
+          "leadership-stalled-projects": {
+            "category": "プロジェクトリーダー",
+            "title": "止まっている案件に、早く手を打てる",
+            "meeting": "ハルモ · PoC計画",
+            "date": "12月11日 • 10:20–11:00",
+            "participants": "参加者4名",
+            "blocked": "停止中のアクション 2件",
+            "action1": "PoCの範囲を確定",
+            "action1Owner": "川島",
+            "action1Due": "12月20日",
+            "action2": "PoC予算を承認",
+            "action2Owner": "田中 誠",
+            "action2Due": "12月22日"
+          },
+          "leadership-win-loss": {
+            "category": "経営",
+            "title": "勝ち方と負け方が、会社の知識になる",
+            "heading": "商談レビュー · 今四半期",
+            "row1": "予算への懸念",
+            "row1Count": "7件",
+            "row2": "導入時期",
+            "row2Count": "5件",
+            "row3": "サポート体制",
+            "row3Count": "3件"
+          },
+          "leadership-decision-meetings": {
+            "category": "プロジェクトリーダー",
+            "title": "会議が、決める場になる",
+            "heading": "ブリーフ · 展開計画",
+            "row1": "パイロット完了",
+            "row1Tag": "10ユーザー",
+            "row2": "追加導入の依頼",
+            "row2Tag": "50ユーザー",
+            "row3": "ローンチ日を承認",
+            "row3Tag": "未決"
+          },
+          "leadership-cross-department": {
+            "category": "部門責任者",
+            "title": "部門をまたぐ機会とリスクに、早く気づける",
+            "heading": "ローンチレビュー · 青葉",
+            "row1": "ローンチ日に遅れの恐れ",
+            "row1Tag": "10月1日",
+            "row2": "納品の遅延",
+            "row2Tag": "オペレーション",
+            "row3": "顧客に状況を説明",
+            "row3Tag": "営業"
+          }
         }
       },
       "ctaBand": {
-        "title": "次の会話から、Pulseを始めよう。",
-        "body": "Pulseをダウンロードして、会議の記録を始めましょう。チームでの導入をご検討中の方は、お気軽にご相談ください。"
+        "title": "次の会話から、Neuronを始めよう。",
+        "body": "Neuronをダウンロードして、会議の記録を始めましょう。チームでの導入をご検討中の方は、お気軽にご相談ください。"
       },
       "whyPulse": {
-        "eyebrow": "Pulseを選ぶ理由",
-        "title": "ChatGPTやClaudeを使っているのに、<g>なぜPulseが必要？</g>",
-        "tableCaption": "Pulseのコンテキストがない一般的なAIアシスタントとPulseの比較",
+        "eyebrow": "Neuronを選ぶ理由",
+        "title": "ChatGPTやClaudeを使っているのに、<br></br>なぜNeuronが必要？",
+        "tableCaption": "Neuronのコンテキストがない一般的なAIアシスタントとNeuronの比較",
         "workflow": "業務の流れ",
-        "withoutPulse": "Pulseのコンテキストなし",
+        "withoutPulse": "Neuronのコンテキストなし",
         "withPulse": "会議のコンテキストから、次の一手へ",
         "aiTools": "Copilot、Gemini、ChatGPT、Claude",
         "row1Label": "使い始め",
@@ -2981,16 +3126,15 @@
         "row5Label": "会議へのアクセス",
         "row5Without": "ソースごとの設定でアクセスを管理する",
         "row5Pulse": "回答に使うのは、あなたがアクセスできる会議だけ。",
-        "mcpTitle": "いつものAIに、Pulseをつなぐ",
-        "mcpBody": "<b>MCP</b>でPulseを接続すると、AIアシスタントがあなたのアクセスできる議事録をもとに質問に答えられるようになります。",
-        "mcpDiagram": "Claude、ChatGPT、Gemini、CopilotがMCP経由でPulseにつながる図",
+        "mcpTitle": "いつものAIに、Neuronをつなぐ",
+        "mcpBody": "MCPでNeuronを接続すると、AIアシスタントがあなたのアクセスできる議事録をもとに質問に答えられるようになります。",
+        "mcpDiagram": "Claude、ChatGPT、Gemini、CopilotがMCP経由でNeuronにつながる図",
         "mcp": "MCP",
-        "chatgpt": "ChatGPT",
-        "pulse": "Pulse"
+        "pulse": "Neuron"
       },
       "integrations": {
         "eyebrow": "連携",
-        "title": "チームで使っている<g>100以上のツール</g>とつながる。",
+        "title": "チームで使っている100以上のツールとつながる。",
         "subtitle": "フォローメールの下書き、チャットでの次のステップ共有、確認用のCRM更新案の準備まで。すべて議事録から。",
         "listLabel": "連携ツール",
         "kintone": "kintone",
@@ -3010,22 +3154,22 @@
       },
       "security": {
         "eyebrow": "セキュリティと管理",
-        "title": "大切な会話だから、<g>慎重に扱います。</g>",
+        "title": "大切な会話だから、慎重に扱います。",
         "subtitle": "ノートは最初は非公開です。共有する相手やスペースは、オーナーと招待されたメンバーが選べます。",
         "item1Title": "初期設定は非公開",
         "item1Body": "ノートは非公開から始まります。共有する相手やスペースはあなたが選べます。",
         "item2Title": "AIの学習には使いません",
         "item2Body": "会議の内容がAIモデルの学習に使われることはありません。",
         "item3Title": "権限に沿って回答",
-        "item3Body": "Pulseが参照するのは、あなたがアクセスできる会議だけです。",
+        "item3Body": "Neuronが参照するのは、あなたがアクセスできる会議だけです。",
         "item4Title": "文字起こし後に音声を削除",
         "item4Body": "文字起こしが完了すると録音は削除され、文字起こしだけが残ります。"
       },
       "finalCta": {
-        "title": "<g>次の会話から</g>、Pulseを使い始めましょう",
-        "downloadTitle": "Pulseをダウンロード",
+        "title": "次の会話から、Neuronを使い始めましょう",
+        "downloadTitle": "Neuronをダウンロード",
         "downloadBody": "まずは次の会議を記録するところから。",
-        "devicesAlt": "デスクトップモニターとノートPCで動作するPulse",
+        "devicesAlt": "デスクトップモニターとノートPCで動作するNeuron",
         "plansTitle": "個人にも、チームにも合うプラン",
         "plansBody": "個人での利用からチーム全体への導入まで。チームの規模や、支援したい業務についてお気軽にご相談ください。",
         "workspaceInitial": "青",
@@ -3034,7 +3178,7 @@
         "workspaceMembers": "7名"
       },
       "footer": {
-        "homeLabel": "Pulse ホーム",
+        "homeLabel": "Neuron ホーム",
         "navLabel": "フッター",
         "tagline": "会議のあとの仕事を前に進めるAIエージェント",
         "product": "プロダクト",
@@ -3042,7 +3186,7 @@
         "meetingBriefs": "会議前のブリーフ",
         "recording": "録音と文字起こし",
         "approvalActions": "承認ベースのアクション",
-        "askPulse": "Ask Pulse",
+        "askPulse": "Ask Neuron",
         "integrations": "連携",
         "useCases": "活用シーン",
         "sales": "営業",
@@ -3059,9 +3203,9 @@
         "security": "セキュリティ",
         "terms": "利用規約",
         "privacy": "プライバシーポリシー",
-        "copyright": "© 2026 Pulse. All rights reserved.",
-        "x": "PulseのXアカウント",
-        "linkedin": "PulseのLinkedIn"
+        "copyright": "© 2026 Neuron. All rights reserved.",
+        "x": "NeuronのXアカウント",
+        "linkedin": "NeuronのLinkedIn"
       }
     }
   }

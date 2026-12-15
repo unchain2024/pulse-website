@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Pulse — The context AI agent that starts with meeting notes",
-    "description": "Pulse is the context AI agent that starts with meeting notes. Connect conversations, company knowledge, and decisions—from meeting preparation to the next action."
+    "title": "Neuron — The context AI agent that starts with meeting notes",
+    "description": "Neuron is the context AI agent that starts with meeting notes. Connect conversations, company knowledge, and decisions—from meeting preparation to the next action."
   },
   "site": {
     "careers": {
@@ -15,7 +15,7 @@
         "reHumansBuildingHumans": "We're humans, building for humans",
         "buildingGreatProductRare": "Building a great product is rare. It takes a lot of care, love, and effort on the part of the people building it. We are a group of humans that care about each other, and make each other better.",
         "designedTokyoBuiltJapanese": "Designed in Tokyo, built for Japanese work",
-        "japaneseMeetingsJapaneseBusiness": "Japanese meetings, Japanese business tools, Japanese consent norms. Pulse is built for the Japanese workplace from day one.",
+        "japaneseMeetingsJapaneseBusiness": "Japanese meetings, Japanese business tools, Japanese consent norms. Neuron is built for the Japanese workplace from day one.",
         "design": "Design",
         "pd": "PD",
         "productDesignerTokyo": "<b>Product Designer</b><small>Tokyo</small>",
@@ -66,7 +66,7 @@
     },
     "customers": {
       "block1": {
-        "pulseTeam": "PULSE FOR YOUR TEAM",
+        "pulseTeam": "NEURON FOR YOUR TEAM",
         "everyConversationHasNext": "Every conversation has a next step.",
         "sales": "Sales",
         "meetingPrepCrmUpdates": "From meeting prep to CRM updates and follow-ups.",
@@ -84,9 +84,9 @@
     },
     "enterprise": {
       "heroL": {
-        "pulseEnterprise": "Pulse for Enterprise",
+        "pulseEnterprise": "Neuron for Enterprise",
         "turnMeetingNotesInto": "Turn meeting notes into company knowledge",
-        "pulseCapturesWhatMatters": "Pulse captures what matters and connects it to your teams' apps and AI tools, giving everyone the same context to work from. It works for all meeting types and platforms with built-in security and governance to reduce IT overhead.",
+        "pulseCapturesWhatMatters": "Neuron captures what matters and connects it to your teams' apps and AI tools, giving everyone the same context to work from. It works for all meeting types and platforms with built-in security and governance to reduce IT overhead.",
         "talkSales": "Talk to sales"
       },
       "block2": {
@@ -95,8 +95,8 @@
         "transcriptRedactionDeletionAvailable": "Transcript redaction and deletion available",
         "conversationDataNeverUsed": "Your conversation data is never used to train AI models",
         "chooseWhereDataGoes": "Choose where your data goes (like MCP, API and integrations)",
-        "notifyOthersWhenPulse": "Notify others when Pulse is taking notes",
-        "automaticNotificationsWhenPulse": "Automatic notifications for when Pulse is being used",
+        "notifyOthersWhenPulse": "Notify others when Neuron is taking notes",
+        "automaticNotificationsWhenPulse": "Automatic notifications for when Neuron is being used",
         "adminsCanTurnNotifications": "Admins can turn on notifications for everyone in the workspace",
         "soc2TypeIi": "<span><i></i>SOC 2 Type II</span><span><i></i>ISMS</span><span><i></i>GDPR</span><span><i></i>APPI</span>",
         "reAboutDetails": "We’re all about<br></br>the details",
@@ -110,11 +110,11 @@
         "donTJustFeed": "We don’t just feed transcripts into an AI model. We’ve built our own infrastructure to parse the nuances to capture intent, tone, and emphasis.",
         "zoomMeetT": "<i>zoom</i><i>Meet</i><i>T</i>",
         "builtWhereverConversationHappens": "Built for wherever the conversation happens",
-        "whetherSZoomTeams": "Whether it’s Zoom, Teams, GMeet, in person, on a call, over Slack Huddle, or even from your watch, Pulse can take notes."
+        "whetherSZoomTeams": "Whether it’s Zoom, Teams, GMeet, in person, on a call, over Slack Huddle, or even from your watch, Neuron can take notes."
       },
       "block3": {
         "transparencySecurityAdminControls": "Transparency,<br></br>security and<br></br>admin controls",
-        "mostImportantConversationsHappen": "The most important conversations happen in meetings and it’s important to keep that information safe. Pulse meets the bar for every enterprise and offers built-in tools to make sure that participants are informed and admins have control of how their data is handled.",
+        "mostImportantConversationsHappen": "The most important conversations happen in meetings and it’s important to keep that information safe. Neuron meets the bar for every enterprise and offers built-in tools to make sure that participants are informed and admins have control of how their data is handled.",
         "orgWideControls": "Org-wide controls",
         "controlSharingIntegrationsRetention": "Control sharing, integrations and retention per workspace.",
         "ssoScim": "SSO · SCIM",
@@ -123,7 +123,7 @@
         "prepBriefJotLine": "Prep with a Brief, jot a line during the call, and get actions and follow-ups afterwards. Adoption is fast because there is little to learn.",
         "seeNotepad": "See the notepad",
         "goodToolsSpreadPerson": "Good tools spread from<br></br>person to person",
-        "pulseSpreadsBottomUp": "Pulse spreads bottom-up: one person starts, colleagues see shared notes and follow. IT keeps that growth inside safe boundaries with admin controls."
+        "pulseSpreadsBottomUp": "Neuron spreads bottom-up: one person starts, colleagues see shared notes and follow. IT keeps that growth inside safe boundaries with admin controls."
       },
       "block4": {
         "questionsAnswers": "Questions and answers",
@@ -171,11 +171,11 @@
       "unchain2": "UNCHAIN株式会社",
       "unchain3": "UNCHAIN",
       "unchainInc2026": "© UNCHAIN, Inc. 2026",
-      "pulse": "Pulse",
+      "pulse": "Neuron",
       "tagline": "The context AI agent that starts with meeting notes."
     },
     "help": {
-      "breadcrumb": "Pulse / Help centre",
+      "breadcrumb": "Neuron / Help centre",
       "articleList": "Articles",
       "darkMode": "Dark mode",
       "lightMode": "Light mode",
@@ -189,7 +189,7 @@
       "toHelpCentre": "Go to the help centre →",
       "breadcrumbHelp": "Help",
       "lastUpdated": "Last updated:",
-      "eyebrow": "PULSE HELP CENTER",
+      "eyebrow": "NEURON HELP CENTER",
       "homeTitle": "What are you looking for?",
       "homeLead": "From first-time setup to everyday use.",
       "searchLabel": "Search help articles",
@@ -202,11 +202,11 @@
       "articleCount": "articles ↗",
       "backToHelp": "← Help centre",
       "searchHomeLink": "Search · help home ⌕",
-      "title": "Help centre — Pulse"
+      "title": "Help centre — Neuron"
     },
     "home": {
       "gOpening": {
-        "betaPulseTakesNext": "<span>BETA</span>Pulse takes the next step <span2>→</span2>",
+        "betaPulseTakesNext": "<span>BETA</span>Neuron takes the next step <span2>→</span2>",
         "meetingPrepNotesFollow": "The context AI agent<br></br>that starts with<br></br>meeting notes.",
         "aiNotepadConnectsConversations": "Understand the context behind your work.<br></br>From conversations and company knowledge to briefs, notes, and next actions.",
         "getStartedFreeSee": "<a>Get started free <span>→</span></a>",
@@ -230,7 +230,7 @@
         "myNotes": "My notes",
         "enhanced": "Enhanced",
         "sampleVideoCall": "Sample video call",
-        "stayConversationPulse": "<span><i></i><i></i><i></i><i></i><i></i></span><span2>Stay in the conversation</span2><small>Pulse</small>",
+        "stayConversationPulse": "<span><i></i><i></i><i></i><i></i><i></i></span><span2>Stay in the conversation</span2><small>Neuron</small>",
         "participantPresentation": "Participant A from the presentation",
         "participantBPresentation": "Participant B from the presentation",
         "toggleDemoMicrophone": "Toggle demo microphone",
@@ -249,7 +249,7 @@
         "useCalendarEventsCustomer": "Use calendar events, customer information, and earlier conversations to prepare attendee context and questions for this meeting.",
         "meeting": "In the meeting",
         "conversationNotesTogether": "Your conversation and notes, together.",
-        "transcribeAudioDeviceKeep": "Transcribe audio on your device and keep your notes and document links with the conversation. Pulse uses that context to organize even a few short notes.",
+        "transcribeAudioDeviceKeep": "Transcribe audio on your device and keep your notes and document links with the conversation. Neuron uses that context to organize even a few short notes.",
         "afterMeeting": "After the meeting",
         "notesNextStepsReady": "Notes and next steps, ready to review.",
         "organizeAgreementsOpenQuestions": "Prepare follow-up emails and tasks. Carry agreed terms, owners and deadlines into connected tools, and retain the reasoning and sources as company knowledge.",
@@ -267,7 +267,7 @@
         "builtAroundWork": "BUILT AROUND YOUR WORK",
         "whereverMeetHoweverWork": "Wherever you meet.<br></br>However you work.",
         "text": "01",
-        "captureWithoutMeetingBot": "<strong>Capture without a meeting bot.</strong><span>People attend the call. After explaining recording and confirming consent, Pulse captures audio on your device.</span>",
+        "captureWithoutMeetingBot": "<strong>Capture without a meeting bot.</strong><span>People attend the call. After explaining recording and confirming consent, Neuron captures audio on your device.</span>",
         "text2": "02",
         "useUsualMeetingApp": "<strong>Use your usual meeting app.</strong><span>Use the same notepad with Zoom, Google Meet, and Microsoft Teams by capturing audio on your device.</span>",
         "text3": "03",
@@ -280,7 +280,7 @@
         "salesTeamSync2": "<span>Sales team sync</span><b>2 people</b>",
         "participantPresentation": "Participant A from the presentation",
         "participantBPresentation": "Participant B from the presentation",
-        "pulseNotepad": "Pulse Notepad",
+        "pulseNotepad": "Neuron Notepad",
         "salesTeamSync": "Sales team sync",
         "reviewPilotConditionsNext": "• Review the pilot conditions next week<br></br>• Invite the implementation contact next time",
         "transcribingDeviceAudio": "<span><i></i><i></i><i></i><i></i><i></i></span><span2>Transcribing device audio</span2>",
@@ -289,7 +289,7 @@
         "googleMeet": "Google Meet",
         "microsoftTeams": "Microsoft Teams",
         "text6": "<i></i><i></i><i></i>",
-        "pulseZoomConversationsSame": "<span><i></i><i></i><i></i><i></i><i></i></span><strong>Pulse</strong><span2>Zoom conversations, in the same notepad.</span2>",
+        "pulseZoomConversationsSame": "<span><i></i><i></i><i></i><i></i><i></i></span><strong>Neuron</strong><span2>Zoom conversations, in the same notepad.</span2>",
         "whoCanAccessNote": "Who can access this note",
         "onlyMe": "Only me",
         "chooseWhatShare": "Choose what to share",
@@ -306,11 +306,11 @@
         "th": "TH",
         "kt": "KT",
         "re2": "RE",
-        "pulse": "<b>Pulse</b><span><i></i><i></i><i></i><i></i><i></i></span>",
+        "pulse": "<b>Neuron</b><span><i></i><i></i><i></i><i></i><i></i></span>",
         "captureComputerMicrophoneMeeting": "<strong>Capture with your computer microphone</strong><span>Meeting-room conversation</span>",
         "personInterviewNotes": "In-person interview / Notes",
         "reviewImplementationRequirementsDiscuss": "Review the implementation requirements.<br></br>Discuss pilot conditions for 20 sales users.",
-        "pulseTodaySMeetings": "<span>Pulse</span><span>Today’s meetings</span><span>09:58</span>",
+        "pulseTodaySMeetings": "<span>Neuron</span><span>Today’s meetings</span><span>09:58</span>",
         "text7": "10:00",
         "startingSoon": "Starting soon",
         "hokuseiTradingDiscovery2": "Hokusei Trading / Discovery",
@@ -318,29 +318,29 @@
         "briefReady": "Brief ready",
         "text8": "<i></i><i></i><i></i><i></i><i></i>",
         "meetingDetected": "Meeting detected",
-        "pulseStartedRecordingDevice": "Pulse started recording on your device.",
+        "pulseStartedRecordingDevice": "Neuron started recording on your device.",
         "recording0008": "Recording · 00:08",
         "stopDemoRecording": "Stop demo recording",
         "interactiveSampleNoReal": "Interactive sample. No real audio is recorded.",
         "interactiveFeatureSamplesNo": "Interactive feature samples. No audio is recorded or shared.",
-        "calendarConnected": "<strong>Syncs with your calendar.</strong><span>Pulse finds upcoming meetings and lets you know when it is time. Start taking notes in one click, with a brief that brings together your attendees and past conversations.</span>"
+        "calendarConnected": "<strong>Syncs with your calendar.</strong><span>Neuron finds upcoming meetings and lets you know when it is time. Start taking notes in one click, with a brief that brings together your attendees and past conversations.</span>"
       },
       "pulseVocabulary": {
         "companyIndustryContext": "COMPANY & INDUSTRY CONTEXT",
         "learnCompanySLanguage": "Learn your company’s language.<br></br>Understand the meaning.",
-        "internalShorthandProductNames": "Internal shorthand, product names, and industry terminology. Pulse maps relationships across meetings, email, CRM, and documents to understand what each term refers to and means in your work.",
+        "internalShorthandProductNames": "Internal shorthand, product names, and industry terminology. Neuron maps relationships across meetings, email, CRM, and documents to understand what each term refers to and means in your work.",
         "buildCompanyDictionaryMeanings": "Build a company dictionary of meanings and pronunciations for transcription, notes, and future briefs, drawing on documents and new conversations.",
         "howContextLayerWorks": "How the context layer works ↗"
       },
       "pulseAiHandoff": {
-        "pulseMcp": "Pulse × MCP",
+        "pulseMcp": "Neuron × MCP",
         "connectContextAiThrough": "Connect your context<br></br>to AI through MCP.",
         "makeConnectedMeetingsDocuments": "Make connected meetings, documents, and decisions available to your AI tools, including past agreements and open questions.",
         "exploreIntegrationsTechnology": "Explore integrations & technology ↗",
         "claude": "Claude",
         "chatgpt": "ChatGPT",
         "cursor": "Cursor",
-        "pulseMeetingContext": "<span>Pulse</span><span>Meeting context ↗</span>",
+        "pulseMeetingContext": "<span>Neuron</span><span>Meeting context ↗</span>",
         "helpPrepareNextProposal": "Help prepare our next proposal for Hokusei.",
         "contextCarryForward": "CONTEXT TO CARRY FORWARD",
         "hokuseiPilotEvaluation": "Hokusei / Pilot evaluation",
@@ -353,7 +353,7 @@
         "diagramAi": "Your everyday AI",
         "diagramRequest": "Request context",
         "diagramResponse": "Return it with sources",
-        "diagramLayer": "Pulse context layer",
+        "diagramLayer": "Neuron context layer",
         "diagramMeaning": "Shared meanings",
         "diagramRelations": "Connections & reasons",
         "diagramSources": "Original sources",
@@ -368,8 +368,8 @@
         "firstTimeSetupConnect": "<a>First-time setup <span>↗</span></a><a2>Connect your calendar <span>↗</span></a2><a3>Recording and consent <span>↗</span></a3>"
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Try Pulse.",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Try Neuron.",
         "startFreeTrialBook": "<a>Start a free trial</a>"
       },
       "capabilityViews": {
@@ -510,7 +510,7 @@
         "bot": "Recording bot",
         "person": "Participant",
         "noBot": "No bot needs to join",
-        "local": "Pulse captures on your device",
+        "local": "Neuron captures on your device",
         "appTitle": "Keep meeting where you do.",
         "appNote": "Your usual meeting apps. One place for your notes.",
         "privateTitle": "Your knowledge. Context for the people you choose.",
@@ -530,8 +530,8 @@
         "quoteC": "I’ll prepare the terms.",
         "quoteD": "Let’s share them by Friday.",
         "toolsTitle": "Your work, connected.",
-        "toolsNote": "CRM, email, chat and documents become context in Pulse.",
-        "context": "Context in Pulse",
+        "toolsNote": "CRM, email, chat and documents become context in Neuron.",
+        "context": "Context in Neuron",
         "toolsFoot": "Prepare → Understand → Follow through",
         "scroll": "Scroll to explore",
         "sample": "Illustrative product experience"
@@ -629,7 +629,7 @@
         "friday": "Friday",
         "apply": "Update Salesforce",
         "applied": "Updated (sample)",
-        "knowledge": "The reasoning and sources are also retained in Pulse knowledge.",
+        "knowledge": "The reasoning and sources are also retained in Neuron knowledge.",
         "footerLine": "The context AI agent that starts with meeting notes.",
         "attendees": "3 participants",
         "pause": "Pause animation",
@@ -638,7 +638,7 @@
       },
       "editorial": {
         "teams": "Helping every team\nmove the work forward.",
-        "teamLabel": "WAYS TO USE PULSE",
+        "teamLabel": "WAYS TO USE NEURON",
         "featureLabel": "FEATURES",
         "trial": "Start your free trial",
         "download": "Download free",
@@ -672,14 +672,14 @@
     },
     "integrations": {
       "v6PageHero": {
-        "pulseConnectors": "PULSE CONNECTORS",
+        "pulseConnectors": "NEURON CONNECTORS",
         "over100ConnectorsConfigured": "Over 100 connectors.<br></br>Configured for your business.",
         "moreThan100Connectors": "More than 100 connectors are ready.<br></br>We customize them to your tools, data fields, and workflows.",
         "discussIntegrationsExploreTechnology": "<a>Discuss your integrations</a><a2>Explore the technology</a2>"
       },
       "v6Catalog": {
         "selectionConnectors": "A selection of our connectors.",
-        "bringEmailCustomerData": "Bring email, customer data, and internal documents into Pulse context.",
+        "bringEmailCustomerData": "Bring email, customer data, and internal documents into Neuron context.",
         "searchConnectors": "Search connectors",
         "searchConnectors2": "Search connectors",
         "connectorCategory": "Connector category",
@@ -773,7 +773,7 @@
       },
       "technology": {
         "unchainTechnology": "UNCHAIN TECHNOLOGY",
-        "contextLayerBehindPulse": "The context layer<br></br>behind Pulse.",
+        "contextLayerBehindPulse": "The context layer<br></br>behind Neuron.",
         "connectMeetingsEmailDocuments": "Connect meetings, email, and documents through people, projects, and decisions. Follow a project to its conversations, decision sources, and next actions.",
         "contextGraph": "CONTEXT GRAPH",
         "followConnections": "Follow the connections.",
@@ -783,7 +783,7 @@
         "decision": "Decision",
         "nextAction": "Next action",
         "sourceRecordsPeopleProjects": "<span>Source records</span><span2>People, projects & terms</span2><span3>Statements, decisions & actions</span3><small>Select a node to inspect its connections and sources.</small>",
-        "pulseContextLayer": "Pulse<br></br><small>CONTEXT LAYER</small>",
+        "pulseContextLayer": "Neuron<br></br><small>CONTEXT LAYER</small>",
         "attended": "Attended",
         "recordsStatement": "Records a statement",
         "matchesProject": "Matches project",
@@ -858,8 +858,8 @@
         "checkConnectedInformationSources": "Check connected information and sources in briefs and notes."
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Try Pulse.",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Try Neuron.",
         "startFreeTrialBook": "<a>Start a free trial</a>"
       },
       "ontology": {
@@ -915,8 +915,8 @@
       }
     },
     "navbar": {
-      "pulseUnchain": "Pulse by UNCHAIN",
-      "pulse": "Pulse",
+      "pulseUnchain": "Neuron by UNCHAIN",
+      "pulse": "Neuron",
       "mainNavigation": "Main navigation",
       "product": "Product",
       "solutions": "Solutions",
@@ -933,7 +933,7 @@
     },
     "notepad": {
       "v6PageHero": {
-        "pulseNotepad": "PULSE NOTEPAD",
+        "pulseNotepad": "NEURON NOTEPAD",
         "recordConversationConnectContext": "Record the conversation.<br></br>Connect the context.",
         "prepareCalendarOrganizeConversations": "Prepare from your calendar and organize conversations with notes.<br></br>Handle follow-up, share knowledge, and ask questions in one notepad.",
         "startFreeTrialIntegrations": "<a>Start a free trial</a><a2>Integrations & technology</a2>",
@@ -957,7 +957,7 @@
         "detectCalendarEventsMeetings": "Detect calendar events and meetings on your device to start recording. Check the recording status and stop at any time.",
         "noBotInvitationsOr": "No bot invitations or meeting links to paste.",
         "seeRecordingStatusStop": "See the recording status and stop at any time.",
-        "pulseTodaySMeetings": "<span>Pulse</span><span>Today’s meetings</span><span>09:58</span>",
+        "pulseTodaySMeetings": "<span>Neuron</span><span>Today’s meetings</span><span>09:58</span>",
         "text": "10:00",
         "startingSoon": "Starting soon",
         "hokuseiTradingDiscovery": "Hokusei Trading / Discovery",
@@ -965,7 +965,7 @@
         "briefReady": "Brief ready",
         "text2": "<i></i><i></i><i></i><i></i><i></i>",
         "meetingDetected": "Meeting detected",
-        "pulseStartedRecordingDevice": "Pulse started recording on your device.",
+        "pulseStartedRecordingDevice": "Neuron started recording on your device.",
         "recording0008": "Recording · 00:08",
         "stopDemoRecording": "Stop demo recording",
         "interactiveSampleNoReal": "Interactive sample. No real audio is recorded."
@@ -983,7 +983,7 @@
       "terminology": {
         "companyIndustryContext": "COMPANY & INDUSTRY CONTEXT",
         "companySLanguageIndustry": "Your company’s language.<br></br>Your industry’s meaning.",
-        "internalShorthandKnownFew": "Internal shorthand known to a few colleagues. Specialized language used in your industry. Pulse connects meetings, email, CRM, and internal documents to understand what a term refers to and how it is used.",
+        "internalShorthandKnownFew": "Internal shorthand known to a few colleagues. Specialized language used in your industry. Neuron connects meetings, email, CRM, and internal documents to understand what a term refers to and how it is used.",
         "organizeMeaningsPronunciationsConnected": "Organize meanings and pronunciations from connected sources, then use them in transcription, notes, and meeting briefs.",
         "howContextLayerWorks": "How the context layer works ↗"
       },
@@ -998,11 +998,11 @@
         "askAboutAccountHistory": "Ask about account history or open questions across meetings and related materials. Answers reference sources within your access permissions."
       },
       "pulseAiHandoff": {
-        "pulseMcp": "Pulse × MCP",
+        "pulseMcp": "Neuron × MCP",
         "connectContextAiThrough": "Connect your context<br></br>to AI through MCP.",
         "makeConnectedMeetingsDocuments": "Make connected meetings, documents, and decisions available to your AI tools, including past agreements and open questions.",
         "exploreIntegrationsTechnology": "Explore integrations & technology ↗",
-        "pulseMeetingContext": "<span>Pulse</span><span>Meeting context ↗</span>",
+        "pulseMeetingContext": "<span>Neuron</span><span>Meeting context ↗</span>",
         "helpPrepareNextProposal": "Help prepare our next proposal for Hokusei.",
         "contextCarryForward": "CONTEXT TO CARRY FORWARD",
         "hokuseiPilotEvaluation": "Hokusei / Pilot evaluation",
@@ -1014,15 +1014,15 @@
         "copyContext": "Copy context"
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Try Pulse.",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Try Neuron.",
         "startFreeTrialBook": "<a>Start a free trial</a>"
       }
     },
     "pricing": {
       "v6PageHero": {
         "pricing": "PRICING",
-        "plansPulse": "Plans for Pulse.",
+        "plansPulse": "Plans for Neuron.",
         "startFreeTrial": "Start with a free trial."
       },
       "v6PlansSection": {
@@ -1093,8 +1093,8 @@
         "reviewTeamSizeTools": "We review your team size, tools, and administration and sharing requirements to propose the right configuration. <a>Contact us ↗</a>"
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Try Pulse.",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Try Neuron.",
         "startFreeTrialBook": "<a>Start a free trial</a>"
       }
     },
@@ -1103,7 +1103,7 @@
         "title": "Privacy policy",
         "updated": "Last Updated: December 8, 2026",
         "intro": [
-          "UNCHAIN, Inc. (“we”) handles personal information in the meeting-notes service “Pulse” (the web app, the desktop apps, our sign-in service “Pulse ID” and this website; together, the “Service”) in accordance with Japan's Act on the Protection of Personal Information (the “APPI”) and other applicable laws, as set out in this policy."
+          "UNCHAIN, Inc. (“we”) handles personal information in the meeting-notes service “Neuron” (the web app, the desktop apps, our sign-in service “Neuron ID” and this website; together, the “Service”) in accordance with Japan's Act on the Protection of Personal Information (the “APPI”) and other applicable laws, as set out in this policy."
         ],
         "sections": [
           {
@@ -1242,7 +1242,7 @@
                 "h3": "Where data is stored"
               },
               {
-                "p": "The Service's database (including Pulse ID), the application runtime, the storage for meeting audio and library files, and the database backups are all in Japan (Tokyo). These providers (Supabase, Vercel and Wasabi) are US companies."
+                "p": "The Service's database (including Neuron ID), the application runtime, the storage for meeting audio and library files, and the database backups are all in Japan (Tokyo). These providers (Supabase, Vercel and Wasabi) are US companies."
               },
               {
                 "h3": "Information handled outside Japan"
@@ -1298,7 +1298,7 @@
                       "May be kept without a time limit. When an organisation's admin sets a retention period, audio past the period is deleted. The desktop app keeps the original file of a recording it could not send on your computer"
                     ],
                     [
-                      "Sign-in records (Pulse ID)",
+                      "Sign-in records (Neuron ID)",
                       "90 days"
                     ],
                     [
@@ -1441,7 +1441,7 @@
                 "h3": "If you are an external person (for example, the other side of a meeting)"
               },
               {
-                "p": "Information about people outside an organisation that uses Pulse, such as meeting participants or business contacts, is that organisation's Customer Data. Please send requests for disclosure, correction, deletion or suspension of use to the organisation that recorded the information. If you contact us directly, we will pass your request to the organisation concerned and help it respond."
+                "p": "Information about people outside an organisation that uses Neuron, such as meeting participants or business contacts, is that organisation's Customer Data. Please send requests for disclosure, correction, deletion or suspension of use to the organisation that recorded the information. If you contact us directly, we will pass your request to the organisation concerned and help it respond."
               },
               {
                 "p": "An organisation's admins can export the data about a specific person (as JSON) and delete everything about that person in the Service. A deleted person is excluded from further recording so that their information is not rebuilt from later meetings."
@@ -1455,7 +1455,7 @@
                 "p": "This website (www.pulse.co.jp) uses no cookies for analytics or advertising. It keeps the parameters showing how you reached it (such as utm_source) in your browser's session storage while you browse, and sends them with an enquiry."
               },
               {
-                "p": "The web app and Pulse ID use cookies to keep you signed in and to remember display settings. The web app also uses PostHog's cookies and local storage for usage analytics. If you turn cookies off in your browser, you may not be able to sign in."
+                "p": "The web app and Neuron ID use cookies to keep you signed in and to remember display settings. The web app also uses PostHog's cookies and local storage for usage analytics. If you turn cookies off in your browser, you may not be able to sign in."
               },
               {
                 "p": "The information sent from your device to outside providers, the recipients and the purposes are published in our <external>notice on external transmission</external>."
@@ -1500,15 +1500,15 @@
       },
       "block2": {
         "basics": "The basics",
-        "pulseAppDesktopMacos": "Pulse is an app for Desktop (macOS and Windows). You sign in with Google or with an email address and password, and it integrates with your Google or Microsoft 365 calendar.",
-        "haveManuallyStartPulse": "Recording starts when you click. Only if you turn on “Start recording automatically” (off by default) does Pulse start recording by itself, when the call of a scheduled meeting begins. Pulse then accesses your microphone audio, and audio on your computer, and transcribes it. It does not add a bot to your video call.",
-        "pulseWorksAnyMeeting": "Pulse works with any meeting platform. Zoom, Meet, Teams, you name it.",
-        "pulseUsesBestClass": "Pulse uses best-in-class transcription providers and AI providers to summarize your meeting.",
+        "pulseAppDesktopMacos": "Neuron is an app for Desktop (macOS and Windows). You sign in with Google or with an email address and password, and it integrates with your Google or Microsoft 365 calendar.",
+        "haveManuallyStartPulse": "Recording starts when you click. Only if you turn on “Start recording automatically” (off by default) does Neuron start recording by itself, when the call of a scheduled meeting begins. Neuron then accesses your microphone audio, and audio on your computer, and transcribes it. It does not add a bot to your video call.",
+        "pulseWorksAnyMeeting": "Neuron works with any meeting platform. Zoom, Meet, Teams, you name it.",
+        "pulseUsesBestClass": "Neuron uses best-in-class transcription providers and AI providers to summarize your meeting.",
         "modelTraining": "Model training",
         "doNotAllowThird": "We do not allow third parties (like OpenAI or Anthropic) to use your data to train their AI models.",
-        "pulseDoesNotTrain": "Pulse does not train on your data either.",
+        "pulseDoesNotTrain": "Neuron does not train on your data either.",
         "retentionYouDecide": "You decide how long data is kept",
-        "retentionDefaultBody": "By default, Pulse may keep your data, including meeting audio, transcripts and notes, without a time limit. To opt out, an admin sets your organisation's retention period (6, 12, 24 or 36 months), and data older than that is deleted automatically. You can also delete notes or your account at any time.",
+        "retentionDefaultBody": "By default, Neuron may keep your data, including meeting audio, transcripts and notes, without a time limit. To opt out, an admin sets your organisation's retention period (6, 12, 24 or 36 months), and data older than that is deleted automatically. You can also delete notes or your account at any time.",
         "controlWhoSeesNotes": "You control who sees your notes",
         "userControlWhoSees": "As a user, you control who sees your notes. Notes are private by default, until you choose to share them with others.",
         "canDeleteIndividualNotes": "You can delete individual notes, or request deletion of all your data at any time.",
@@ -1532,20 +1532,20 @@
       },
       "block3": {
         "dataSecurity": "Data Security",
-        "howDoesPulseSecure": "How does Pulse secure customer data?",
+        "howDoesPulseSecure": "How does Neuron secure customer data?",
         "encryptionRestTransitLeast": "Encryption at rest and in transit, least-privilege access, two-step verification, audit logs and vulnerability scanning.",
-        "doesPulseWorkLocally": "Does Pulse work locally or send data to the cloud?",
+        "doesPulseWorkLocally": "Does Neuron work locally or send data to the cloud?",
         "audioCapturedLocallySent": "Audio is captured locally and sent encrypted to the cloud for transcription and summarization.",
-        "howDoesPulseManage": "How does Pulse manage security vulnerabilities?",
+        "howDoesPulseManage": "How does Neuron manage security vulnerabilities?",
         "regularDependencyScanningPublic": "Regular dependency scanning and a public vulnerability disclosure policy.",
-        "doesPulseConductPenetration": "Does Pulse conduct penetration testing?",
+        "doesPulseConductPenetration": "Does Neuron conduct penetration testing?",
         "annualThirdPartyPenetration": "Annual third-party penetration tests are planned.",
-        "doesPulseHaveAny": "Does Pulse have any security certifications?",
+        "doesPulseHaveAny": "Does Neuron have any security certifications?",
         "soc2TypeIi": "ISO/IEC 27001 (ISMS) is in progress, and SOC 2 is planned for 2027.",
         "howCanIReport": "How can I report security vulnerabilities?",
         "emailSecurityLlFollow": "Email security@ and we'll follow our disclosure policy.",
         "twoStepVerification": "Do you support two-step verification?",
-        "twoStepVerificationAnswer": "Yes. You can turn on two-step verification with an authenticator app (codes plus backup codes) in Pulse ID; once it is on, signing in with a password asks for a code. Our staff's admin tools require it. SSO/SAML is not supported at this time."
+        "twoStepVerificationAnswer": "Yes. You can turn on two-step verification with an authenticator app (codes plus backup codes) in Neuron ID; once it is on, signing in with a password asks for a code. Our staff's admin tools require it. SSO/SAML is not supported at this time."
       },
       "block4": {
         "dataStorageProcessing": "Data Storage & Processing",
@@ -1579,14 +1579,14 @@
     },
     "shell": {
       "skipToContent": "Skip to content",
-      "productScreen": "Pulse product screen",
+      "productScreen": "Neuron product screen",
       "close": "Close ✕"
     },
     "solutions_customer_success": {
       "v6PageHero": {
         "useCases": "Use cases",
         "salesCustomerSuccessMarketing": "<a>Sales</a><a2>Customer success</a2><a3>Marketing</a3><a4>Operations</a4><a5>HR & talent</a5><a6>Product & engineering</a6>",
-        "pulseCustomerSuccess": "PULSE / Customer success",
+        "pulseCustomerSuccess": "NEURON / Customer success",
         "customerConversationsOrganizedAccount": "Customer conversations, organized by account.",
         "recordCheckInsOnboarding": "Record check-ins and onboarding calls, with customer requests and follow-up status in one place.",
         "bookDemoExploreProduct": "<a2>Explore the product</a2>"
@@ -1604,8 +1604,8 @@
         "interactiveProductExample": "Interactive product example."
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Try Pulse.",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Try Neuron.",
         "startFreeTrialBook": "<a>Start a free trial</a>"
       }
     },
@@ -1613,7 +1613,7 @@
       "v6PageHero": {
         "useCases": "Use cases",
         "salesCustomerSuccessMarketing": "<a>Sales</a><a2>Customer success</a2><a3>Marketing</a3><a4>Operations</a4><a5>HR & talent</a5><a6>Product & engineering</a6>",
-        "pulseHrTalent": "PULSE / HR & talent",
+        "pulseHrTalent": "NEURON / HR & talent",
         "notesInterviewsOneOnes": "Notes for interviews and one-to-ones.",
         "organizeConversationsNotesThen": "Organize conversations and notes, then prepare follow-up questions and messages.",
         "bookDemoExploreProduct": "<a2>Explore the product</a2>"
@@ -1631,8 +1631,8 @@
         "interactiveProductExample": "Interactive product example."
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Try Pulse.",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Try Neuron.",
         "startFreeTrialBook": "<a>Start a free trial</a>"
       }
     },
@@ -1640,7 +1640,7 @@
       "v6PageHero": {
         "useCases": "Use cases",
         "salesCustomerSuccessMarketing": "<a>Sales</a><a2>Customer success</a2><a3>Marketing</a3><a4>Operations</a4><a5>HR & talent</a5><a6>Product & engineering</a6>",
-        "pulseMarketing": "PULSE / Marketing",
+        "pulseMarketing": "NEURON / Marketing",
         "recordInterviewsReferenceSource": "Record interviews. Reference the source.",
         "organizeCustomerInterviewsRelated": "Organize customer interviews and related materials, with source statements grouped by topic.",
         "bookDemoExploreProduct": "<a2>Explore the product</a2>"
@@ -1658,8 +1658,8 @@
         "interactiveProductExample": "Interactive product example."
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Try Pulse.",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Try Neuron.",
         "startFreeTrialBook": "<a>Start a free trial</a>"
       }
     },
@@ -1667,7 +1667,7 @@
       "v6PageHero": {
         "useCases": "Use cases",
         "salesCustomerSuccessMarketing": "<a>Sales</a><a2>Customer success</a2><a3>Marketing</a3><a4>Operations</a4><a5>HR & talent</a5><a6>Product & engineering</a6>",
-        "pulseOperations": "PULSE / Operations",
+        "pulseOperations": "NEURON / Operations",
         "recordDecisionsOutstandingActions": "Record decisions and outstanding actions.",
         "organizeAgreementsDecisionSources": "Organize agreements, decision sources, and next steps from recurring and project meetings.",
         "bookDemoExploreProduct": "<a2>Explore the product</a2>"
@@ -1685,8 +1685,8 @@
         "interactiveProductExample": "Interactive product example."
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Try Pulse.",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Try Neuron.",
         "startFreeTrialBook": "<a>Start a free trial</a>"
       }
     },
@@ -1694,7 +1694,7 @@
       "v6PageHero": {
         "useCases": "Use cases",
         "salesCustomerSuccessMarketing": "<a>Sales</a><a2>Customer success</a2><a3>Marketing</a3><a4>Operations</a4><a5>HR & talent</a5><a6>Product & engineering</a6>",
-        "pulseProductEngineering": "PULSE / Product & engineering",
+        "pulseProductEngineering": "NEURON / Product & engineering",
         "linkRequirementsDecisionsConversations": "Link requirements and decisions to conversations.",
         "organizeDecisionsOpenQuestions": "Organize decisions, open questions, and requirements from customer calls and reviews.",
         "bookDemoExploreProduct": "<a2>Explore the product</a2>"
@@ -1712,8 +1712,8 @@
         "interactiveProductExample": "Interactive product example."
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Try Pulse.",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Try Neuron.",
         "startFreeTrialBook": "<a>Start a free trial</a>"
       }
     },
@@ -1721,7 +1721,7 @@
       "v6PageHero": {
         "useCases": "Use cases",
         "salesCustomerSuccessMarketing": "<a>Sales</a><a2>Customer success</a2><a3>Marketing</a3><a4>Operations</a4><a5>HR & talent</a5><a6>Product & engineering</a6>",
-        "pulseSales": "PULSE / Sales",
+        "pulseSales": "NEURON / Sales",
         "meetingPrepNotesFollow": "The context AI agent<br></br>that starts with<br></br>meeting notes.",
         "prepareBriefsCustomerContext": "Prepare briefs from customer context, record sales conversations, and draft email and CRM updates.",
         "bookDemoExploreProduct": "<a2>Explore the product</a2>"
@@ -1739,8 +1739,8 @@
         "interactiveProductExample": "Interactive product example."
       },
       "v6End": {
-        "pulseUnchain": "PULSE BY UNCHAIN",
-        "tryPulse": "Try Pulse.",
+        "pulseUnchain": "NEURON BY UNCHAIN",
+        "tryPulse": "Try Neuron.",
         "startFreeTrialBook": "<a>Start a free trial</a>"
       }
     },
@@ -1749,7 +1749,7 @@
         "title": "Subprocessors",
         "updated": "Last Updated: November 9, 2026",
         "intro": [
-          "To provide Pulse, UNCHAIN, Inc. (“we”) entrusts part of the processing of Customer Data (meeting audio, transcripts, notes, imported calendar events, email and chat, and so on) and account information to the following providers (subprocessors).",
+          "To provide Neuron, UNCHAIN, Inc. (“we”) entrusts part of the processing of Customer Data (meeting audio, transcripts, notes, imported calendar events, email and chat, and so on) and account information to the following providers (subprocessors).",
           "The database, the application runtime, the storage for audio and files, and the backups are all in Japan (Tokyo). AI processing, transcription, live captions, usage analytics and payments are carried out by US providers, mainly in the United States. Some providers do not fix the country where they process data and may process it outside the United States (see “Where it is processed” in the table below). Notification emails are sent from Japan (Tokyo). For transfers to third parties in foreign countries, see “6. Service providers and third parties in foreign countries” in our <privacy>Privacy policy</privacy>."
         ],
         "sections": [
@@ -1767,13 +1767,13 @@
                   "rows": [
                     [
                       "Vercel (United States)",
-                      "Runtime for the web app and Pulse ID; storage for meeting audio and library files (private storage); routing calls to the AI providers (AI Gateway)",
+                      "Runtime for the web app and Neuron ID; storage for meeting audio and library files (private storage); routing calls to the AI providers (AI Gateway)",
                       "Information the Service handles (while processing it), meeting audio before transcription, library files",
                       "Japan (Tokyo). Workflow run records (IDs, counts and the like; no meeting content) are stored in the United States. The AI Gateway routes calls to the AI providers below and may handle them at Vercel locations outside Japan; calls through the AI Gateway are not pinned to a country"
                     ],
                     [
                       "Supabase (United States)",
-                      "Database (the web app and Pulse ID)",
+                      "Database (the web app and Neuron ID)",
                       "All stored information",
                       "Japan (Tokyo)"
                     ],
@@ -1827,7 +1827,7 @@
                     ],
                     [
                       "Resend (United States)",
-                      "Sending notice emails (confirmation of account deletion, change of billing contact and similar) and invitation emails, which may go to people who do not use Pulse yet",
+                      "Sending notice emails (confirmation of account deletion, change of billing contact and similar) and invitation emails, which may go to people who do not use Neuron yet",
                       "Recipient's email address, email body; for an invitation, the inviter's name, the organisation's name and the invitation link (never the content or title of a note)",
                       "Emails are sent from Japan (Tokyo); delivery records are stored in the United States"
                     ]
@@ -1877,7 +1877,7 @@
         "title": "External transmission",
         "updated": "Last Updated: November 3, 2026",
         "intro": [
-          "In line with Article 27-12 of Japan's Telecommunications Business Act, UNCHAIN, Inc. (“we”) publishes below what information is sent from the devices of people using our website and Pulse to outside providers, who receives it, and why."
+          "In line with Article 27-12 of Japan's Telecommunications Business Act, UNCHAIN, Inc. (“we”) publishes below what information is sent from the devices of people using our website and Neuron to outside providers, who receives it, and why."
         ],
         "sections": [
           {
@@ -1905,10 +1905,10 @@
             ]
           },
           {
-            "heading": "2. Pulse (the web app, Pulse ID and the desktop apps)",
+            "heading": "2. Neuron (the web app, Neuron ID and the desktop apps)",
             "blocks": [
               {
-                "p": "The Pulse web app (app.pulse.co.jp), Pulse ID (auth.pulse.co.jp) and the desktop apps (macOS, Windows) send the following."
+                "p": "The Neuron web app (app.pulse.co.jp), Neuron ID (auth.pulse.co.jp) and the desktop apps (macOS, Windows) send the following."
               },
               {
                 "table": {
@@ -1961,8 +1961,8 @@
             "blocks": [
               {
                 "ul": [
-                  "<b>PostHog</b>: Pulse has no setting to turn it off. Blocking requests to app.pulse.co.jp/ingest with a browser extension or similar stops your browser from sending (this does not work inside the desktop apps). To have your analytics data deleted, contact <mail>privacy@the-unchain.com</mail>.",
-                  "<b>Live captions (ElevenLabs, AssemblyAI)</b>: an organisation's admin can turn live captions off in Pulse's settings.",
+                  "<b>PostHog</b>: Neuron has no setting to turn it off. Blocking requests to app.pulse.co.jp/ingest with a browser extension or similar stops your browser from sending (this does not work inside the desktop apps). To have your analytics data deleted, contact <mail>privacy@the-unchain.com</mail>.",
+                  "<b>Live captions (ElevenLabs, AssemblyAI)</b>: an organisation's admin can turn live captions off in Neuron's settings.",
                   "<b>Contact form (Web3Forms)</b>: you can email contact@the-unchain.com instead of using the form.",
                   "<b>Stripe, Google and integrations</b>: nothing is sent unless you use these features."
                 ]
@@ -1990,7 +1990,7 @@
             "heading": "1. Scope",
             "blocks": [
               {
-                "p": "These terms govern use of the meeting-notes service “Pulse” (the “Service”) provided by UNCHAIN, Inc. (“we”). By using the Service you agree to these terms."
+                "p": "These terms govern use of the meeting-notes service “Neuron” (the “Service”) provided by UNCHAIN, Inc. (“we”). By using the Service you agree to these terms."
               }
             ]
           },
@@ -2150,26 +2150,26 @@
       }
     },
     "titles": {
-      "home": "Pulse — The context AI agent that starts with meeting notes",
-      "notepad": "Pulse — The context AI agent that starts with meeting notes",
-      "integrations": "Integrations — Pulse",
-      "pricing": "Pricing — Pulse",
-      "enterprise": "Enterprise — Pulse",
-      "security": "Security — Pulse",
-      "demo": "Book a demo — Pulse",
-      "waitlist": "Waitlist — Pulse",
-      "customers": "Use cases — Pulse",
-      "careers": "Careers — Pulse",
-      "terms": "Terms — Pulse",
-      "privacy": "Privacy — Pulse",
-      "subprocessors": "Subprocessors — Pulse",
-      "external_transmission": "External transmission — Pulse",
-      "solutions_sales": "Sales — Pulse",
-      "solutions_customer_success": "Customer Success — Pulse",
-      "solutions_marketing": "Marketing — Pulse",
-      "solutions_operations": "Operations — Pulse",
-      "solutions_hr": "Hr — Pulse",
-      "solutions_product": "Product — Pulse"
+      "home": "Neuron — The context AI agent that starts with meeting notes",
+      "notepad": "Neuron — The context AI agent that starts with meeting notes",
+      "integrations": "Integrations — Neuron",
+      "pricing": "Pricing — Neuron",
+      "enterprise": "Enterprise — Neuron",
+      "security": "Security — Neuron",
+      "demo": "Book a demo — Neuron",
+      "waitlist": "Waitlist — Neuron",
+      "customers": "Use cases — Neuron",
+      "careers": "Careers — Neuron",
+      "terms": "Terms — Neuron",
+      "privacy": "Privacy — Neuron",
+      "subprocessors": "Subprocessors — Neuron",
+      "external_transmission": "External transmission — Neuron",
+      "solutions_sales": "Sales — Neuron",
+      "solutions_customer_success": "Customer Success — Neuron",
+      "solutions_marketing": "Marketing — Neuron",
+      "solutions_operations": "Operations — Neuron",
+      "solutions_hr": "Hr — Neuron",
+      "solutions_product": "Product — Neuron"
     },
     "waitlist": {
       "block1": {
@@ -2204,7 +2204,8 @@
       }
     },
     "contact": {
-      "title": "Contact Pulse",
+      "title": "Contact Neuron",
+      "eyebrow": "Contact",
       "intro": "Get in touch about a free trial, your team’s rollout, or product questions.",
       "name": "Name",
       "company": "Company",
@@ -2246,7 +2247,7 @@
         "yourBrief": "Your brief",
         "open": "What to confirm today",
         "notes": "My notes",
-        "organized": "Organized by Pulse",
+        "organized": "Organized by Neuron",
         "decided": "Agreements & decisions",
         "next": "Next steps",
         "sources": "Conversation & sources",
@@ -2266,7 +2267,7 @@
         "apply": "Apply update",
         "applied": "Updated (sample)",
         "ready": "Update prepared from the meeting",
-        "question": "Ask Pulse",
+        "question": "Ask Neuron",
         "ask": "See answer",
         "answer": "Answer grounded in your conversations",
         "evidence": "Supporting notes",
@@ -2275,7 +2276,7 @@
         "exampleBefore": "In the conversation",
         "exampleAfter": "Ready for the next step",
         "platforms": "Meet where\nyou already work.",
-        "platformsBody": "Zoom, Google Meet, Microsoft Teams. Bring online and in-person conversations into your Pulse notes.",
+        "platformsBody": "Zoom, Google Meet, Microsoft Teams. Bring online and in-person conversations into your Neuron notes.",
         "toolsHeading": "Bring your tools\ninto the conversation.",
         "toolsBody": "Prepare from your calendar. Connect the background in CRM, chat and documents, then carry meeting outcomes back into your work.",
         "prepared": "Your next meeting is prepared",
@@ -2297,7 +2298,7 @@
         "security5Body": "Discuss your operating and information-management needs before rollout.",
         "rolesTitle": "For every role on your team.",
         "endTitle": "Make your next\nconversation count.",
-        "endBody": "From meeting preparation to the work that follows. Let’s explore how Pulse fits your team.",
+        "endBody": "From meeting preparation to the work that follows. Let’s explore how Neuron fits your team.",
         "pricing": "View pricing",
         "preview": "Interactive sample. No email is sent and no external tools are updated.",
         "recordingLabel": "Recording",
@@ -2317,12 +2318,12 @@
       "sales": {
         "label": "Sales",
         "headline": "Move the deal forward.\nKeep the context.",
-        "intro": "Walk into every call with customer context. Turn the conversation into sourced notes, follow-up emails and CRM updates with Pulse for sales.",
+        "intro": "Walk into every call with customer context. Turn the conversation into sourced notes, follow-up emails and CRM updates with Neuron for sales.",
         "meeting": "Hokusei Trading · Pilot discussion",
         "briefBody": "Bring together previous objections, decision-makers and open commitments from CRM and past conversations.",
         "briefText": "Ken is considering a 20-person sales pilot. Director approval is required; pricing and security documents were requested.",
         "question": "Who approves the pilot? What defines success?",
-        "attentionBody": "Keep your notes brief. Pulse connects them with the conversation and documents to capture customer needs, agreed terms and next steps.",
+        "attentionBody": "Keep your notes brief. Neuron connects them with the conversation and documents to capture customer needs, agreed terms and next steps.",
         "rough": "20 users / S plan\nKen → director approval\nQuote by Friday\nPricing doc 18:42",
         "decision": "20-person pilot, starting after director approval.",
         "action": "Taizo sends the quote and pilot terms by Friday.",
@@ -2356,7 +2357,7 @@
       "customer-success": {
         "label": "Customer Success",
         "headline": "Turn every check-in\ninto lasting trust.",
-        "intro": "Connect onboarding goals, everyday questions and customer commitments. Pulse helps CS teams follow through and keep everyone in context.",
+        "intro": "Connect onboarding goals, everyday questions and customer commitments. Neuron helps CS teams follow through and keep everyone in context.",
         "meeting": "Aoba Foods · Adoption review",
         "briefBody": "Bring onboarding goals, open actions and recent support conversations into your next customer check-in.",
         "briefText": "One month after rollout: admin setup is complete, but the team workshop is still pending. Sato’s priority is consistent weekly use.",
@@ -2395,7 +2396,7 @@
       "product": {
         "label": "Product",
         "headline": "Bring the user’s voice\ninto every decision.",
-        "intro": "Connect interviews, specification discussions and development reviews. Pulse keeps user needs and product reasoning together.",
+        "intro": "Connect interviews, specification discussions and development reviews. Neuron keeps user needs and product reasoning together.",
         "meeting": "Approval workflow · User interview",
         "briefBody": "Prepare with previous feedback, your research hypothesis and the relevant specification.",
         "briefText": "The finance team cannot see where approvals are stuck. Today’s interview explores notification timing and how they use the overview.",
@@ -2434,7 +2435,7 @@
       "marketing": {
         "label": "Marketing",
         "headline": "Keep the idea.\nAnd the thinking behind it.",
-        "intro": "Connect campaign planning, customer insights and agency discussions. Pulse keeps decisions and their rationale ready for execution.",
+        "intro": "Connect campaign planning, customer insights and agency discussions. Neuron keeps decisions and their rationale ready for execution.",
         "meeting": "Autumn campaign · Creative review",
         "briefBody": "Prepare the campaign objective, previous concepts and unresolved constraints before the creative review.",
         "briefText": "The campaign focuses on adoption among existing customers. The team is considering customer stories supported by email and a webinar.",
@@ -2473,7 +2474,7 @@
       "operations": {
         "label": "Operations",
         "headline": "Keep work moving\nthrough every handoff.",
-        "intro": "Connect cross-functional reviews, process improvements and daily handoffs. Pulse preserves the context and ownership behind the work.",
+        "intro": "Connect cross-functional reviews, process improvements and daily handoffs. Neuron preserves the context and ownership behind the work.",
         "meeting": "Order operations · Process review",
         "briefBody": "Prepare prior improvements, unresolved exceptions and ownership so the team can move beyond repeated status checks.",
         "briefText": "Post-close order changes are increasing. Today’s review clarifies change history, approval steps and ownership between sales and administration.",
@@ -2512,7 +2513,7 @@
       "hr": {
         "label": "HR",
         "headline": "Be present\nfor the people conversation.",
-        "intro": "Thoughtfully capture interviews, hiring alignment and onboarding discussions. Pulse helps HR teams follow through and share only the context they choose.",
+        "intro": "Thoughtfully capture interviews, hiring alignment and onboarding discussions. Neuron helps HR teams follow through and share only the context they choose.",
         "meeting": "New-hire onboarding · Check-in",
         "briefBody": "Review previous concerns and open actions so the person you are meeting does not have to repeat the same background.",
         "briefText": "Week two: training is complete. The new hire wants to confirm a support contact and first assignment. Today focuses on how to work with the team.",
@@ -2550,19 +2551,19 @@
       }
     },
     "download": {
-      "title": "Download Pulse",
-      "eyebrow": "PULSE / DOWNLOAD",
-      "intro": "Tell us a little about your team and get the Pulse desktop app for macOS and Windows.",
+      "title": "Download Neuron",
+      "eyebrow": "NEURON / DOWNLOAD",
+      "intro": "Tell us a little about your team and get the Neuron desktop app for macOS and Windows.",
       "benefitOne": "Free to start. No credit card needed.",
       "benefitTwo": "No bot to invite. Use your usual meeting apps.",
       "benefitThree": "Private notes. Share only the context you choose.",
       "process": "What happens next",
       "processBody": "Fill in the form and the download links for macOS and Windows appear right here. We will also email you setup tips and answer any questions.",
-      "formTitle": "Get the Pulse app",
-      "initial": "I’d like to try Pulse on my desktop.",
+      "formTitle": "Get the Neuron app",
+      "initial": "I’d like to try Neuron on my desktop.",
       "send": "Submit",
       "note": "The download links appear right after you submit.",
-      "readyTitle": "You’re all set. Download Pulse.",
+      "readyTitle": "You’re all set. Download Neuron.",
       "readyBody": "Pick your platform below. Setup takes about a minute, and you can sign in with your work email.",
       "downloadStarted": "Your {platform} download should start automatically. If it doesn’t, click the button below.",
       "otherPlatform": "Not on {current}? Get the {other} version instead",
@@ -2573,12 +2574,19 @@
       "recommended": "Recommended for this device",
       "needHelp": "Need help installing?",
       "helpLink": "Visit the Help Centre",
-      "directIntro": "Get the Pulse desktop app for macOS and Windows. Free to start, no credit card needed."
+      "directIntro": "Get the Neuron desktop app for macOS and Windows. Free to start, no credit card needed."
     },
     "downloadButton": {
       "generic": "Download free",
       "for": "Download for {platform}",
       "comingSoon": "Coming soon to mobile. Open this page on your Mac or Windows PC."
+    },
+    "useCaseDetail": {
+      "allSolutions": "All solutions",
+      "exampleScenario": "Example scenario",
+      "assistant": "Neuron AI",
+      "mockLabel": "Example of an answer from Neuron AI",
+      "metaTitle": "{title} | Neuron"
     },
     "homepage": {
       "common": {
@@ -2586,11 +2594,11 @@
         "mac": "Mac",
         "windows": "Windows",
         "browser": "Browser",
-        "downloadPulse": "Download Pulse",
+        "downloadPulse": "Download Neuron",
         "bookConsultation": "Book a consultation"
       },
       "header": {
-        "home": "Pulse home",
+        "home": "Neuron home",
         "mainNavigation": "Main navigation",
         "features": "Features",
         "ontology": "Ontology",
@@ -2604,30 +2612,26 @@
         "menu": "Menu"
       },
       "hero": {
-        "title": "Conversations to clarity.<br></br><g>Insights to action.</g>",
-        "lead": "Pulse captures what matters in every meeting, connects it with your company knowledge, and turns it into actionable follow-ups."
+        "title": "Conversations to clarity.<br></br>Insights to action.",
+        "lead": "Neuron captures what matters in every meeting, connects it with your company knowledge, and turns it into actionable follow-ups."
       },
       "heroAnimation": {
-        "srDescription": "Animated product demo: Pulse transcribes a live call with Aoba Inc., turns it into AI meeting notes with actions to approve, and links the people, project and vendors it mentions into a relationship map.",
+        "srDescription": "Animated product demo: Neuron transcribes a live call with Aoba Inc., turns it into AI meeting notes with actions to approve, and links the people, project and vendors it mentions into a relationship map.",
         "meetingTitle": "Aoba Inc. Confirming trial terms",
         "meetingDate": "Dec 11 • 10:20-11:00",
         "participants": "3 participants",
         "tabTranscript": "Transcript",
         "tabSummary": "AI Summary",
         "line1Time": "10:30",
-        "line1Initial": "K",
         "line1Speaker": "Ken Sato",
         "line1Text": "At Aoba, we'd like to start with a small trial from October.",
         "line2Time": "10:31",
-        "line2Initial": "S",
         "line2Speaker": "Suzuki",
         "line2Text": "How would you like to start the trial?",
         "line3Time": "10:32",
-        "line3Initial": "K",
         "line3Speaker": "Ken Sato",
         "line3Text": "For North Star, we'd like to try it with 10 people on the same terms as last time.",
         "line4Time": "10:33",
-        "line4Initial": "K",
         "line4Speaker": "Ken Sato",
         "line4Text": "Tanaka-san will need to approve it.",
         "generateNotes": "Generate notes",
@@ -2673,7 +2677,7 @@
         "competitorStatus": "Current vendor"
       },
       "problems": {
-        "title": "<g>AI is getting smarter.</g><br></br>Why does the work still come back to you?",
+        "title": "AI is getting smarter.<br></br>Why does the work still come back to you?",
         "card1Title": "<g>Why did we</g> agree to those terms?",
         "card1Body": "The notes say what was decided. The reason is buried in an earlier call.",
         "card2Title": "What does “<g>North Star</g>” mean?",
@@ -2683,20 +2687,20 @@
       },
       "features": {
         "eyebrow": "Features",
-        "title": "Pulse helps you do <g>more than take notes</g>",
+        "title": "Neuron helps you do more than take notes",
         "subtitle": "See who’s involved, why decisions were made, and what to do next.",
         "notes": {
           "label": "MEETING NOTES",
-          "title": "See what was <g>decided and why</g>",
-          "body": "Pulse separates decisions from open questions, so a proposed plan doesn’t get mistaken for an approved one.",
+          "title": "See what was decided and why",
+          "body": "Neuron separates decisions from open questions, so a proposed plan doesn’t get mistaken for an approved one.",
           "check1": "Live transcription",
           "check2": "Notes in Japanese and English",
           "check3": "Jump to the exact moment in the transcript"
         },
         "actions": {
           "label": "AI ACTIONS",
-          "title": "Turn decisions <g>into tasks</g>",
-          "body": "Pulse suggests an owner and brings relevant files into the review before you send a follow-up.",
+          "title": "Turn decisions into tasks",
+          "body": "Neuron suggests an owner and brings relevant files into the review before you send a follow-up.",
           "tablistLabel": "AI action examples",
           "tab1": "Break down tasks",
           "tab2": "Draft follow-up emails",
@@ -2705,12 +2709,12 @@
         },
         "glossary": {
           "label": "SMART GLOSSARY",
-          "title": "Know what <g>your team’s terms mean</g>",
+          "title": "Know what your team’s terms mean",
           "body": "Look up project nicknames, acronyms, and specialist terms without leaving your notes."
         },
         "people": {
           "label": "PEOPLE & RELATIONSHIPS",
-          "title": "See who’s involved and <g>where things stand</g>",
+          "title": "See who’s involved and where things stand",
           "body": "See someone’s role, past meetings, and related projects before you reach out or pick up their work."
         },
         "more": {
@@ -2721,7 +2725,7 @@
           "multilingualBody": "Get notes in Japanese, English, and more",
           "briefs": "Meeting briefs",
           "briefsBody": "See what’s changed before your next call.",
-          "ask": "Ask Pulse",
+          "ask": "Ask Neuron",
           "askBody": "Ask questions about past meetings and database."
         },
         "mock": {
@@ -2742,9 +2746,7 @@
           "time": "10:33",
           "transcript": "Transcript",
           "suzuki": "Suzuki",
-          "suzukiInitial": "S",
           "kenSato": "Ken Sato",
-          "kenInitial": "K",
           "line1": "How would you like to start the trial?",
           "line2": "For North Star, we'd like to try it with 10 people on the same terms as last time.",
           "line3": "Tanaka-san will need to approve it.",
@@ -2759,37 +2761,49 @@
           "previousTermsValue": "2-week trial, same as last time. Tanaka still needs to approve.",
           "suggestedAttachment": "Suggested attachment",
           "attachmentName": "Proposal and rollout plan — 10 people.pdf",
+          "you": "You",
+          "dec16": "Dec 16",
+          "decline": "Decline",
+          "approveSend": "Approve and send",
+          "emailTask": "Send a follow-up to Saeki",
           "emailTo": "To",
-          "emailToValue": "Ken Sato (Aoba Inc.)",
+          "emailToValue": "saeki@miraitech.co.jp",
           "emailSubject": "Subject",
-          "emailSubjectValue": "North Star trial: proposal and rollout plan",
-          "emailBody": "Hi Ken-san,<br></br><br></br>Thank you for your time today. As discussed, we’ll run a 2-week North Star trial with 10 people, on the same terms as last time.<br></br><br></br>I’ve attached the proposal and rollout plan. Once Tanaka-san approves, we’ll send over the setup schedule.",
-          "emailTone": "Tone: Polite",
-          "emailEdit": "Edit",
-          "crmRecord": "Aoba Inc. · North Star",
-          "crmSource": "From “Confirming trial terms”, Dec 11",
-          "crmField": "Field",
-          "crmProposed": "Proposed update",
-          "crmStage": "Stage",
-          "crmStageFrom": "Discovery",
-          "crmStageTo": "Trial",
-          "crmSize": "Trial size",
-          "crmSizeTo": "10 people",
-          "crmPeriod": "Trial period",
-          "crmPeriodTo": "2 weeks",
-          "crmApprover": "Approver",
-          "crmApproverTo": "Makoto Tanaka",
-          "crmNext": "Next step",
-          "crmNextTo": "Send proposal by Dec 18",
-          "crmEmpty": "—",
-          "slotsTitle": "North Star trial kickoff",
-          "slotsMeta": "30 min · Ken Sato, Makoto Tanaka, Suzuki",
-          "slotsNote": "Everyone is free in these slots, based on connected calendars.",
-          "slot1": "Tue, Dec 16 · 10:00–10:30",
-          "slot2": "Wed, Dec 17 · 14:00–14:30",
-          "slot3": "Thu, Dec 18 · 16:00–16:30",
-          "slotBest": "Best fit",
-          "slotsSend": "Send invite",
+          "emailSubjectValue": "Thank you for meeting with us on September 16",
+          "emailGreeting": "Dear Mr. Saeki,",
+          "emailBody": "Thank you for taking the time to meet with us today.<br></br>I've attached the materials you requested:",
+          "emailItem1": "Security overview",
+          "emailItem2": "Customer case studies (Sales Department)",
+          "crmTask": "Update Harumo's customer record",
+          "crmTitle": "Changes to HubSpot",
+          "crmHint": "Uncheck anything you don't need",
+          "crmField1": "Account type",
+          "crmField1From": "Prospect",
+          "crmField1To": "Active opportunity",
+          "crmField2": "Deal stage",
+          "crmField2From": "Discovery",
+          "crmField2To": "PoC scoping",
+          "slotsTask": "Schedule a meeting with the department head",
+          "slotsTitle": "Meeting with Miraitech",
+          "slotsMeta": "30 minutes • 4 participants",
+          "day1": "Today",
+          "day1Date": "Thu, Sep 17",
+          "day2": "Tomorrow",
+          "day2Date": "Fri, Sep 18",
+          "day3": "Tuesday",
+          "day3Date": "Tue, Sep 24",
+          "legendFree": "Everyone is available",
+          "legendMine": "Your meeting",
+          "legendBusy": "Someone else is busy",
+          "slot1Time": "9:00–9:30",
+          "slot1": "Team stand-up",
+          "slot2Time": "9:30–10:30",
+          "slot2": "Everyone is available",
+          "slot3Time": "10:30–11:30",
+          "slot3": "Takanashi has an event",
+          "slot4Time": "11:30–12:00",
+          "slot4": "Everyone is available",
+          "recommended": "Recommended",
           "glossary": "Glossary",
           "searchTerms": "Search terms...",
           "term1": "North Star",
@@ -2832,11 +2846,11 @@
       },
       "ontology": {
         "eyebrow": "Ontology",
-        "title": "The people and decisions behind your work, <g>connected.</g>",
-        "subtitle": "Pulse uses an <b>ontology</b> to link the people, companies, projects, and decisions that come up across meetings. You can see how they relate and trace a decision back to the conversation it came from.",
-        "faqQuestion": "How does Pulse make these connections?",
-        "faqAnswer1": "When a customer proposes a trial, Pulse links the request to the customer, the project, and the original conversation. That lets you see who proposed it, what was agreed, and what still needs approval.",
-        "faqAnswer2": "Pulse can match people by email address and companies by domain. If two records look like duplicates but the match is uncertain, you decide whether to merge them or keep them separate.",
+        "title": "The people and decisions behind your work, connected.",
+        "subtitle": "Neuron links people, projects and decisions across meetings so you can trace each decision back to its source.",
+        "faqQuestion": "How does Neuron make these connections?",
+        "faqAnswer1": "When a customer proposes a trial, Neuron links the request to the customer, the project, and the original conversation. That lets you see who proposed it, what was agreed, and what still needs approval.",
+        "faqAnswer2": "Neuron can match people by email address and companies by domain. If two records look like duplicates but the match is uncertain, you decide whether to merge them or keep them separate.",
         "diagram": {
           "alt": "Diagram: a customer request moves up from your tools (meetings, email and team chat) into the ontology, where it is linked to the people, company and project involved, and then into your work as notes, answers, AI actions, CRM updates and dashboards.",
           "play": "Play animation",
@@ -2860,7 +2874,7 @@
           "kenSato": "Ken Sato",
           "sendProposal": "Send proposal",
           "notes": "Notes",
-          "askPulse": "Ask Pulse",
+          "askPulse": "Ask Neuron",
           "aiActions": "AI actions",
           "crmUpdates": "CRM updates",
           "dashboards": "Dashboards",
@@ -2869,7 +2883,7 @@
           "connectBody": "Follow a customer request across meetings, email and team chats.",
           "modelLabel": "Ontology",
           "modelTitle": "See how the facts fit together",
-          "modelBody": "Pulse links Ken Sato’s 10-person trial request to Aoba and the North Star project.",
+          "modelBody": "Neuron links Ken Sato’s 10-person trial request to Aoba and the North Star project.",
           "actLabel": "Take action",
           "actTitle": "Turn the decision into a follow-up",
           "actBody": "Review a draft email or approve a CRM update based on what you agreed."
@@ -2877,93 +2891,224 @@
       },
       "solutions": {
         "eyebrow": "Solutions",
-        "title": "See how Pulse fits your <g>team’s work</g>",
-        "subtitle": "Explore practical examples, from preparing a sales proposal to investigating a recurring defect.",
+        "title": "See how Neuron fits your team’s work",
+        "subtitle": "Explore how teams turn everyday conversations into better decisions and next steps.",
+        "tabsLabel": "Use cases by team",
+        "tabs": {
+          "sales": "Sales & Customer Success",
+          "product": "Product, R&D & Design",
+          "manufacturing": "Manufacturing, Quality & Procurement",
+          "leadership": "Leadership & Project Management"
+        },
         "review": "Review",
         "needsApproval": "Needs approval",
-        "fourParticipants": "4 participants",
-        "dec11": "Dec 11 • 10:20–11:00",
-        "sales": {
-          "category": "Sales & Customer Success",
-          "title": "Bring lessons from past deals into your next proposal",
-          "assistant": "Pulse AI",
-          "question": "What helped us close past trial deals?",
-          "source": "From 4 past meetings",
-          "point1": "Phased rollouts closed 3 of 4 trial deals.",
-          "point1Ref": "Kitami Mfg • 10:32",
-          "point2": "Security review added about 2 weeks.",
-          "point2Ref": "Harumo Chemical • 14:05"
-        },
-        "product": {
-          "category": "Product & R&D",
-          "title": "Use past experiments to decide what to test next",
-          "meeting": "Onboarding test review",
-          "participants": "5 participants",
-          "tabTranscript": "Transcript",
-          "tabSummary": "AI summary",
-          "agreed": "Agreed",
-          "agreedItem": "• Keep the setup checklist (+18%).",
-          "agreedTime": "12:40",
-          "open": "Still open",
-          "openItem": "Reminder email lowered retention.",
-          "openTime": "24:15",
-          "actions": "Actions",
-          "actionTitle": "Checklist + week-1 reminder email",
-          "owner": "Tanaka",
-          "due": "Dec 18"
-        },
-        "manufacturing": {
-          "category": "Manufacturing & Quality",
-          "title": "Know what to check first when a defect appears",
-          "meeting": "Brief · Lot 2412-B defect review",
-          "time": "Today 15:00",
-          "heading": "Check first, based on past cases",
-          "item1": "Phased rollouts closed 3 of 4 trial deals.",
-          "item1Ref": "QA review • Aug 21",
-          "item2": "Resin batch from supplier",
-          "item2Ref": "Supplier call  • Sep 30",
-          "item3": "Line 2 sensor calibration",
-          "item3Ref": "Line sync  • Oct 14"
-        },
-        "leads": {
-          "category": "Project & Department Leads",
-          "title": "See what’s blocked and who needs to decide",
-          "meeting": "Harumo · PoC planning",
-          "blocked": "2 actions blocked",
-          "action1": "Confirm PoC scope",
-          "action1Owner": "Kawashima",
-          "action1Due": "Dec 20",
-          "action2": "Approve PoC budget",
-          "action2Owner": "Makoto",
-          "action2Due": "Dec 22"
-        },
-        "procurement": {
-          "category": "Procurement",
-          "title": "See what a supplier change could affect",
-          "graphTitle": "Relationships",
-          "changeLabel": "Supplier change",
-          "changeValue": "Resin A → Resin B",
-          "specLabel": "Spec",
-          "specValue": "QS-14 resin spec",
-          "projectLabel": "Project",
-          "projectValue": "Line 2 trial",
-          "contractLabel": "Contract",
-          "contractValue": "Renewal · Jan 15",
-          "affects": "Affects",
-          "underReview": "Under review",
-          "source": "Source • Supplier review, Dec 3"
+        "cards": {
+          "sales-follow-up": {
+            "category": "Sales",
+            "title": "Follow up as soon as the meeting ends",
+            "heading": "Aoba · Trial review",
+            "row1": "Send the trial proposal",
+            "row1Tag": "Suzuki · Fri",
+            "row2": "Update the deal stage",
+            "row2Tag": "Proposal",
+            "row3": "Schedule the kickoff",
+            "row3Tag": "Review"
+          },
+          "sales-past-wins": {
+            "category": "Sales",
+            "title": "Use past wins to shape your next proposal",
+            "assistant": "Neuron AI",
+            "question": "What helped us close past trial deals?",
+            "source": "From 4 past meetings",
+            "point1": "Phased rollouts closed 3 of 4 trial deals.",
+            "point1Ref": "Kitami Mfg • 10:32",
+            "point2": "Security review added about 2 weeks.",
+            "point2Ref": "Harumo Chemical • 14:05"
+          },
+          "sales-churn-signals": {
+            "category": "Customer Success",
+            "title": "Spot early signs of churn",
+            "heading": "Account health · Kitami",
+            "row1": "Setup still incomplete",
+            "row1Tag": "Sep 4",
+            "row2": "Support issue raised again",
+            "row2Tag": "Sep 9",
+            "row3": "Arrange a check-in",
+            "row3Tag": "Today"
+          },
+          "sales-cross-team-opportunities": {
+            "category": "Sales",
+            "title": "Spot opportunities for other teams",
+            "heading": "Office relocation",
+            "row1": "“We’re moving in October.”",
+            "row1Tag": "Sales call",
+            "row2": "Share the floor plan",
+            "row2Tag": "Interiors",
+            "row3": "Update the address",
+            "row3Tag": "Web team"
+          },
+          "product-customer-feedback": {
+            "category": "Product Planning",
+            "title": "Find product ideas in customer feedback",
+            "heading": "Requests across teams",
+            "row1": "Bulk export",
+            "row1Count": "8 teams",
+            "row2": "Saved filters",
+            "row2Count": "5 teams",
+            "row3": "Custom labels",
+            "row3Count": "3 teams"
+          },
+          "product-next-experiment": {
+            "category": "R&D",
+            "title": "Use past experiments to decide what to test next",
+            "meeting": "Onboarding test review",
+            "date": "Dec 11 • 10:20–11:00",
+            "participants": "5 participants",
+            "tabTranscript": "Transcript",
+            "tabSummary": "AI summary",
+            "agreed": "Agreed",
+            "agreedItem": "• Keep the setup checklist (+18%).",
+            "agreedTime": "12:40",
+            "open": "Still open",
+            "openItem": "Reminder email lowered retention.",
+            "openTime": "24:15",
+            "actions": "Actions",
+            "actionTitle": "Checklist + week-1 reminder email",
+            "owner": "Tanaka",
+            "due": "Dec 18"
+          },
+          "product-spec-conflicts": {
+            "category": "Design",
+            "title": "Catch conflicting specs before they cause rework",
+            "heading": "Spec review · Enclosure",
+            "row1": "Agreed with customer",
+            "row1Tag": "IP67",
+            "row2": "Latest design",
+            "row2Tag": "IP54",
+            "row3": "Confirm water resistance",
+            "row3Tag": "Review"
+          },
+          "product-cross-team-knowledge": {
+            "category": "R&D",
+            "title": "See how another team solved a similar problem",
+            "heading": "Heat distortion · Housing",
+            "row1": "Team B tested resin A",
+            "row1Tag": "Warped",
+            "row2": "Team B tested resin B",
+            "row2Tag": "Passed",
+            "row3": "Repeat at 80°C",
+            "row3Tag": "Next test"
+          },
+          "manufacturing-defect-triage": {
+            "category": "Quality Assurance",
+            "title": "Know what to check first when a defect appears",
+            "meeting": "Brief · Lot 2412-B defect review",
+            "time": "Today 15:00",
+            "participants": "4 participants",
+            "heading": "Check first, based on past cases",
+            "item1": "Mold temperature on Line 2",
+            "item1Ref": "QA review • Aug 21",
+            "item2": "Resin batch from supplier",
+            "item2Ref": "Supplier call  • Sep 30",
+            "item3": "Line 2 sensor calibration",
+            "item3Ref": "Line sync  • Oct 14"
+          },
+          "manufacturing-change-impact": {
+            "category": "Procurement",
+            "title": "See what a supplier change could affect",
+            "graphTitle": "Relationships",
+            "changeLabel": "Supplier change",
+            "changeValue": "Resin A → Resin B",
+            "specLabel": "Spec",
+            "specValue": "QS-14 resin spec",
+            "projectLabel": "Project",
+            "projectValue": "Line 2 trial",
+            "contractLabel": "Contract",
+            "contractValue": "Renewal · Jan 15",
+            "affects": "Affects",
+            "underReview": "Under review",
+            "source": "Source • Supplier review, Dec 3"
+          },
+          "manufacturing-veteran-knowledge": {
+            "category": "Manufacturing",
+            "title": "Pass on know-how from experienced operators",
+            "heading": "Line 2 · Shift handover",
+            "quote": "“If it rattles, check the bearing first.”",
+            "row2": "Maintenance review",
+            "row2Tag": "Aug 21",
+            "row3": "Shared with the next shift",
+            "row3Tag": "Line 2"
+          },
+          "manufacturing-quality-to-customer": {
+            "category": "Quality Assurance",
+            "title": "Identify which customers to contact about a defect",
+            "heading": "Batch 2412-B · Follow-up",
+            "row1": "Check affected shipments",
+            "row1Tag": "2 accounts",
+            "row2": "Notify account owners",
+            "row2Tag": "Sales",
+            "row3": "Draft a customer update",
+            "row3Tag": "Review"
+          },
+          "leadership-stalled-projects": {
+            "category": "Project Leads",
+            "title": "See what’s blocked and who needs to decide",
+            "meeting": "Harumo · PoC planning",
+            "date": "Dec 11 • 10:20–11:00",
+            "participants": "4 participants",
+            "blocked": "2 actions blocked",
+            "action1": "Confirm PoC scope",
+            "action1Owner": "Kawashima",
+            "action1Due": "Dec 20",
+            "action2": "Approve PoC budget",
+            "action2Owner": "Makoto",
+            "action2Due": "Dec 22"
+          },
+          "leadership-win-loss": {
+            "category": "Leadership",
+            "title": "Learn why deals were won or lost",
+            "heading": "Deal review · This quarter",
+            "row1": "Budget concerns",
+            "row1Count": "7 deals",
+            "row2": "Rollout timing",
+            "row2Count": "5 deals",
+            "row3": "Support coverage",
+            "row3Count": "3 deals"
+          },
+          "leadership-decision-meetings": {
+            "category": "Project Leads",
+            "title": "See what needs a decision before the next meeting",
+            "heading": "Brief · Rollout planning",
+            "row1": "Pilot completed",
+            "row1Tag": "10 users",
+            "row2": "New rollout request",
+            "row2Tag": "50 users",
+            "row3": "Approve a launch date",
+            "row3Tag": "Open"
+          },
+          "leadership-cross-department": {
+            "category": "Department Leads",
+            "title": "Spot risks that span departments",
+            "heading": "Launch review · Aoba",
+            "row1": "Launch date at risk",
+            "row1Tag": "Oct 1",
+            "row2": "Delivery delayed",
+            "row2Tag": "Operations",
+            "row3": "Brief the customer",
+            "row3Tag": "Sales"
+          }
         }
       },
       "ctaBand": {
         "title": "Start with your next conversation.",
-        "body": "Download Pulse to start recording meetings. Talk to us if you’re considering a team rollout."
+        "body": "Download Neuron to start recording meetings. Talk to us if you’re considering a team rollout."
       },
       "whyPulse": {
-        "eyebrow": "Why Pulse",
-        "title": "Already use ChatGPT or Claude? <g>Why add Pulse?</g>",
-        "tableCaption": "How Pulse compares with general AI assistants used without Pulse context",
+        "eyebrow": "Why Neuron",
+        "title": "Already use ChatGPT or Claude? Why add Neuron?",
+        "tableCaption": "How Neuron compares with general AI assistants used without Neuron context",
         "workflow": "Workflow",
-        "withoutPulse": "Without Pulse context",
+        "withoutPulse": "Without Neuron context",
         "withPulse": "From meeting context to the next step",
         "aiTools": "Copilot, Gemini, ChatGPT, Claude",
         "row1Label": "Getting started",
@@ -2981,16 +3126,15 @@
         "row5Label": "Meeting access",
         "row5Without": "Manage access through source settings",
         "row5Pulse": "Answers draw only on meetings you can access.",
-        "mcpTitle": "Bring Pulse into the AI you already use",
-        "mcpBody": "Connect Pulse via <b>MCP</b> so your AI assistant can answer questions using meeting notes you have access to.",
-        "mcpDiagram": "Claude, ChatGPT, Gemini and Copilot connect to Pulse through MCP",
+        "mcpTitle": "Bring Neuron into the AI you already use",
+        "mcpBody": "Connect Neuron via MCP so your AI assistant can answer questions using meeting notes you have access to.",
+        "mcpDiagram": "Claude, ChatGPT, Gemini and Copilot connect to Neuron through MCP",
         "mcp": "MCP",
-        "chatgpt": "ChatGPT",
-        "pulse": "Pulse"
+        "pulse": "Neuron"
       },
       "integrations": {
         "eyebrow": "Integrations",
-        "title": "<g>Connect 100+ tools</g> your team already uses.",
+        "title": "Connect 100+ tools your team already uses.",
         "subtitle": "Draft follow-up emails, share next steps in chat, and prepare CRM updates for review—all from your meeting notes.",
         "listLabel": "Integrations",
         "kintone": "kintone",
@@ -3010,22 +3154,22 @@
       },
       "security": {
         "eyebrow": "Security & control",
-        "title": "Your conversations deserve <g>careful handling.</g>",
+        "title": "Your conversations deserve careful handling.",
         "subtitle": "Notes start private. Owners and invited members choose which people or spaces to share them with.",
         "item1Title": "Private by default",
         "item1Body": "Notes start private. Share them with the people or spaces you choose.",
         "item2Title": "Never used for AI training",
         "item2Body": "Your meeting content isn’t used to train AI models.",
         "item3Title": "Answers respect permissions",
-        "item3Body": "Pulse only draws on meetings you have access to.",
+        "item3Body": "Neuron only draws on meetings you have access to.",
         "item4Title": "Audio deleted after transcription",
-        "item4Body": "Pulse keeps the transcript and deletes the recording once transcription is complete."
+        "item4Body": "Neuron keeps the transcript and deletes the recording once transcription is complete."
       },
       "finalCta": {
-        "title": "Start using Pulse on your <g>next conversation</g>",
-        "downloadTitle": "Download Pulse",
+        "title": "Start using Neuron on your next conversation",
+        "downloadTitle": "Download Neuron",
         "downloadBody": "Start by recording your next meeting.",
-        "devicesAlt": "Pulse running on a desktop monitor and a laptop",
+        "devicesAlt": "Neuron running on a desktop monitor and a laptop",
         "plansTitle": "Plans for you and your team",
         "plansBody": "From individual use to team rollouts. Talk to us about your team size and the work you want to support.",
         "workspaceInitial": "A",
@@ -3034,7 +3178,7 @@
         "workspaceMembers": "7 members"
       },
       "footer": {
-        "homeLabel": "Pulse home",
+        "homeLabel": "Neuron home",
         "navLabel": "Footer",
         "tagline": "The AI agent that moves work forward after meetings",
         "product": "Product",
@@ -3042,7 +3186,7 @@
         "meetingBriefs": "Meeting briefs",
         "recording": "Recording & transcripts",
         "approvalActions": "Approval-based actions",
-        "askPulse": "Ask Pulse",
+        "askPulse": "Ask Neuron",
         "integrations": "Integrations",
         "useCases": "Use cases",
         "sales": "Sales",
@@ -3059,9 +3203,9 @@
         "security": "Security",
         "terms": "Terms of service",
         "privacy": "Privacy policy",
-        "copyright": "© 2026 Pulse. All rights reserved.",
-        "x": "Pulse on X",
-        "linkedin": "Pulse on LinkedIn"
+        "copyright": "© 2026 Neuron. All rights reserved.",
+        "x": "Neuron on X",
+        "linkedin": "Neuron on LinkedIn"
       }
     }
   }

@@ -4,7 +4,7 @@ import { Reveal } from "./Reveal";
 import { AvailableOn, Button, Container, SectionHeading, richTags } from "./ui";
 import s from "./FinalCta.module.css";
 
-/** Figma 23538:141556: closing CTA with "Download Pulse" and "Plans for you and your team" cards. */
+/** Closing CTA with "Download Neuron" and "Plans for you and your team" cards. */
 export function FinalCta() {
   const t = useTranslations("site.homepage.finalCta");
   const common = useTranslations("site.homepage.common");
@@ -12,7 +12,6 @@ export function FinalCta() {
 
   return (
     <section className={s.section}>
-      <img className={s.shapes} src="/assets/home/final-cta/shapes.svg" alt="" aria-hidden="true" width={1440} height={670} />
       <Container className={s.inner}>
         <Reveal>
           <SectionHeading title={t.rich("title", richTags)} />
@@ -42,7 +41,7 @@ export function FinalCta() {
 
           <Reveal className={s.card} delay={80}>
             <div className={s.media}>
-              {/* Figma export of frame 23538:141898 at 3x. Its English workspace chip is covered by the
+              {/* 3x render of the design artwork. Its English workspace chip is covered by the
                   translatable HTML chip below, which sits on exactly the same 218×62 box. */}
               <img className={s.devices} src="/assets/home/final-cta/people.webp" alt="" width={490} height={260} />
               <div className={s.scene} aria-hidden="true">

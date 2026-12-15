@@ -1,30 +1,20 @@
-/* Figma 23538:141556: 1440x670, light green, 56px top/bottom, 40px title-to-cards. */
+/* Closing CTA: 1440x738, soft green wash, 80px top/bottom, 56px title-to-cards. */
 .section {
   position: relative;
-  isolation: isolate;
   overflow: clip;
-  padding: 56px 0;
-  background: #d9eee3;
-}
-
-/* Decorative circles, blobs and stripes (Figma group 23538:141557), pinned to the 1440 frame. */
-.shapes {
-  position: absolute;
-  z-index: -1;
-  top: 0;
-  left: 50%;
-  width: 1440px;
-  height: 670px;
-  margin-left: -720px;
-  pointer-events: none;
-  user-select: none;
+  padding: 80px 0;
+  border-top: 1px solid var(--hp-border-cool);
+  background:
+    radial-gradient(ellipse 60% 70% at 100% 100%, #e3f3eb 0%, transparent 70%),
+    radial-gradient(ellipse 50% 60% at 0% 0%, #ebf6f0 0%, transparent 70%),
+    #f4faf6;
 }
 
 .inner {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 40px;
+  gap: 56px;
 }
 
 .cards {
@@ -38,11 +28,11 @@
 .card {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  padding: 9px 9px 25px;
+  gap: 20px;
+  padding: 8px 8px 24px;
+  border: 1px solid var(--hp-border-cool);
   border-radius: 16px;
   background: var(--hp-white);
-  box-shadow: var(--hp-shadow-xs);
 }
 
 /* ---------- Media (490 x 260 at desktop, scales with the card) ---------- */
@@ -54,7 +44,7 @@
   aspect-ratio: 490 / 260;
   overflow: hidden;
   border-radius: 10px;
-  background: var(--hp-gray-50);
+  background: var(--hp-surface);
 }
 
 .devices {
@@ -70,20 +60,21 @@
   inset: 0;
 }
 
-/* "Aoba Inc. / Workspace · 7 members" chip: centered on the 218px Figma frame at x=128. */
+/* "Aoba Inc. / Workspace · 7 members" chip: covers the 218×62 chip baked into the artwork
+ * (x 126.7, y 30); grows from its centre for longer labels. */
 .chip {
   position: absolute;
-  left: calc(237 * var(--u));
-  top: calc(43 * var(--u));
+  left: calc(235.7 * var(--u));
+  top: calc(30 * var(--u));
   transform: translateX(-50%);
   display: flex;
   align-items: center;
-  gap: calc(12 * var(--u));
+  gap: calc(14 * var(--u));
   min-width: calc(218 * var(--u));
   min-height: calc(62 * var(--u));
-  padding: calc(9 * var(--u)) calc(13 * var(--u));
-  border: max(1px, calc(1 * var(--u))) solid var(--hp-gray-200);
-  border-radius: calc(10 * var(--u));
+  padding: calc(9 * var(--u)) calc(14 * var(--u)) calc(9 * var(--u)) calc(12 * var(--u));
+  border: max(1px, calc(1 * var(--u))) solid var(--hp-border-cool);
+  border-radius: calc(12 * var(--u));
   background: var(--hp-white);
   white-space: nowrap;
 }
@@ -95,11 +86,11 @@
   justify-content: center;
   width: calc(36 * var(--u));
   height: calc(36 * var(--u));
-  border-radius: calc(8 * var(--u));
-  background: #2e90fa;
+  border-radius: calc(7 * var(--u));
+  background: var(--hp-green);
   color: var(--hp-white);
-  font-size: calc(16 * var(--u));
-  font-weight: 600;
+  font-size: calc(20 * var(--u));
+  font-weight: 500;
   line-height: 1;
 }
 
@@ -111,8 +102,9 @@
 
 .chipName {
   font-size: calc(18 * var(--u));
-  font-weight: 600;
-  line-height: calc(28 * var(--u));
+  font-weight: 500;
+  line-height: calc(26 * var(--u));
+  letter-spacing: calc(-0.3 * var(--u));
   color: var(--hp-gray-950);
 }
 
@@ -120,9 +112,9 @@
   display: flex;
   align-items: center;
   gap: calc(6 * var(--u));
-  font-size: calc(12 * var(--u));
+  font-size: calc(13 * var(--u));
   line-height: calc(18 * var(--u));
-  color: var(--hp-gray-500);
+  color: var(--hp-gray-600);
 }
 
 .dot {
@@ -154,11 +146,11 @@
 :global(.hp) .cardTitle {
   margin: 0;
   font-family: inherit;
-  font-size: 18px;
-  font-weight: 600;
+  font-size: 20px;
+  font-weight: 500;
   line-height: 28px;
-  letter-spacing: 0;
-  color: var(--hp-gray-950);
+  letter-spacing: -0.2px;
+  color: var(--hp-ink);
 }
 
 .cardBody {

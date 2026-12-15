@@ -8,36 +8,42 @@ import s from "./WhyPulse.module.css";
 const ROWS = ["row1", "row2", "row3", "row4", "row5"] as const;
 
 const ICON = "/assets/home/why-pulse";
+const LOGO = "/assets/home/why";
 
-/** Brand lockups shown in the table header (Figma 23538:141379). */
-function AiLogos({ chatgpt }: { chatgpt: string }) {
+/** One AI brand lockup (trimmed raster from the design), sized by its ink box. */
+function AiLogo({ name, width, height, className }: { name: string; width: number; height: number; className?: string }) {
+  return <img className={className} src={`${LOGO}/${name}.webp`} alt="" width={width} height={height} />;
+}
+
+/** Brand lockups shown in the table header. */
+function AiLogos() {
   return (
     <span className={s.aiLogos}>
-      <img src={`${ICON}/copilot.svg`} alt="" width={88} height={21} />
+      <AiLogo name="copilot" width={91} height={21} />
       <span className={s.aiSep} />
-      <img src={`${ICON}/gemini.svg`} alt="" width={89} height={17} />
+      <AiLogo name="gemini" width={87} height={19} />
       <span className={s.aiSep} />
-      <ChatGptLockup label={chatgpt} />
+      <AiLogo name="chatgpt" width={88} height={21} className={s.aiChatgpt} />
       <span className={s.aiSep} />
-      <img src={`${ICON}/claude.svg`} alt="" width={90} height={17} />
+      <AiLogo name="claude" width={90} height={19} />
     </span>
   );
 }
 
-function ChatGptLockup({ label, large = false }: { label: string; large?: boolean }) {
+/** Neuron mark + wordmark (107.6×26.33 artwork). */
+function NeuronLogo({ width, alt = "" }: { width: number; alt?: string }) {
   return (
-    <span className={large ? s.chatgptLg : s.chatgpt}>
-      <img src={`${ICON}/openai.svg`} alt="" width={large ? 22 : 19} height={large ? 22 : 19} />
-      <span>{label}</span>
-    </span>
+    <img
+      className={s.neuronLogo}
+      src="/assets/neuron-logo.svg"
+      alt={alt}
+      width={width}
+      height={Math.round(((width * 26.33) / 107.6) * 100) / 100}
+    />
   );
 }
 
-function PulseLogo({ width, height, alt = "" }: { width: number; height: number; alt?: string }) {
-  return <img className={s.pulseLogo} src="/assets/pulse-lockup.svg" alt={alt} width={width} height={height} />;
-}
-
-/** Figma 23538:141369 "Why Pulse": comparison table and the MCP card. */
+/** "Why Neuron": comparison table and the MCP card (file names keep the old "Pulse" name). */
 export function WhyPulse() {
   const t = useTranslations("site.homepage.whyPulse");
 
@@ -48,7 +54,7 @@ export function WhyPulse() {
           <SectionHeading eyebrow={t("eyebrow")} title={t.rich("title", richTags)} maxWidth={700} />
         </Reveal>
 
-        {/* Figma 23538:141373: comparison table. The green Pulse column is a panel drawn behind the table. */}
+        {/* Comparison table. The green Neuron column is a panel drawn behind the table. */}
         <Reveal delay={80} className={s.tableWrap}>
           <span className={s.panel} aria-hidden="true" />
           <table className={s.table}>
@@ -66,12 +72,12 @@ export function WhyPulse() {
                 <th scope="col" className={s.headWithout}>
                   <span className={s.srOnly}>{t("aiTools")}</span>
                   <span aria-hidden="true">
-                    <AiLogos chatgpt={t("chatgpt")} />
+                    <AiLogos />
                   </span>
                   <span className={s.headCaption}>{t("withoutPulse")}</span>
                 </th>
                 <th scope="col" className={s.headPulse}>
-                  <PulseLogo width={80} height={29} alt={t("pulse")} />
+                  <NeuronLogo width={90} alt={t("pulse")} />
                   <span className={s.headPulseCaption}>{t("withPulse")}</span>
                 </th>
               </tr>
@@ -97,7 +103,7 @@ export function WhyPulse() {
           </table>
         </Reveal>
 
-        {/* Figma 23538:141433: "Bring Pulse into the AI you already use" + MCP diagram. */}
+        {/* "Bring Neuron into the AI you already use" + MCP diagram. */}
         <Reveal delay={120} className={s.mcpCard}>
           <div className={s.mcpText}>
             <h3 className={s.mcpTitle}>{t("mcpTitle")}</h3>
@@ -106,10 +112,10 @@ export function WhyPulse() {
           <div className={s.mcpVisual}>
             <WhyPulseInView className={s.diagram} label={t("mcpDiagram")}>
               <span className={s.aiStack}>
-                <img src={`${ICON}/claude.svg`} alt="" width={99} height={19} />
-                <ChatGptLockup label={t("chatgpt")} large />
-                <img src={`${ICON}/gemini.svg`} alt="" width={92} height={17} />
-                <img src={`${ICON}/copilot.svg`} alt="" width={96} height={23} />
+                <AiLogo name="claude" width={99} height={21} />
+                <AiLogo name="chatgpt" width={92} height={22} className={s.stackChatgpt} />
+                <AiLogo name="gemini" width={87} height={19} className={s.stackGemini} />
+                <AiLogo name="copilot" width={99} height={23} />
               </span>
               <span className={`${s.connector} ${s.connectorIn}`} />
               <span className={s.hex}>
@@ -126,7 +132,7 @@ export function WhyPulse() {
               </span>
               <span className={`${s.connector} ${s.connectorOut}`} />
               <span className={s.pulseBox}>
-                <PulseLogo width={102} height={37} />
+                <NeuronLogo width={93} />
               </span>
             </WhyPulseInView>
           </div>

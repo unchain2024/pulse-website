@@ -8,8 +8,8 @@ import { routing } from "@/i18n/routing";
 const HOME = new RegExp(`^/(${routing.locales.join("|")})/?$`);
 
 /**
- * The homepage brings its own header and footer (src/components/site/homepage);
- * every other page keeps the site-wide Navbar and Footer passed in here.
+ * The homepage renders its own header and footer (src/components/site/homepage); every other
+ * page gets the same header and footer through the children passed in here.
  */
 export function SiteChrome({ children }: { children: ReactNode }) {
   const pathname = usePathname() ?? "";

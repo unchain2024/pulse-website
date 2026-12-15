@@ -1,26 +1,12 @@
-/* Figma 23538:141218: 1440×206 green band, 56px vertical padding. */
+/* 1440×200 light green band, 56px vertical padding. */
 .section {
   position: relative;
   overflow: hidden;
-  padding: 56px 0;
-  background: var(--hp-green);
-  color: var(--hp-white);
-  isolation: isolate;
-}
-
-/* The decorative group spans x −91…1495 and y −149…387 of the 1440-wide frame.
- * Pin it to the frame's centre so it keeps the Figma placement at 1440 and
- * crops symmetrically on narrower screens. */
-.shapes {
-  position: absolute;
-  z-index: -1;
-  top: -149px;
-  left: calc(50% - 811px);
-  width: 1587px;
-  height: 537px;
-  max-width: none;
-  pointer-events: none;
-  user-select: none;
+  padding: 54px 0;
+  background: linear-gradient(160deg, #eaf6ef 0%, #ecf7f1 55%, #ddf0e7 100%);
+  border-top: 1px solid var(--hp-border-cool);
+  border-bottom: 1px solid var(--hp-border-cool);
+  color: var(--hp-ink);
 }
 
 .row {
@@ -33,27 +19,27 @@
 .text {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  width: 508px;
+  gap: 4px;
+  width: 520px;
   max-width: 100%;
   word-break: break-word;
 }
 
 :global(.hp) .title {
-  --hp-heading-weight: 600;
+  --hp-heading-weight: 500;
   margin: 0;
   font-family: inherit;
   font-size: 30px;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 38px;
-  letter-spacing: 0;
-  color: var(--hp-white);
+  letter-spacing: -0.6px;
+  color: var(--hp-ink);
 }
 
 .body {
   font-size: 16px;
   line-height: 24px;
-  color: var(--hp-white);
+  color: #475851;
   text-wrap: pretty;
 }
 
@@ -61,34 +47,22 @@
   display: flex;
   flex: none;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
   gap: 12px;
 }
 
 .buttons {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 16px;
+  gap: 6px;
 }
 
-/* Figma button 23538:141355: white, gray-200 border, gray-700 label. */
-:global(.hp) .btnDownload {
-  color: var(--hp-gray-700);
-}
-
-/* Figma button 23538:141356: solid white 1px border, 0 1px 1px drop shadow, no skeuo inset. */
 :global(.hp) .btnConsult {
-  border-color: var(--hp-white);
-  box-shadow: 0 1px 1px #0a0d120d;
-}
-
-:global(.hp) .btnConsult:hover {
-  background: #ffffff1f;
+  border-color: #c7dcd2;
 }
 
 .available {
-  justify-content: center;
+  color: #475851;
 }
 
 @media (max-width: 1024px) {
@@ -96,18 +70,6 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 28px;
-  }
-
-  .actions {
-    align-items: flex-start;
-  }
-
-  .buttons {
-    justify-content: flex-start;
-  }
-
-  .available {
-    justify-content: flex-start;
   }
 }
 

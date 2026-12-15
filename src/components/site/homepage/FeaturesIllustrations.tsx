@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import { useTranslations } from "next-intl";
 
 import { FeaturesStage } from "./FeaturesStage";
@@ -16,6 +16,19 @@ const A = "/assets/home/features";
 function Img({ src, size, className }: { src: string; size: number | [number, number]; className?: string }) {
   const [w, h] = Array.isArray(size) ? size : [size, size];
   return <img className={className} src={`${A}/${src}`} alt="" width={w} height={h} />;
+}
+
+/** Photo avatar (110×110 source, shown round). */
+function Avatar({ who, size, className }: { who: "ken-sato" | "suzuki"; size: number; className?: string }) {
+  return (
+    <img
+      className={cx(s.avatar, className)}
+      src={`/assets/home/avatars/${who}.webp`}
+      alt=""
+      width={size}
+      height={size}
+    />
+  );
 }
 
 function WindowControls() {
@@ -127,22 +140,32 @@ function NotesWindow({ glossary = false }: { glossary?: boolean }) {
   );
 }
 
-function TaskBadges({ large = false }: { large?: boolean }) {
+function TaskBadges({
+  large = false,
+  app = "gmail.svg",
+  who,
+  date,
+}: {
+  large?: boolean;
+  app?: string;
+  who?: string;
+  date?: string;
+}) {
   const t = useMock();
   const icon = large ? 14.4 : 10.487;
   return (
     <div className={cx(s.badges, large && s.badgesLarge)}>
       <span className={cx(s.badge, s.badgeIcon)}>
-        <Img src="gmail.svg" size={large ? 16 : 11.798} />
+        <Img src={app} size={app === "hubspot.svg" ? (large ? 12 : 9) : large ? 16 : 11.798} />
       </span>
       <span className={s.badge}>
-        <Img src="user-01.svg" size={icon} />
-        {t("suzuki")}
+        <Avatar who="suzuki" size={large ? 14 : 10} className={s.badgeAvatar} />
+        {who ?? t("suzuki")}
       </span>
       <span className={cx(s.badge, s.badgeWarning)}>{t("needsApproval")}</span>
       <span className={s.badge}>
         <Img src="clock.svg" size={icon} />
-        {t("dec18")}
+        {date ?? t("dec18")}
       </span>
     </div>
   );
@@ -163,10 +186,10 @@ function SidePanelHeader({ title }: { title: string }) {
 
 function TranscriptPanel() {
   const t = useMock();
-  const lines = [
-    { time: "10:31", initial: t("suzukiInitial"), name: t("suzuki"), text: t("line1") },
-    { time: "10:32", initial: t("kenInitial"), name: t("kenSato"), text: t("line2") },
-    { time: "10:33", initial: t("kenInitial"), name: t("kenSato"), text: t("line3"), highlight: true },
+  const lines: Array<{ time: string; who: "suzuki" | "ken-sato"; name: string; text: string; highlight?: boolean }> = [
+    { time: "10:31", who: "suzuki", name: t("suzuki"), text: t("line1") },
+    { time: "10:32", who: "ken-sato", name: t("kenSato"), text: t("line2") },
+    { time: "10:33", who: "ken-sato", name: t("kenSato"), text: t("line3"), highlight: true },
   ];
   return (
     <div className={cx(s.window, s.transcript)}>
@@ -178,7 +201,7 @@ function TranscriptPanel() {
               <span className={s.transcriptTime}>{line.time}</span>
               <div className={cx(s.bubble, line.highlight && s.bubbleHighlight, line.highlight && s.pulse)}>
                 <span className={s.speaker}>
-                  <span className={s.avatarSm}>{line.initial}</span>
+                  <Avatar who={line.who} size={20} className={s.avatarSm} />
                   {line.name}
                 </span>
                 <p className={s.bubbleText}>{line.text}</p>
@@ -216,11 +239,18 @@ export function NotesIllustration() {
 /* Row 2: AI actions (tabs)                                          */
 /* ---------------------------------------------------------------- */
 
+/** Staggered entrance: each direct row gets an index the CSS turns into a delay. */
+function rise(i: number) {
+  return { className: s.rise, style: { "--i": i } as CSSProperties };
+}
+
 function PanelCard({ children, className }: { children: ReactNode; className?: string }) {
   const t = useMock();
   return (
     <div className={cx(s.taskCard, className)}>
-      <p className={s.taskCardTitle}>{t("meetingTitle")}</p>
+      <p className={cx(s.taskCardTitle, s.rise)} style={rise(0).style}>
+        {t("meetingTitle")}
+      </p>
       {children}
     </div>
   );
@@ -230,14 +260,14 @@ function BreakDownPanel() {
   const t = useMock();
   return (
     <PanelCard>
-      <div className={cx(s.taskRow, s.pulse)}>
+      <div className={cx(s.taskRow, s.rise, s.pulse)} style={rise(1).style}>
         <div className={s.taskRowText}>
           <p className={s.taskRowTitle}>{t("taskTitle")}</p>
           <TaskBadges large />
         </div>
         <span className={s.button}>{t("review")}</span>
       </div>
-      <div className={s.infoGrid}>
+      <div className={cx(s.infoGrid, s.rise)} style={rise(2).style}>
         <div className={s.infoBox}>
           <p className={s.infoLabel}>{t("suggestedOwner")}</p>
           <p className={s.infoValue}>{t("suggestedOwnerValue")}</p>
@@ -247,7 +277,7 @@ function BreakDownPanel() {
           <p className={s.infoValue}>{t("previousTermsValue")}</p>
         </div>
       </div>
-      <div className={s.infoBox}>
+      <div className={cx(s.infoBox, s.rise)} style={rise(3).style}>
         <p className={s.infoLabel}>{t("suggestedAttachment")}</p>
         <span className={s.fileChip}>
           <Img src="file-pdf.svg" size={[24, 28]} />
@@ -258,112 +288,154 @@ function BreakDownPanel() {
   );
 }
 
+/** Card shared by the approval tabs: task title, badges, content, and a Decline / Approve footer. */
+function ApprovalCard({ title, app, children }: { title: string; app: string; children: ReactNode }) {
+  const t = useMock();
+  return (
+    <div className={cx(s.taskCard, s.approvalCard)}>
+      <div className={s.approvalHead}>
+        <p className={cx(s.approvalTitle, s.rise)} style={rise(0).style}>
+          {title}
+        </p>
+        <div {...rise(1)}>
+          <TaskBadges large app={app} who={t("you")} date={t("dec16")} />
+        </div>
+      </div>
+      {children}
+      <div className={s.approvalFoot}>
+        <span className={s.buttonDecline}>{t("decline")}</span>
+        <span className={cx(s.button, s.buttonLg)}>{t("approveSend")}</span>
+      </div>
+    </div>
+  );
+}
+
 function EmailPanel() {
   const t = useMock();
   return (
-    <PanelCard>
-      <div className={s.email}>
-        <div className={s.emailField}>
-          <span className={s.emailLabel}>{t("emailTo")}</span>
-          <span className={s.emailValue}>{t("emailToValue")}</span>
-          <span className={cx(s.badge, s.badgeIcon, s.emailGmail)}>
-            <Img src="gmail.svg" size={14} />
-          </span>
-        </div>
-        <div className={s.emailField}>
-          <span className={s.emailLabel}>{t("emailSubject")}</span>
-          <span className={cx(s.emailValue, s.emailSubject)}>{t("emailSubjectValue")}</span>
-        </div>
-        <p className={cx(s.emailBody, s.pulse)}>{t.rich("emailBody", richTags)}</p>
-        <div className={s.emailFoot}>
-          <span className={cx(s.fileChip, s.fileChipSm)}>
-            <Img src="file-pdf.svg" size={[18, 21]} />
-            {t("attachmentName")}
-          </span>
-          <span className={s.footActions}>
-            <span className={s.buttonSecondary}>{t("emailEdit")}</span>
-            <span className={s.button}>{t("review")}</span>
-          </span>
-        </div>
+    <ApprovalCard title={t("emailTask")} app="gmail.svg">
+      <div className={cx(s.emailField, s.rise)} style={rise(2).style}>
+        <span className={s.emailLabel}>{t("emailTo")}</span>
+        <span className={s.emailValue}>{t("emailToValue")}</span>
       </div>
-    </PanelCard>
+      <div className={cx(s.emailField, s.rise)} style={rise(3).style}>
+        <span className={s.emailLabel}>{t("emailSubject")}</span>
+        <span className={s.emailValue}>{t("emailSubjectValue")}</span>
+      </div>
+      <div className={cx(s.emailBody, s.rise, s.pulse)} style={rise(4).style}>
+        <p>{t("emailGreeting")}</p>
+        <p>{t.rich("emailBody", richTags)}</p>
+        <ul className={s.emailList}>
+          <li>{t("emailItem1")}</li>
+          <li>{t("emailItem2")}</li>
+        </ul>
+      </div>
+    </ApprovalCard>
+  );
+}
+
+function CheckBox() {
+  return (
+    <span className={s.checkbox}>
+      <svg width="10" height="8" viewBox="0 0 10 8" fill="none" aria-hidden="true">
+        <path d="M1 4.2 3.6 6.8 9 1.2" stroke="#fff" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    </span>
+  );
+}
+
+function ChangeArrow() {
+  return (
+    <svg className={s.changeArrow} width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+      <path d="M1.5 6h9M6.5 2l4 4-4 4" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
   );
 }
 
 function CrmPanel() {
   const t = useMock();
   const rows = [
-    { label: t("crmStage"), from: t("crmStageFrom"), to: t("crmStageTo") },
-    { label: t("crmSize"), from: t("crmEmpty"), to: t("crmSizeTo") },
-    { label: t("crmPeriod"), from: t("crmEmpty"), to: t("crmPeriodTo") },
-    { label: t("crmApprover"), from: t("crmEmpty"), to: t("crmApproverTo") },
-    { label: t("crmNext"), from: t("crmEmpty"), to: t("crmNextTo") },
+    { label: t("crmField1"), from: t("crmField1From"), to: t("crmField1To") },
+    { label: t("crmField2"), from: t("crmField2From"), to: t("crmField2To") },
   ];
   return (
-    <PanelCard>
-      <div className={s.crm}>
-        <div className={s.crmHead}>
-          <span className={s.crmRecord}>
-            <img src="/assets/salesforce.webp" alt="" width={18} height={18} />
-            {t("crmRecord")}
-          </span>
-          <span className={s.crmSource}>{t("crmSource")}</span>
+    <ApprovalCard title={t("crmTask")} app="hubspot.svg">
+      <div className={cx(s.changeBox, s.rise)} style={rise(2).style}>
+        <div className={s.changeHead}>
+          <p className={s.changeTitle}>{t("crmTitle")}</p>
+          <p className={s.changeHint}>{t("crmHint")}</p>
         </div>
-        <div className={s.crmTable}>
-          <div className={cx(s.crmRow, s.crmRowHead)}>
-            <span>{t("crmField")}</span>
-            <span>{t("crmProposed")}</span>
-          </div>
-          {rows.map((row, i) => (
-            <div key={row.label} className={s.crmRow}>
-              <span className={s.crmLabel}>{row.label}</span>
-              <span className={s.crmChange}>
-                {row.from !== t("crmEmpty") ? <span className={s.crmFrom}>{row.from}</span> : null}
-                {row.from !== t("crmEmpty") ? <span className={s.crmArrow}>→</span> : null}
-                <span className={cx(s.crmTo, i === 0 && s.pulse)}>{row.to}</span>
+        {rows.map((row, i) => (
+          <div key={row.label} className={cx(s.changeRow, i === 0 && s.pulse)}>
+            <CheckBox />
+            <span className={s.changeText}>
+              <span className={s.changeLabel}>{row.label}</span>
+              <span className={s.changeValues}>
+                <span className={s.changeFrom}>{row.from}</span>
+                <ChangeArrow />
+                <span className={s.changeTo}>{row.to}</span>
               </span>
-            </div>
-          ))}
-        </div>
-        <div className={s.crmFoot}>
-          <span className={cx(s.badge, s.badgeWarning, s.badgeLg)}>{t("needsApproval")}</span>
-          <span className={s.button}>{t("review")}</span>
-        </div>
+            </span>
+          </div>
+        ))}
       </div>
-    </PanelCard>
+    </ApprovalCard>
   );
 }
 
 function SlotsPanel() {
   const t = useMock();
-  const slots = [t("slot1"), t("slot2"), t("slot3")];
+  const days = [
+    [t("day1"), t("day1Date")],
+    [t("day2"), t("day2Date")],
+    [t("day3"), t("day3Date")],
+  ];
+  const slots = [
+    { time: t("slot1Time"), label: t("slot1"), tone: s.slotMine },
+    { time: t("slot2Time"), label: t("slot2"), tone: s.slotFree, best: true },
+    { time: t("slot3Time"), label: t("slot3"), tone: s.slotBusy },
+    { time: t("slot4Time"), label: t("slot4"), tone: s.slotFree },
+  ];
   return (
-    <PanelCard>
-      <div className={s.slots}>
+    <ApprovalCard title={t("slotsTask")} app="google-calendar.svg">
+      <div className={cx(s.changeBox, s.slotsBox, s.rise)} style={rise(2).style}>
         <div className={s.slotsHead}>
-          <span className={s.slotsIcon}>
-            <Img src="calendar.svg" size={16} />
-          </span>
-          <span>
+          <span className={s.slotsHeadText}>
             <span className={s.slotsTitle}>{t("slotsTitle")}</span>
             <span className={s.slotsMeta}>{t("slotsMeta")}</span>
+          </span>
+          {days.map(([day, date], i) => (
+            <span key={day} className={cx(s.day, i === 0 && s.daySelected)}>
+              <span className={s.dayName}>{day}</span>
+              <span className={s.dayDate}>{date}</span>
+            </span>
+          ))}
+        </div>
+        <div className={s.legend}>
+          <span className={s.legendItem}>
+            <span className={s.dot} style={{ background: "#17b26a" }} />
+            {t("legendFree")}
+          </span>
+          <span className={s.legendItem}>
+            <span className={s.dot} style={{ background: "#08745b" }} />
+            {t("legendMine")}
+          </span>
+          <span className={s.legendItem}>
+            <span className={s.dot} style={{ background: "#9b8384" }} />
+            {t("legendBusy")}
           </span>
         </div>
         <div className={s.slotList}>
           {slots.map((slot, i) => (
-            <div key={slot} className={cx(s.slot, i === 0 && s.slotSelected, i === 0 && s.pulse)}>
-              <span className={s.radio} />
-              <span className={s.slotText}>{slot}</span>
-              {i === 0 ? <span className={s.slotBest}>{t("slotBest")}</span> : null}
+            <div key={i} className={cx(s.slot, slot.tone, slot.best && s.pulse)}>
+              <span className={s.slotTime}>{slot.time}</span>
+              <span className={s.slotLabel}>{slot.label}</span>
+              {slot.best ? <span className={s.slotBest}>{t("recommended")}</span> : null}
             </div>
           ))}
         </div>
-        <div className={s.slotsFoot}>
-          <p className={s.slotsNote}>{t("slotsNote")}</p>
-          <span className={s.button}>{t("slotsSend")}</span>
-        </div>
       </div>
-    </PanelCard>
+    </ApprovalCard>
   );
 }
 
@@ -394,7 +466,7 @@ export function ActionsIllustration() {
 function GlossaryPanel() {
   const t = useMock();
   return (
-    <div className={cx(s.window, s.side)}>
+    <div className={cx(s.window, s.side, s.sideOpen)}>
       <SidePanelHeader title={t("glossary")} />
       <div className={s.sideBody}>
         <div className={s.search}>
@@ -470,7 +542,7 @@ function PersonWindow() {
       </div>
       <div className={s.personMain}>
         <div className={s.personHead}>
-          <span className={s.avatarLg}>{t("kenInitial")}</span>
+          <Avatar who="ken-sato" size={36} className={s.avatarLg} />
           <span>
             <span className={s.personName}>{t("kenSato")}</span>
             <span className={s.personRole}>{t("personTitle")}</span>

@@ -6,7 +6,8 @@
 .footer {
   position: relative;
   padding: 40px 0 45px;
-  background: var(--hp-white);
+  border-top: 1px solid var(--hp-border-cool);
+  background: #fafafa;
 }
 
 /* 272px brand column + four 190px link columns, 32px gaps = 1160px. */
@@ -38,7 +39,7 @@
   max-width: 240px;
   font-size: 14px;
   line-height: 20px;
-  color: var(--hp-gray-800);
+  color: var(--hp-gray-950);
 }
 
 .columns {
@@ -62,7 +63,7 @@
   font-weight: 500;
   line-height: 20px;
   letter-spacing: 0;
-  color: var(--hp-gray-500);
+  color: var(--hp-gray-800);
 }
 
 .list {
@@ -74,8 +75,8 @@
 /* Beats the prototype's `footer li a{font-size:13px;color:var(--muted)}`. */
 .list .link {
   display: inline-block;
-  font-size: 14px;
-  font-weight: 500;
+  font-size: 15px;
+  font-weight: 400;
   line-height: 20px;
   color: var(--hp-gray-950);
   text-decoration: none;

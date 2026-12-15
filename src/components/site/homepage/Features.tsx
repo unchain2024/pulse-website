@@ -36,7 +36,7 @@ function FeatureRow({
         <div className={s.textTop}>
           <div className={s.kicker}>
             <span className={s.iconCircle}>
-              <img src={`${A}/${icon}`} alt="" width={40} height={40} />
+              <img src={`${A}/${icon}`} alt="" width={50} height={50} />
             </span>
             <p className={s.label}>{label}</p>
           </div>
@@ -57,10 +57,10 @@ export function Features() {
 
   const checks = [t("notes.check1"), t("notes.check2"), t("notes.check3")];
   const more = [
-    { icon: "icon-bot.svg", title: t("more.bot"), body: t("more.botBody") },
-    { icon: "icon-translate.svg", title: t("more.multilingual"), body: t("more.multilingualBody") },
-    { icon: "icon-file-check.svg", title: t("more.briefs"), body: t("more.briefsBody") },
-    { icon: "icon-stars.svg", title: t("more.ask"), body: t("more.askBody") },
+    { icon: "more-bot.svg", title: t("more.bot"), body: t("more.botBody") },
+    { icon: "more-multilingual.svg", title: t("more.multilingual"), body: t("more.multilingualBody") },
+    { icon: "more-briefs.svg", title: t("more.briefs"), body: t("more.briefsBody") },
+    { icon: "more-ask.svg", title: t("more.ask"), body: t("more.askBody") },
   ];
 
   return (
@@ -71,12 +71,12 @@ export function Features() {
             eyebrow={t("eyebrow")}
             title={t.rich("title", richTags)}
             subtitle={t("subtitle")}
-            maxWidth={676}
+            maxWidth={800}
           />
         </Reveal>
 
         <FeatureRow
-          icon="feather.svg"
+          icon="row-notes.svg"
           label={t("notes.label")}
           title={t.rich("notes.title", richTags)}
           body={t("notes.body")}
@@ -97,7 +97,7 @@ export function Features() {
         />
 
         <FeatureRow
-          icon="icon-stars.svg"
+          icon="row-actions.svg"
           label={t("actions.label")}
           title={t.rich("actions.title", richTags)}
           body={t("actions.body")}
@@ -106,7 +106,7 @@ export function Features() {
         />
 
         <FeatureRow
-          icon="icon-book.svg"
+          icon="row-glossary.svg"
           label={t("glossary.label")}
           title={t.rich("glossary.title", richTags)}
           body={t("glossary.body")}
@@ -115,7 +115,7 @@ export function Features() {
         />
 
         <FeatureRow
-          icon="icon-users.svg"
+          icon="row-people.svg"
           label={t("people.label")}
           title={t.rich("people.title", richTags)}
           body={t("people.body")}
@@ -128,8 +128,8 @@ export function Features() {
           <ul className={s.moreGrid}>
             {more.map((item, i) => (
               <Reveal as="li" key={item.title} className={s.moreCard} delay={i * 70}>
-                <span className={s.iconCircle}>
-                  <img src={`${A}/${item.icon}`} alt="" width={40} height={40} />
+                <span className={s.moreIcon}>
+                  <img src={`${A}/${item.icon}`} alt="" width={67} height={67} />
                 </span>
                 <span className={s.moreText}>
                   <span className={s.moreCardTitle}>{item.title}</span>
