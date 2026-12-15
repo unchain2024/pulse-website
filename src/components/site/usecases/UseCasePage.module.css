@@ -1,0 +1,638 @@
+/* Use-case detail page (design "Sales & Customer Success / Use past wins…", 1440 wide).
+ * Headings are written as `:global(.hp) .x` so they beat the prototype's global h1–h3 rules. */
+
+.hero,
+.scenario,
+.more {
+  --uc-text: #475851;
+  --uc-green: #08745b;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  padding: 38px 0 42px;
+  background: linear-gradient(157.4deg, #fff 24.35%, #dcf3e6 71.35%, #459271 97.35%);
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 550px;
+  grid-template-rows: auto 1fr;
+  column-gap: 48px;
+}
+
+.back {
+  grid-column: 1;
+  grid-row: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 24px;
+  color: var(--uc-green);
+}
+
+.back:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.backIcon {
+  flex: none;
+  width: 17px;
+  height: 17px;
+}
+
+.back:focus-visible,
+.moreLink:focus-visible {
+  outline: 2px solid var(--uc-green);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.heroText {
+  grid-column: 1;
+  grid-row: 2;
+  max-width: 560px;
+  margin-top: 54px;
+}
+
+.eyebrow {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 24px;
+  color: var(--uc-green);
+}
+
+:global(.hp) .heroTitle {
+  --hp-heading-weight: 500;
+  margin: 16px 0 0;
+  font-size: 51px;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -1.65px;
+  color: var(--hp-ink);
+  text-wrap: balance;
+}
+
+.lead {
+  max-width: 484px;
+  margin-top: 19px;
+  font-size: 17px;
+  line-height: 26px;
+  color: var(--uc-text);
+  text-wrap: pretty;
+}
+
+.heroButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+/* Product mock: "Neuron AI" window with an overlapping callout card. */
+.mock {
+  position: relative;
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  margin: 20px 0 0;
+  padding-bottom: 32px;
+}
+
+.window {
+  overflow: hidden;
+  border: 1px solid #d5e2db;
+  border-radius: 16px;
+  background: var(--hp-white);
+  box-shadow:
+    0 18px 40px -12px rgba(20, 70, 48, 0.16),
+    0 2px 6px rgba(20, 60, 42, 0.05);
+}
+
+.windowBar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  height: 56px;
+  border-bottom: 1px solid #d9e7e1;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 24px;
+  color: var(--hp-ink);
+}
+
+.barSparkle {
+  width: 17px;
+  height: 17px;
+  color: var(--uc-green);
+}
+
+.windowBody {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 19px 20px 24px;
+}
+
+.question {
+  align-self: flex-end;
+  max-width: 86%;
+  padding: 13px 16px;
+  border-radius: 12px;
+  background: #f5f9f7;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--hp-ink);
+}
+
+.answer {
+  padding: 16px 17px 35px;
+  border: 1px solid #d9e7e1;
+  border-radius: 12px;
+}
+
+.answerSource {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: var(--uc-green);
+}
+
+.answerSparkle {
+  flex: none;
+  width: 17px;
+  height: 17px;
+}
+
+.answerTitle {
+  margin-top: 13px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+  color: var(--hp-ink);
+}
+
+.answerBody {
+  max-width: 420px;
+  margin-top: 8px;
+  font-size: 15px;
+  line-height: 23px;
+  color: var(--uc-text);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 21px;
+  margin-top: 16px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 24px;
+  padding: 0 9px 0 7px;
+  border-radius: 6px;
+  background: #f5f9f7;
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--uc-text);
+  white-space: nowrap;
+}
+
+.chipIcon {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  color: #73555a;
+}
+
+.callout {
+  position: absolute;
+  top: 334px;
+  left: 178px;
+  width: 404px;
+  padding: 14px 16px 15px 17px;
+  border: 1px solid #c5e6d7;
+  border-radius: 12px;
+  background: var(--hp-white);
+  box-shadow:
+    0 16px 36px -10px rgba(20, 70, 48, 0.22),
+    0 2px 6px rgba(20, 60, 42, 0.06);
+}
+
+.calloutLabel {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 20px;
+  color: var(--uc-green);
+}
+
+.calloutIcon {
+  flex: none;
+  width: 19px;
+  height: 19px;
+}
+
+.calloutText {
+  margin-top: 7px;
+  letter-spacing: -0.35px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: var(--hp-ink);
+}
+
+/* ---------- Example scenario ---------- */
+
+.scenario {
+  padding: 80px 0 49px;
+  background: var(--hp-white);
+}
+
+.scenarioHead {
+  max-width: 1000px;
+  padding-bottom: 59px;
+}
+
+.scenarioEyebrow {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--uc-green);
+}
+
+:global(.hp) .scenarioTitle {
+  --hp-heading-weight: 500;
+  margin: 16px 0 0;
+  font-size: 38px;
+  font-weight: 500;
+  line-height: 44px;
+  letter-spacing: -0.7px;
+  color: var(--hp-ink);
+  text-wrap: balance;
+}
+
+.scenarioSubtitle {
+  margin-top: 12px;
+  font-size: 17px;
+  line-height: 28px;
+  color: var(--uc-text);
+  text-wrap: pretty;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 690px;
+  column-gap: 70px;
+  padding: 28px 0 52px;
+  border-top: 1px solid #d9e7e1;
+}
+
+.step:last-child {
+  padding-bottom: 52px;
+}
+
+.stepText {
+  max-width: 400px;
+  padding-top: 20px;
+}
+
+.stepNumber {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 29px;
+  padding: 0 8px 2px;
+  border-radius: 8px;
+  background: #ecf7f1;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 20px;
+  color: var(--uc-green);
+  font-variant-numeric: tabular-nums;
+}
+
+:global(.hp) .stepTitle {
+  --hp-heading-weight: 500;
+  margin: 16px 0 0;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 36px;
+  letter-spacing: -0.95px;
+  color: var(--hp-ink);
+}
+
+.stepBody {
+  margin-top: 12px;
+  font-size: 16px;
+  line-height: 25px;
+  color: var(--uc-text);
+  text-wrap: pretty;
+}
+
+.outcome {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 18px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 22px;
+  color: #0b493a;
+}
+
+.outcomeIcon {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+}
+
+.stepPanel {
+  min-width: 0;
+}
+
+/* ---------- More use cases ---------- */
+
+.more {
+  padding: 82px 0 80px;
+  background: #f6f9f7;
+}
+
+.moreHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 62px;
+}
+
+:global(.hp) .moreTitle {
+  --hp-heading-weight: 500;
+  margin: 0;
+  font-size: 38px;
+  font-weight: 500;
+  line-height: 44px;
+  letter-spacing: -0.7px;
+  color: var(--hp-ink);
+}
+
+.moreLink {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 7px;
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 24px;
+  color: var(--uc-green);
+}
+
+.moreLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.moreLinkIcon {
+  width: 17px;
+  height: 17px;
+}
+
+.moreGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 23px;
+}
+
+.moreGrid > li {
+  display: flex;
+  min-width: 0;
+}
+
+.moreGrid > li > * {
+  flex: 1 1 auto;
+}
+
+/* ---------- Japanese ---------- */
+
+:global(.lang-ja) :global(.hp) .heroTitle {
+  font-size: 44px;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+:global(.lang-ja) :global(.hp) .scenarioTitle,
+:global(.lang-ja) :global(.hp) .moreTitle {
+  font-size: 34px;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+:global(.lang-ja) :global(.hp) .stepTitle {
+  font-size: 26px;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 1240px) {
+  .heroGrid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 480px);
+    column-gap: 40px;
+  }
+
+  .callout {
+    left: auto;
+    right: -12px;
+    width: min(404px, 86%);
+  }
+
+  .step {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 600px);
+    column-gap: 48px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .heroGrid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+
+  .back,
+  .heroText,
+  .mock {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .heroText {
+    margin-top: 40px;
+    max-width: 640px;
+  }
+
+  .mock {
+    width: 100%;
+    max-width: 560px;
+    margin-top: 48px;
+  }
+
+  .callout {
+    right: -16px;
+  }
+
+  /* Steps: text above the panel. */
+  .step {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 28px;
+    padding: 40px 0 48px;
+  }
+
+  .stepText {
+    max-width: 640px;
+    padding-top: 0;
+  }
+
+  .stepPanel {
+    max-width: 690px;
+  }
+
+  .moreGrid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 560px;
+  }
+
+  .moreHead {
+    margin-bottom: 40px;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 720px) {
+  .hero {
+    padding: 24px 0 40px;
+  }
+
+  .heroText {
+    margin-top: 32px;
+  }
+
+  :global(.hp) .heroTitle {
+    font-size: 38px;
+    letter-spacing: -0.76px;
+  }
+
+  :global(.lang-ja) :global(.hp) .heroTitle {
+    font-size: 30px;
+  }
+
+  .lead {
+    font-size: 17px;
+  }
+
+  .heroButtons {
+    gap: 12px;
+  }
+
+  .mock {
+    margin-top: 40px;
+    padding-bottom: 0;
+  }
+
+  .windowBody {
+    padding: 16px 14px 20px;
+  }
+
+  .answer {
+    padding-bottom: 18px;
+  }
+
+  .callout {
+    position: relative;
+    top: auto;
+    right: auto;
+    left: auto;
+    width: auto;
+    margin: -12px 12px 0;
+  }
+
+  .calloutText {
+    font-size: 16px;
+  }
+
+  .scenario {
+    padding: 56px 0 24px;
+  }
+
+  .scenarioHead {
+    padding-bottom: 36px;
+  }
+
+  :global(.hp) .scenarioTitle,
+  :global(.hp) .moreTitle {
+    font-size: 30px;
+    line-height: 36px;
+    letter-spacing: -0.6px;
+  }
+
+  :global(.lang-ja) :global(.hp) .scenarioTitle,
+  :global(.lang-ja) :global(.hp) .moreTitle {
+    font-size: 26px;
+    line-height: 1.4;
+    letter-spacing: 0;
+  }
+
+  .scenarioSubtitle {
+    font-size: 17px;
+    line-height: 26px;
+  }
+
+  :global(.hp) .stepTitle {
+    font-size: 26px;
+    line-height: 32px;
+  }
+
+  :global(.lang-ja) :global(.hp) .stepTitle {
+    font-size: 22px;
+  }
+
+  .step {
+    padding: 32px 0 40px;
+  }
+
+  .more {
+    padding: 56px 0;
+  }
+
+  .moreHead {
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+
+  .moreLink {
+    margin-top: 0;
+  }
+}

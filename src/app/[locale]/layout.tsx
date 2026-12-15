@@ -4,10 +4,10 @@ import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
-import { Navbar } from "@/components/site/Navbar";
-import { Footer } from "@/components/site/Footer";
 import { ImageDialog } from "@/components/site/ImageDialog";
 import { SiteRuntime } from "@/components/site/SiteRuntime";
+import { SiteChrome } from "@/components/site/SiteChrome";
+import { SiteFooter, SiteHeader } from "@/components/site/homepage/SiteChromeParts";
 import { UtmCapture } from "@/components/site/UtmCapture";
 import { routing } from "@/i18n/routing";
 
@@ -27,15 +27,15 @@ export async function generateMetadata({
     metadataBase: new URL(SITE_URL),
     title: { default: t("title"), template: "%s" },
     description: t("description"),
-    applicationName: "Pulse",
+    applicationName: "Neuron",
     openGraph: {
-      siteName: "Pulse",
+      siteName: "Neuron",
       type: "website",
       title: t("title"),
       description: t("description"),
-      images: [{ url: LOGO_PATH, width: 512, height: 512, alt: "Pulse" }],
+      images: [{ url: OG_IMAGE_PATH, width: 1200, height: 630, alt: "Neuron" }],
     },
-    twitter: { card: "summary", images: [LOGO_PATH] },
+    twitter: { card: "summary_large_image", images: [OG_IMAGE_PATH] },
   };
 }
 
@@ -43,10 +43,12 @@ export async function generateMetadata({
 // this domain presents as its own; the Organization logo makes that explicit.
 const SITE_URL = "https://www.pulse.co.jp";
 const LOGO_PATH = "/assets/pulse-logo.png";
+// Link-preview card from the Neuron design (1200×630).
+const OG_IMAGE_PATH = "/assets/og-neuron.jpg";
 const ORGANIZATION_LD = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "Pulse",
+  name: "Neuron",
   url: SITE_URL,
   logo: `${SITE_URL}${LOGO_PATH}`,
 });
@@ -78,11 +80,15 @@ export default async function LocaleLayout({
         </a>
         <NextIntlClientProvider>
           <div className={`lang lang-${locale}`}>
-            <Navbar />
+            <SiteChrome>
+              <SiteHeader />
+            </SiteChrome>
             <main id="main-content" tabIndex={-1}>
               {children}
             </main>
-            <Footer />
+            <SiteChrome>
+              <SiteFooter />
+            </SiteChrome>
           </div>
           <ImageDialog />
           <UtmCapture />

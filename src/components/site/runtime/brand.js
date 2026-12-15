@@ -1,6 +1,6 @@
 /* Scroll stories, detection demo, context graph and the section reveal animations.
  *
- * Ported from the Pulse single-file prototype. The logic is unchanged; only the
+ * Ported from the Neuron single-file prototype. The logic is unchanged; only the
  * IIFE wrapper, global listener registration and asset lookup were adapted so it
  * can be started and stopped by React.
  */
@@ -54,7 +54,7 @@ export function init() {
   function schedule(){if(!queued&&window.requestAnimationFrame){queued=true;_raf(update)}}
   _on(window, 'scroll',schedule,{passive:true});_on(window, 'resize',schedule,{passive:true});_on(window, 'hashchange',schedule);document.querySelectorAll('[data-lang]').forEach(b=>_on(b, 'click',schedule));
 
-  document.querySelectorAll('[data-pulse-detection]').forEach(root=>{const en=!!root.closest('.lang-en'),t=(j,e)=>en?e:j;root.querySelector('[data-detection-toggle]').addEventListener('click',e=>{const b=e.currentTarget,stop=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(stop));root.querySelector('.pulse-detection-demo').classList.toggle('is-stopped',stop);root.querySelector('[data-detection-title]').textContent=t(stop?'記録を停止しました':'会議を検知しました',stop?'Recording stopped':'Meeting detected');root.querySelector('[data-detection-description]').textContent=t(stop?'会話に合わせて、いつでも再開できます。':'Pulseが端末で記録を始めました。',stop?'Resume when you are ready.':'Pulse started recording on your device.');root.querySelector('[data-detection-state]').textContent=t(stop?'一時停止中':'記録中 · 00:08',stop?'Paused':'Recording · 00:08');b.textContent=t(stop?'デモの記録を再開':'デモの記録を停止',stop?'Resume demo recording':'Stop demo recording')})});
+  document.querySelectorAll('[data-pulse-detection]').forEach(root=>{const en=!!root.closest('.lang-en'),t=(j,e)=>en?e:j;root.querySelector('[data-detection-toggle]').addEventListener('click',e=>{const b=e.currentTarget,stop=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(stop));root.querySelector('.pulse-detection-demo').classList.toggle('is-stopped',stop);root.querySelector('[data-detection-title]').textContent=t(stop?'記録を停止しました':'会議を検知しました',stop?'Recording stopped':'Meeting detected');root.querySelector('[data-detection-description]').textContent=t(stop?'会話に合わせて、いつでも再開できます。':'Neuronが端末で記録を始めました。',stop?'Resume when you are ready.':'Neuron started recording on your device.');root.querySelector('[data-detection-state]').textContent=t(stop?'一時停止中':'記録中 · 00:08',stop?'Paused':'Recording · 00:08');b.textContent=t(stop?'デモの記録を再開':'デモの記録を停止',stop?'Resume demo recording':'Stop demo recording')})});
 
   document.querySelectorAll('[data-pulse-context]').forEach((root,index)=>{
    const en=!!root.closest('.lang-en'),t=(j,e)=>en?e:j;

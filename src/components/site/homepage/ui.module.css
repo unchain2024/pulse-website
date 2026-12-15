@@ -1,0 +1,253 @@
+/* Shared homepage building blocks. Heading selectors are prefixed with
+ * :global(.hp) to beat the prototype's `.lang-ja h1/h2/h3` rules. */
+
+/* ---------- Layout ---------- */
+
+.container {
+  width: 100%;
+  max-width: calc(var(--hp-max) + var(--hp-gutter) * 2);
+  margin-inline: auto;
+  padding-inline: var(--hp-gutter);
+}
+
+/* ---------- Green highlight inside headings ---------- */
+
+.hl {
+  color: var(--hp-green);
+}
+
+/* ---------- Section heading (eyebrow + title + subtitle) ---------- */
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin-inline: auto;
+  text-align: center;
+  word-break: break-word;
+}
+
+.headingLeft {
+  align-items: flex-start;
+  text-align: left;
+  margin-inline: 0;
+}
+
+:global(.hp) .eyebrow {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0;
+  color: var(--hp-eyebrow);
+}
+
+:global(.hp) .title {
+  --hp-heading-weight: 500;
+  margin: 0;
+  font-family: inherit;
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 44px;
+  letter-spacing: -0.8px;
+  color: var(--hp-ink);
+  text-wrap: wrap;
+}
+
+:global(.lang-ja) :global(.hp) .title {
+  letter-spacing: 0;
+  line-height: 1.4;
+}
+
+:global(.hp) .subtitle {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--hp-text-2);
+  text-wrap: pretty;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: clip;
+  font-family: inherit;
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 999px;
+  box-shadow: none;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--hp-green);
+  outline-offset: 2px;
+}
+
+.btnLabel {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 2px;
+}
+
+.btnArrow {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  transition: transform 0.18s ease;
+}
+
+.btn:hover .btnArrow {
+  transform: translateX(2px);
+}
+
+/* Sizes */
+.sm {
+  gap: 4px;
+  padding: 7px 12px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.lg {
+  gap: 8px;
+  padding: 11px 17px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.full {
+  width: 100%;
+}
+
+/* Variants */
+.primary {
+  background: var(--hp-ink);
+  border: 1px solid var(--hp-ink);
+  color: var(--hp-white);
+}
+
+.primary:hover {
+  background: #262a30;
+  border-color: #262a30;
+}
+
+.secondary {
+  background: var(--hp-white);
+  border: 1px solid #dee3e3;
+  color: var(--hp-ink);
+}
+
+.secondary:hover {
+  background: var(--hp-gray-25);
+}
+
+/* On a green background: white button with green text */
+.inverse {
+  background: var(--hp-white);
+  border: 1px solid var(--hp-gray-200);
+  color: var(--hp-gray-950);
+}
+
+.inverse:hover {
+  background: var(--hp-gray-25);
+}
+
+/* On a green background: outlined, transparent */
+.outlineInverse {
+  background: transparent;
+  border: 1px solid #ffffffb3;
+  color: var(--hp-white);
+  box-shadow: none;
+}
+
+.outlineInverse:hover {
+  background: #ffffff14;
+}
+
+/* ---------- "Available on  Mac  Windows  Browser" ---------- */
+
+.available {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--hp-gray-800);
+}
+
+.availableItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.availableIcon {
+  width: 14px;
+  height: 14px;
+}
+
+.availableSm {
+  gap: 8px;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.availableSm .availableIcon {
+  width: 12px;
+  height: 12px;
+}
+
+.availableOnDark {
+  color: var(--hp-white);
+}
+
+.availableOnDark .availableIcon {
+  filter: brightness(0) invert(1);
+}
+
+/* ---------- Scroll reveal ---------- */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.revealIn {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@media (max-width: 720px) {
+  :global(.hp) .title {
+    font-size: 30px;
+    line-height: 36px;
+    letter-spacing: -0.6px;
+  }
+
+  .lg {
+    font-size: 15px;
+  }
+}

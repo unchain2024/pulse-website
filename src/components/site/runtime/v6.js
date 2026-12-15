@@ -1,6 +1,6 @@
 /* Connector catalog search and filtering, plus v6 section reveals.
  *
- * Ported from the Pulse single-file prototype. The logic is unchanged; only the
+ * Ported from the Neuron single-file prototype. The logic is unchanged; only the
  * IIFE wrapper, global listener registration and asset lookup were adapted so it
  * can be started and stopped by React.
  */

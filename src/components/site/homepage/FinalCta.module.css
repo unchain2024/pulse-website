@@ -1,0 +1,202 @@
+/* Closing CTA: 1440x738, soft green wash, 80px top/bottom, 56px title-to-cards. */
+.section {
+  position: relative;
+  overflow: clip;
+  padding: 80px 0;
+  border-top: 1px solid var(--hp-border-cool);
+  background:
+    radial-gradient(ellipse 60% 70% at 100% 100%, #e3f3eb 0%, transparent 70%),
+    radial-gradient(ellipse 50% 60% at 0% 0%, #ebf6f0 0%, transparent 70%),
+    #f4faf6;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 56px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 508px));
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 8px 8px 24px;
+  border: 1px solid var(--hp-border-cool);
+  border-radius: 16px;
+  background: var(--hp-white);
+}
+
+/* ---------- Media (490 x 260 at desktop, scales with the card) ---------- */
+
+.media {
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  aspect-ratio: 490 / 260;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--hp-surface);
+}
+
+.devices {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* One design pixel of the 490px-wide frame. */
+.scene {
+  --u: calc(100cqw / 490);
+  position: absolute;
+  inset: 0;
+}
+
+/* "Aoba Inc. / Workspace · 7 members" chip: covers the 218×62 chip baked into the artwork
+ * (x 126.7, y 30); grows from its centre for longer labels. */
+.chip {
+  position: absolute;
+  left: calc(235.7 * var(--u));
+  top: calc(30 * var(--u));
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: calc(14 * var(--u));
+  min-width: calc(218 * var(--u));
+  min-height: calc(62 * var(--u));
+  padding: calc(9 * var(--u)) calc(14 * var(--u)) calc(9 * var(--u)) calc(12 * var(--u));
+  border: max(1px, calc(1 * var(--u))) solid var(--hp-border-cool);
+  border-radius: calc(12 * var(--u));
+  background: var(--hp-white);
+  white-space: nowrap;
+}
+
+.space {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: calc(36 * var(--u));
+  height: calc(36 * var(--u));
+  border-radius: calc(7 * var(--u));
+  background: var(--hp-green);
+  color: var(--hp-white);
+  font-size: calc(20 * var(--u));
+  font-weight: 500;
+  line-height: 1;
+}
+
+.chipText {
+  display: flex;
+  flex-direction: column;
+  gap: calc(-2 * var(--u));
+}
+
+.chipName {
+  font-size: calc(18 * var(--u));
+  font-weight: 500;
+  line-height: calc(26 * var(--u));
+  letter-spacing: calc(-0.3 * var(--u));
+  color: var(--hp-gray-950);
+}
+
+.chipMeta {
+  display: flex;
+  align-items: center;
+  gap: calc(6 * var(--u));
+  font-size: calc(13 * var(--u));
+  line-height: calc(18 * var(--u));
+  color: var(--hp-gray-600);
+}
+
+.dot {
+  width: calc(3 * var(--u));
+  height: calc(3 * var(--u));
+  border-radius: 50%;
+  background: currentColor;
+}
+
+/* ---------- Text + button ---------- */
+
+.body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  padding-inline: 16px;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  min-height: 92px;
+}
+
+:global(.hp) .cardTitle {
+  margin: 0;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: -0.2px;
+  color: var(--hp-ink);
+}
+
+.cardBody {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--hp-gray-800);
+  text-wrap: pretty;
+}
+
+/* Figma uses the 16px "Available on" row here. */
+.card .avail {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.card .avail img {
+  width: 16px;
+  height: 16px;
+}
+
+@media (max-width: 960px) {
+  .cards {
+    grid-template-columns: minmax(0, 508px);
+  }
+}
+
+@media (max-width: 720px) {
+  .section {
+    padding: 48px 0;
+  }
+
+  .inner {
+    gap: 32px;
+  }
+
+  .body {
+    padding-inline: 8px;
+  }
+
+  .card .avail {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .card .avail img {
+    width: 14px;
+    height: 14px;
+  }
+}

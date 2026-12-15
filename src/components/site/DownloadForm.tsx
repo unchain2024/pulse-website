@@ -29,7 +29,7 @@ export function DownloadForm(){
     if(status==='sending')return;
     const form=e.currentTarget;
     const data=new FormData(form);
-    const payload:Record<string,string>={access_key:WEB3FORMS_ACCESS_KEY,subject:'Pulse — '+t('title'),from_name:'Pulse Website',botcheck:String(data.get('botcheck')??'')};
+    const payload:Record<string,string>={access_key:WEB3FORMS_ACCESS_KEY,subject:'Neuron — '+t('title'),from_name:'Neuron Website',botcheck:String(data.get('botcheck')??'')};
     for(const k of fields){const v=data.get(k);if(v)payload[tc(k)]=String(v);}
     const email=data.get('email');if(email)payload.replyto=String(email);
     if(platform)payload.Platform=PLATFORM_NAME[platform];

@@ -1,0 +1,1308 @@
+/* Hero illustration: Figma "Hero / Illustration" (23538:142206), variants Property 1=1…7.
+ * The stage is the 650x614 variant frame; every measurement below is in Figma px.
+ * State classes on .root: .at1….at7 mean "step >= n"; [data-step] is the exact step.
+ * Enter transitions (and their delays) live on the state selectors; the base state resets
+ * instantly, hidden behind the cross-fade back to the transcript. */
+
+.root {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 650 / 614;
+  container-type: inline-size;
+  color: #191315;
+  font-size: 12px;
+  line-height: normal;
+  text-align: left;
+  user-select: none;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.stage {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 650px;
+  height: 614px;
+  transform-origin: 0 0;
+  /* 100cqw / 650px as a number; JS overrides --hpa-scale where this isn't supported. */
+  transform: scale(var(--hpa-scale, tan(atan2(100cqw, 650px))));
+}
+
+/* ------------------------------------------------------------------ window */
+
+.window {
+  position: absolute;
+  left: 55px;
+  top: 57px;
+  width: 540px;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  background: #fcfaf8;
+  border: 1px solid #e6dbd5;
+  border-radius: 12px;
+  overflow: clip;
+  box-shadow:
+    0 306.322px 86.153px 0 #00000000,
+    0 196.237px 77.777px 0 #00000003,
+    0 110.084px 65.811px 0 #0000000d,
+    0 49.059px 49.059px 0 #00000017,
+    0 11.966px 26.325px 0 #0000001a;
+}
+
+.main {
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  /* No title bar (the design's traffic-light dots are left out): the title sits at the top padding. */
+  padding: 10px;
+  transition: opacity 0.5s ease 0.1s;
+}
+
+.at7 .main {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.meetingHead {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.meetingTitle {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  color: #191315;
+  white-space: nowrap;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px 6px;
+}
+
+.metaText {
+  padding: 0 1.142px;
+  font-size: 10px;
+  font-weight: 500;
+  color: #583840;
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------------------------ tabs */
+
+.tabs {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 2.667px;
+  background: #f3e9e1;
+  border-radius: 8px;
+}
+
+.tab {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.667px;
+  height: 26.669px;
+  padding: 2.667px 8.001px;
+  border-radius: 5.334px;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 9.14px;
+  line-height: 13.71px;
+  font-weight: 600;
+  color: #73555a;
+}
+
+.tabIcon {
+  flex: none;
+  width: 15.234px;
+  height: 15.234px;
+}
+
+.tabLabel {
+  flex: none;
+}
+
+.tabTranscript {
+  width: 112px;
+  color: #583840;
+}
+
+.at3 .tabTranscript {
+  width: var(--hpa-tab-t, 79px);
+  color: #73555a;
+  transition:
+    width 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.3s ease 0.25s;
+}
+
+.tabSummary {
+  width: 0;
+  margin-left: 0;
+  padding-inline: 0;
+  opacity: 0;
+}
+
+.at3 .tabSummary {
+  width: var(--hpa-tab-a, 90px);
+  margin-left: 2.667px;
+  padding-inline: 8.001px;
+  opacity: 1;
+  color: #583840;
+  transition:
+    width 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    margin 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    padding 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.3s ease 0.1s;
+}
+
+.pill {
+  position: absolute;
+  z-index: 0;
+  left: 2.667px;
+  top: 2.667px;
+  width: 112px;
+  height: 26.669px;
+  border-radius: 5.334px;
+  background: #fff;
+  box-shadow:
+    0 0.762px 2.285px 0 #0a0d121a,
+    0 0.762px 1.523px -0.762px #0a0d121a;
+}
+
+.at3 .pill {
+  transform: translateX(calc(var(--hpa-tab-t, 79px) + 2.667px));
+  width: var(--hpa-tab-a, 90px);
+  transition:
+    transform 0.5s cubic-bezier(0.65, 0, 0.35, 1) 0.2s,
+    width 0.5s cubic-bezier(0.65, 0, 0.35, 1) 0.2s;
+}
+
+.measure {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flex;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* ------------------------------------------------------------------ content panel */
+
+.panel {
+  align-self: stretch;
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
+  background: #f9f5f2;
+  border: 1px solid #e6dbd5;
+  border-radius: 6px;
+  overflow: clip;
+}
+
+/* Step 6: the notes and actions fade back while the entities float out as chips. */
+.at6 .panel {
+  opacity: 0.7;
+  transition: opacity 0.6s ease;
+}
+
+.left {
+  flex: 1 1 0;
+  min-width: 0;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  background: #fff;
+  border-right: 1px solid transparent;
+  border-radius: 6px;
+}
+
+.at4 .left {
+  border-right-color: #e6dbd5;
+  transition: border-color 0.3s ease;
+}
+
+.transcript,
+.summary {
+  grid-area: 1 / 1;
+  min-height: 0;
+  padding: 10px 12px;
+}
+
+/* transcript view */
+
+.transcript {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.at3 .transcript {
+  opacity: 0;
+  transform: translateY(-6px);
+  transition:
+    opacity 0.35s ease,
+    transform 0.35s ease;
+}
+
+.lines {
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.line {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.at1 .line {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.45s ease,
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: calc(var(--i) * 0.6s + 0.1s);
+}
+
+.time {
+  flex: none;
+  padding: 6px 0;
+  font-size: 12px;
+  font-weight: 500;
+  color: #73555a;
+}
+
+.bubble {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.speaker {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.avatar {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #f3e9e1;
+}
+
+.speakerName,
+.lineText {
+  font-size: 12px;
+  font-weight: 500;
+  color: #191315;
+}
+
+.lineText {
+  align-self: stretch;
+}
+
+.generateRow {
+  flex: none;
+  display: flex;
+  justify-content: center;
+}
+
+.generate {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px;
+  border: 1px solid #ffffff1f;
+  border-radius: 6px;
+  background: linear-gradient(164.61deg, #08745b 0%, #157a5d 49.741%, #257d58 100%);
+  box-shadow:
+    0 0.711px 1.423px 0 #0a0d120d,
+    inset 0 0 0 0.711px #0a0d122e,
+    inset 0 -1.423px 0 0 #0a0d120d;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+}
+
+.at2 .generate {
+  animation: hpaGenerate 1.5s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+}
+
+@keyframes hpaGenerate {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.85);
+  }
+  22% {
+    opacity: 1;
+    transform: none;
+  }
+  62% {
+    transform: none;
+    filter: none;
+  }
+  70% {
+    transform: scale(0.96);
+    filter: brightness(0.9);
+  }
+  80%,
+  100% {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+/* summary view */
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+}
+
+.at3 .summary {
+  opacity: 1;
+  transition: opacity 0.3s ease 0.3s;
+}
+
+.note {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.noteTitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: #321f24;
+  white-space: nowrap;
+}
+
+.noteBody {
+  align-self: stretch;
+  font-size: 12px;
+  font-weight: 500;
+  color: #65474d;
+}
+
+.noteAgreed {
+  margin-top: 12px;
+}
+
+.noteOverview,
+.noteAgreed {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+.at3 .noteOverview,
+.at3 .noteAgreed {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.5s ease 0.55s,
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.55s;
+}
+
+.at3 .noteAgreed {
+  transition-delay: 1s;
+}
+
+/* The newest generated line is green while the notes are being written (Property 1=3). */
+.agreedFirst {
+  color: #08745b;
+}
+
+.at4 .agreedFirst {
+  color: #65474d;
+  transition: color 0.6s ease 0.2s;
+}
+
+.stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 18px;
+  padding: 2px 6px;
+  background: #fcfaf8;
+  border: 1px solid #e6dbd5;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #583840;
+  white-space: nowrap;
+}
+
+/* Second "Agreed" bullet follows the first without the note gap. */
+.noteAgreed > .collapse {
+  margin-top: -4px;
+}
+
+/* Sections that grow in (0fr -> 1fr). Spacing lives inside the clipped content (not as padding on
+ * .collapseInner), so a collapsed section takes no height. */
+.collapse {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+}
+
+.collapseInner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.noteAgreed .collapseInner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.collapseNext .note,
+.collapseOpen .note {
+  padding-top: 12px;
+}
+
+.collapseAnalysis .analysis {
+  margin-top: 6px;
+}
+
+.at4 .collapse {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transition:
+    grid-template-rows 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.45s ease;
+  transition-delay: 0.35s;
+}
+
+.at4 .collapseNext {
+  transition-delay: 0.65s;
+}
+
+.at4 .collapseOpen {
+  transition-delay: 0.95s;
+}
+
+.at4 .collapseAnalysis {
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 0.3s ease,
+    opacity 0.2s ease;
+  transition-delay: 0s;
+}
+
+.root[data-step="3"] .collapseAnalysis {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transition:
+    grid-template-rows 0.4s cubic-bezier(0.22, 1, 0.36, 1) 1.4s,
+    opacity 0.4s ease 1.4s;
+}
+
+.analysis {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  overflow: hidden;
+  background:
+    linear-gradient(176.41deg, #08745b1a 0%, #157a5d1a 49.741%, #257d581a 100%),
+    #fff;
+  font-size: 12px;
+  font-weight: 500;
+  color: #583840;
+  white-space: nowrap;
+}
+
+.analysis::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 25%, #ffffffc0 50%, transparent 75%);
+  transform: translateX(-100%);
+  animation: hpaShimmer 1.4s ease-in-out infinite;
+}
+
+.analysisIcon {
+  animation: hpaTwinkle 1.4s ease-in-out infinite;
+}
+
+@keyframes hpaShimmer {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes hpaTwinkle {
+  50% {
+    opacity: 0.45;
+    transform: scale(0.85) rotate(-12deg);
+  }
+}
+
+/* Entities: highlighted in step 5 (background sweeps in left to right) */
+.ent {
+  --hpa-ent: #17b26a;
+  display: inline-block;
+  padding: 0;
+  border-radius: 4px;
+  background-image: linear-gradient(var(--hpa-ent), var(--hpa-ent));
+  background-repeat: no-repeat;
+  background-size: 0% 100%;
+}
+
+.ent[data-ent="aoba"] {
+  --hpa-ent: #2e90fa;
+}
+
+.ent[data-ent="ns"] {
+  --hpa-ent: #08745b;
+}
+
+.at5 .ent {
+  padding: 2px 4px;
+  background-size: 100% 100%;
+  color: #fff;
+  transition:
+    padding 0.3s ease,
+    background-size 0.5s cubic-bezier(0.65, 0, 0.35, 1),
+    color 0.3s ease 0.15s;
+  transition-delay: 0.1s;
+}
+
+.at5 .ent[data-ent="ken"] {
+  transition-delay: 0.4s;
+}
+
+.at5 .ent[data-ent="ns"] {
+  transition-delay: 0.7s;
+}
+
+.at5 .ent[data-ent="tanaka"] {
+  transition-delay: 1s;
+}
+
+/* Step 6: the highlights have lifted out into the chips. */
+.at6 .ent {
+  padding: 0;
+  background-size: 0% 100%;
+  color: inherit;
+  transition:
+    padding 0.3s ease 0.15s,
+    background-size 0.3s ease 0.15s,
+    color 0.3s ease 0.15s;
+}
+
+/* ------------------------------------------------------------------ actions panel */
+
+.actions {
+  flex: none;
+  width: 0;
+  overflow: hidden;
+}
+
+.at4 .actions {
+  width: 210px;
+  transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.05s;
+}
+
+.actionsInner {
+  width: 210px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 8px 12.196px;
+  opacity: 0;
+  transform: translateX(24px);
+}
+
+.at4 .actionsInner {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.4s ease 0.1s,
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.05s;
+}
+
+.actionsTitle {
+  font-size: 12px;
+  line-height: 21.342px;
+  font-weight: 600;
+  color: #191315;
+}
+
+.card {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 0.762px solid #e6dbd5;
+  border-radius: 9.147px;
+  opacity: 0;
+  transform: translateX(18px);
+}
+
+.at4 .card {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.45s ease,
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: calc(0.35s + var(--i) * 0.2s);
+}
+
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 9.147px 9.147px 4.573px;
+}
+
+.cardTitle {
+  align-self: stretch;
+  font-size: 10px;
+  line-height: 15.244px;
+  font-weight: 600;
+  color: #191315;
+}
+
+.badges {
+  display: flex;
+  align-items: center;
+  gap: 6.098px;
+}
+
+.appBadge {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 16.769px;
+  height: 16.769px;
+  background: #fcfaf8;
+  border: 0.762px solid #e6dbd5;
+  border-radius: 4.573px;
+}
+
+.hubspot {
+  position: relative;
+  width: 13.72px;
+  height: 13.72px;
+}
+
+.hubspot img {
+  position: absolute;
+  left: 8.33%;
+  top: 8.33%;
+  width: 79.17%;
+  height: 82.39%;
+}
+
+.userBadge,
+.statusBadge {
+  flex: none;
+  display: flex;
+  align-items: center;
+  height: 16.769px;
+  border-radius: 4.573px;
+  font-size: 9.147px;
+  line-height: 13.72px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.userBadge {
+  gap: 3px;
+  padding: 1.524px 6.098px 1.524px 4.573px;
+  background: #fcfaf8;
+  border: 0.762px solid #e6dbd5;
+  color: #583840;
+}
+
+.userAvatar {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.statusBadge {
+  padding: 1.524px 6.098px;
+  background: #fffaeb;
+  border: 0.762px solid #fedf89;
+  color: #b54708;
+}
+
+.cardFoot {
+  display: flex;
+  justify-content: flex-end;
+  padding: 4px 9.147px 6px;
+}
+
+.review {
+  display: inline-flex;
+  padding: 5px 12.195px;
+  border: 1.524px solid #ffffff1f;
+  border-radius: 6.098px;
+  background: #08745b;
+  box-shadow:
+    0 0.762px 1.524px 0 #0a0d120d,
+    inset 0 0 0 0.762px #0a0d122e,
+    inset 0 -1.524px 0 0 #0a0d120d;
+  font-size: 10.671px;
+  line-height: 15.244px;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------------------------ floating chips (step 6) */
+
+.chip {
+  position: absolute;
+  z-index: 3;
+  top: 266.7px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #fff;
+  white-space: nowrap;
+  box-shadow:
+    0 12px 24px -6px #19131540,
+    0 4px 8px -2px #1913151f;
+  transform-origin: 0 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.chipAoba {
+  left: 175px;
+  background: #2e90fa;
+}
+
+.chipKen {
+  right: 175px;
+  background: #17b26a;
+}
+
+.chipNs {
+  left: 175px;
+  top: 368.6px;
+  background: #08745b;
+}
+
+.chipTanaka {
+  right: 175px;
+  top: 368.6px;
+  background: #17b26a;
+}
+
+.chipLabel {
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+.chipName {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+}
+
+.root[data-step="6"] .chip {
+  opacity: 1;
+}
+
+.root[data-step="6"] .chipLabel {
+  animation: hpaFadeIn 0.4s ease 0.55s both;
+}
+
+.root[data-step="7"] .chip {
+  opacity: 0;
+  scale: 0.92;
+  transition:
+    opacity 0.35s ease,
+    scale 0.35s ease;
+}
+
+@keyframes hpaFadeIn {
+  from {
+    opacity: 0;
+  }
+}
+
+/* ------------------------------------------------------------------ call widget */
+
+.call {
+  position: absolute;
+  z-index: 2;
+  left: calc(50% + 233.2px);
+  top: 372px;
+  width: 115px;
+  height: 204px;
+  translate: -50% 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 4px 8px;
+  background: #191315;
+  border-radius: 10px;
+  overflow: clip;
+  box-shadow:
+    0 190.103px 53.466px 0 #00000000,
+    0 121.785px 48.268px 0 #00000003,
+    0 68.318px 40.842px 0 #0000000d,
+    0 30.446px 30.446px 0 #00000017,
+    0 7.426px 16.337px 0 #0000001a;
+  transition:
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.2s,
+    opacity 0.45s ease 0.2s;
+}
+
+.at3 .call {
+  opacity: 0;
+  transform: translate(40px, 8px) scale(0.94);
+  transition:
+    transform 0.5s cubic-bezier(0.55, 0, 0.7, 0.4),
+    opacity 0.4s ease 0.05s;
+}
+
+.callFeeds {
+  flex: 1 1 0;
+  min-height: 0;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.feed {
+  position: relative;
+  flex: 1 1 0;
+  min-height: 0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Same crop as the original stills: cover, focused a little above centre (also applies to the poster). */
+.feedVideo {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% var(--hpa-feed-y, 22%);
+  background: #2a2023;
+  pointer-events: none;
+}
+
+.callControls {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 7.03px;
+}
+
+.callBtn {
+  display: grid;
+  place-items: center;
+  width: 20.792px;
+  height: 20.792px;
+  border-radius: 50%;
+  background: #4a2a33;
+}
+
+.callEnd {
+  background: #f04438;
+}
+
+/* ------------------------------------------------------------------ relationship graph (step 7) */
+
+.graph {
+  /* Positioned so its coordinates are stage coordinates (window padding box = stage 56,58). The
+   * header and board sit 22px higher than the Figma frame (no title bar); the board is 22px taller
+   * and its contents move up by half of that. */
+  position: absolute;
+  left: -56px;
+  top: -58px;
+  width: 650px;
+  height: 614px;
+  pointer-events: none;
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    opacity 0.45s ease,
+    visibility 0s linear 0.45s;
+}
+
+.at7 .graph {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.3s ease 0.1s;
+}
+
+.company,
+.board,
+.group,
+.node {
+  position: absolute;
+  opacity: 0;
+}
+
+.company {
+  left: 66px;
+  top: 71px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transform: translateY(6px);
+}
+
+.companyAvatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background: #2e90fa;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.companyText {
+  display: flex;
+  flex-direction: column;
+  margin-top: 4px;
+}
+
+.companyName {
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 600;
+  color: #191315;
+  white-space: nowrap;
+}
+
+.companyMeta {
+  display: flex;
+  align-items: center;
+  margin-top: 1px;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  color: #73555a;
+  white-space: nowrap;
+}
+
+.sep {
+  margin: 0 6px;
+  font-size: 8px;
+  color: #b8a3a6;
+}
+
+.board {
+  left: 66px;
+  top: 127px;
+  width: 519px;
+  height: 420px;
+  background: #f9f5f2;
+  border: 1px solid #e6dbd5;
+  border-radius: 8px;
+}
+
+.group,
+.node,
+.links {
+  margin-top: -11px;
+}
+
+.group {
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: 500;
+  color: #4a2a33;
+  white-space: nowrap;
+  transform: translateY(4px);
+}
+
+.groupPeople {
+  left: 112px;
+  top: 160.5px;
+}
+
+.groupOpp {
+  left: 211px;
+  top: 294.7px;
+}
+
+.groupProducts {
+  left: 94.6px;
+  top: 521.5px;
+}
+
+.links {
+  position: absolute;
+  z-index: 1; /* knots sit on the node edges, above the cards */
+  left: 0;
+  top: 0;
+  overflow: visible;
+}
+
+.draw {
+  fill: none;
+  stroke: #08745b;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+}
+
+.drawRed {
+  stroke: #fff;
+  stroke-width: 6;
+}
+
+.dashed {
+  fill: none;
+  stroke: #f04438;
+  stroke-width: 2;
+  stroke-dasharray: 4 3;
+}
+
+.knot {
+  fill: #08745b;
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scale(0);
+}
+
+.knotRed {
+  fill: #f04438;
+}
+
+.node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  background: #fff;
+  border: 1px solid #ede3dd;
+  border-radius: 8px;
+  box-shadow:
+    0 1px 3px 0 #0a0d121a,
+    0 1px 2px -1px #0a0d121a;
+  white-space: nowrap;
+  translate: -50% 0;
+  scale: 0.9;
+}
+
+.nodeTitle {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 600;
+  color: #191315;
+}
+
+.nodeSub {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  color: #583840;
+}
+
+.nodeTanaka {
+  left: 185px;
+  top: 186.7px;
+}
+
+.nodeSato {
+  left: 456px;
+  top: 186.7px;
+}
+
+.nodeOpp {
+  left: 325px;
+  top: 320.8px;
+  background: #ecf7f1;
+  border-color: #b4dcc9;
+}
+
+.nodeOpp .nodeTitle {
+  color: #08745b;
+}
+
+.nodeProduct {
+  left: 186.5px;
+  top: 456.3px;
+  min-width: 184px;
+  height: 54px;
+  background: #ecfdf3;
+  border-color: #abefc6;
+}
+
+.nodeVendor {
+  left: 459.7px;
+  top: 456.3px;
+}
+
+.nodeVendor .nodeSub {
+  color: #f04438;
+}
+
+/* graph build-up */
+.at7 .company,
+.at7 .board,
+.at7 .group {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.45s ease,
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: 0.2s;
+}
+
+.at7 .board {
+  transition-delay: 0.25s;
+}
+
+.at7 .group {
+  transition-delay: 0.5s;
+}
+
+.at7 .node {
+  opacity: 1;
+  scale: 1;
+  transition:
+    opacity 0.35s ease,
+    scale 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+  transition-delay: 0.4s;
+}
+
+.at7 .nodeSato {
+  transition-delay: 0.5s;
+}
+
+.at7 .nodeOpp {
+  transition-delay: 0.65s;
+}
+
+.at7 .nodeProduct {
+  transition-delay: 0.95s;
+}
+
+.at7 .nodeVendor {
+  transition-delay: 1.05s;
+}
+
+.at7 .draw {
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 0.55s cubic-bezier(0.65, 0, 0.35, 1) 0.95s;
+}
+
+.at7 .draw3 {
+  transition-delay: 1.35s;
+}
+
+.at7 .drawRed {
+  transition-duration: 0.75s;
+  transition-delay: 1.85s;
+}
+
+.at7 .knot {
+  transform: scale(1);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) 0.85s;
+}
+
+.at7 .knot3 {
+  transition-delay: 1.85s;
+}
+
+.at7 .knot4 {
+  transition-delay: 2.55s;
+}
+
+/* ------------------------------------------------------------------ frozen / reduced motion */
+
+.root[data-static] *,
+.root[data-static] *::before,
+.root[data-static] *::after {
+  transition-duration: 0s !important;
+  transition-delay: 0s !important;
+  animation-duration: 0s !important;
+  animation-delay: 0s !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .root *,
+  .root *::before,
+  .root *::after {
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+  }
+}

@@ -1,0 +1,539 @@
+/* "Why Neuron": gray-green surface, 80px top/bottom padding, 56px/60px between heading, table and
+ * MCP card. */
+.section {
+  position: relative;
+  padding: 80px 0;
+  background: var(--hp-surface);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.inner > :first-child {
+  margin-bottom: -2px;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Comparison table (1160×490) ---------- */
+
+/* Outer frame: 1px cool border on the surface colour; the header row shows the surface, the body
+ * rows are white and stop 2px above the bottom edge (level with the green panel's border). */
+.tableWrap {
+  position: relative;
+  padding: 0 0 2px;
+  background: var(--hp-surface);
+  border: 1px solid var(--hp-border-cool);
+  border-radius: 12px;
+}
+
+/* Green Neuron column: 487/1160 of the width, 2px green border, drawn behind the cells. */
+.panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 41.983%;
+  background: var(--hp-green-50);
+  border: 2px solid var(--hp-green);
+  border-radius: 12px;
+}
+
+.table {
+  position: relative;
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--hp-gray-950);
+  text-align: left;
+}
+
+.colLabel {
+  width: 19.828%; /* 230 / 1160 */
+}
+
+.colPulse {
+  width: 41.983%; /* 487 / 1160 */
+}
+
+.table th,
+.table td {
+  padding: 20px 24px;
+  vertical-align: middle;
+  text-align: left;
+  font-weight: 500;
+  word-break: break-word;
+}
+
+/* Left two columns: white body rows with cool dividers (none under the header). */
+.cellLabel,
+.cellWithout {
+  background: var(--hp-white);
+}
+
+.table tbody tr:not(:last-child) .cellLabel,
+.table tbody tr:not(:last-child) .cellWithout {
+  border-bottom: 1px solid var(--hp-border-cool);
+}
+
+.table thead th.headLabel {
+  font-weight: 500;
+  color: var(--hp-gray-950);
+}
+
+.table tbody tr:last-child .cellLabel {
+  border-bottom-left-radius: 11px;
+}
+
+.table th.cellLabel {
+  font-weight: 500;
+  color: var(--hp-gray-950);
+}
+
+/* The last row is as tall as the two-line rows. */
+@media (min-width: 901px) {
+  .table tbody tr:last-child > * {
+    padding-block: 32px;
+  }
+}
+
+/* Header cell with the four AI logos (Figma: 16px top padding, 8px gap to caption). */
+.table thead th.headWithout {
+  padding: 16px 12px;
+  text-align: center;
+}
+
+.aiLogos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 7.5px;
+  min-height: 27px;
+}
+
+.aiLogos img {
+  flex: none;
+  display: block;
+}
+
+/* The ChatGPT artwork sits in a 97px box in the design. */
+.aiLogos .aiChatgpt {
+  margin-inline: 4px 5px;
+}
+
+.aiSep {
+  flex: none;
+  width: 1px;
+  height: 14px;
+  background: #c4b2af;
+}
+
+.headCaption {
+  display: block;
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--hp-gray-800);
+}
+
+/* Neuron column cells sit inside the 2px panel border: 24px + 2px inset. */
+.table .headPulse,
+.table .cellPulse {
+  padding: 20px 26px;
+  color: var(--hp-gray-950);
+  background:
+    linear-gradient(#c2e2d3, #c2e2d3) bottom center / calc(100% - 4px) 1px no-repeat;
+}
+
+/* A hairline under the panel's top border, as in the design. */
+.table thead th.headPulse {
+  background:
+    linear-gradient(#c2e2d3, #c2e2d3) top 2px center / calc(100% - 4px) 1px no-repeat,
+    linear-gradient(#c2e2d3, #c2e2d3) bottom center / calc(100% - 4px) 1px no-repeat;
+}
+
+.table tbody tr:last-child .cellPulse {
+  background: none;
+}
+
+.table thead th.headPulse {
+  padding: 20px 26px 13px;
+  text-align: center;
+}
+
+.neuronLogo {
+  display: block;
+  margin-inline: auto;
+}
+
+.headPulseCaption {
+  display: block;
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--hp-gray-800);
+}
+
+.pulseInner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-weight: 600;
+}
+
+.star {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  padding: 1px;
+}
+
+/* ---------- MCP card (1160×268) ---------- */
+
+.mcpCard {
+  display: grid;
+  grid-template-columns: minmax(0, 688fr) minmax(0, 470fr);
+  align-items: stretch;
+  min-height: 268px;
+  background: var(--hp-white);
+  border: 1px solid var(--hp-border-cool);
+  border-radius: 16px;
+}
+
+.mcpText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  padding: 32px;
+  max-width: 641px;
+}
+
+:global(.hp) .mcpTitle {
+  --hp-heading-weight: 600;
+  margin: 0;
+  font-family: inherit;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 32px;
+  letter-spacing: 0;
+  color: var(--hp-gray-950);
+}
+
+.mcpBody {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--hp-gray-800);
+  text-wrap: pretty;
+}
+
+.mcpBody strong {
+  font-weight: 600;
+  color: var(--hp-gray-950);
+}
+
+.mcpVisual {
+  display: flex;
+  padding: 8px;
+}
+
+.diagram {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 22px;
+  background: var(--hp-surface);
+  border-radius: 12px;
+}
+
+.aiStack {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 25px;
+  padding: 16px;
+  background: var(--hp-white);
+  border: 1px solid var(--hp-border-cool);
+  border-radius: 12px;
+}
+
+/* Dashed connectors: 43–44px long with a dot at the outer end; the dashes drift
+ * from the AI tools towards Neuron while the diagram is on screen. */
+.connector {
+  --dash: #73555a;
+  position: relative;
+  flex: none;
+  width: 44px;
+  height: 6px;
+  background-image: linear-gradient(90deg, var(--dash) 0 4px, transparent 4px 8px);
+  background-size: 8px 1px;
+  background-repeat: repeat-x;
+  background-position: 0 50%;
+}
+
+.connector::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  border-radius: 50%;
+  background: var(--dash);
+}
+
+.connectorIn::before {
+  left: -2px;
+}
+
+.connectorOut::before {
+  right: -2px;
+}
+
+.diagram[data-active="true"] .connector {
+  animation: whyPulseDash 0.8s linear infinite;
+}
+
+@keyframes whyPulseDash {
+  to {
+    background-position: 8px 50%;
+  }
+}
+
+.aiStack img {
+  display: block;
+}
+
+.aiStack .stackChatgpt {
+  margin: 3.7px 0 0 0.5px;
+}
+
+.aiStack .stackGemini {
+  margin-top: 3px;
+}
+
+.hex {
+  position: relative;
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 73px;
+  margin-inline: 2px;
+}
+
+.hex svg {
+  position: absolute;
+  inset: 0;
+}
+
+.hexLabel {
+  position: relative;
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 600;
+  color: var(--hp-white);
+}
+
+.pulseBox {
+  display: flex;
+  flex: none;
+  padding: 13px 13px 13px 13px;
+  background: var(--hp-white);
+  border: 1px solid var(--hp-border-cool);
+  border-radius: 10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .diagram[data-active="true"] .connector {
+    animation: none;
+  }
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 1240px) {
+  .mcpCard {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}
+
+/* ---------- Stacked cards: one card per workflow row ---------- */
+
+@media (max-width: 900px) {
+  .panel,
+  .table thead,
+  .table colgroup {
+    display: none;
+  }
+
+  .tableWrap {
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .table,
+  .table tbody,
+  .table tr,
+  .table th,
+  .table td {
+    display: block;
+    width: 100%;
+  }
+
+  .table tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .table tr {
+    overflow: hidden;
+    border: 1px solid var(--hp-border-cool);
+    border-radius: 12px;
+    background: var(--hp-white);
+  }
+
+  .table th.cellLabel {
+    padding: 14px 20px;
+    border: 0;
+    border-radius: 0;
+    background: var(--hp-surface);
+    font-weight: 600;
+    color: var(--hp-gray-950);
+  }
+
+  .table tbody tr:last-child .cellLabel {
+    border-radius: 0;
+  }
+
+  .table td.cellWithout {
+    padding: 14px 20px 16px;
+    border: 0;
+    border-top: 1px solid var(--hp-border-cool);
+  }
+
+  .cellWithout::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 2px;
+    font-size: 13px;
+    line-height: 18px;
+    font-weight: 600;
+    color: var(--hp-gray-800);
+  }
+
+  .table .cellPulse,
+  .table tbody tr:last-child .cellPulse {
+    padding: 16px 20px;
+    border-top: 1px solid #c2e2d3;
+    background: var(--hp-green-50);
+  }
+
+  .pulseInner {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .star {
+    margin-top: 2px;
+  }
+
+  .mcpCard {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mcpText {
+    max-width: none;
+    padding: 28px 24px 8px;
+  }
+}
+
+@media (max-width: 720px) {
+  .mcpText {
+    padding: 24px 20px 4px;
+  }
+
+  :global(.hp) .mcpTitle {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  /* Diagram turns vertical so nothing overflows at 375px. */
+  .diagram {
+    flex-direction: column;
+    padding: 20px 16px;
+  }
+
+  .aiStack {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 16px;
+    padding: 14px 16px;
+  }
+
+  .connector {
+    width: 6px;
+    height: 32px;
+    background-image: linear-gradient(180deg, var(--dash) 0 4px, transparent 4px 8px);
+    background-size: 1px 8px;
+    background-repeat: repeat-y;
+    background-position: 50% 0;
+  }
+
+  .connector::before {
+    top: auto;
+    left: 50%;
+    right: auto;
+    margin-top: 0;
+    margin-left: -3px;
+  }
+
+  .connectorIn::before {
+    top: -2px;
+  }
+
+  .connectorOut::before {
+    bottom: -2px;
+  }
+
+  .diagram[data-active="true"] .connector {
+    animation-name: whyPulseDashY;
+  }
+
+  .hex {
+    margin: 2px 0;
+  }
+}
+
+@keyframes whyPulseDashY {
+  to {
+    background-position: 50% 8px;
+  }
+}

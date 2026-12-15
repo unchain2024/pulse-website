@@ -1,0 +1,616 @@
+/* Product panel beside a scenario step (design: 690×291 frame, 640×251 white card). */
+
+.frame {
+  padding: 20px 25px;
+  border-radius: 17px;
+  background: linear-gradient(137deg, #eef7f2 0%, #f7f9f6 100%);
+  min-width: 0;
+}
+
+.card {
+  min-height: 251px;
+  overflow: hidden;
+  border: 1px solid #d7e6de;
+  border-radius: 12px;
+  background: var(--hp-white);
+  box-shadow: 0 4px 14px -4px rgba(18, 60, 42, 0.08);
+}
+
+/* ---------- Header ---------- */
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 8px 18px;
+  border-bottom: 1px solid #d9e7e1;
+}
+
+.titleSep {
+  margin: 0 0.4em;
+}
+
+.title {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 24px;
+  color: var(--hp-ink);
+}
+
+.sparkle {
+  flex: none;
+  width: 17px;
+  height: 17px;
+  color: var(--hp-green);
+}
+
+.meta {
+  flex: none;
+  font-size: 13px;
+  line-height: 20px;
+  color: #475851;
+}
+
+.headBadge {
+  flex: none;
+}
+
+/* ---------- Badges & chips ---------- */
+
+.badge {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  height: 24px;
+  padding: 0 9px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+  white-space: nowrap;
+}
+
+.warn {
+  background: #fff1e0;
+  color: #a64a10;
+}
+
+.ok {
+  background: #ecf7f1;
+  color: var(--hp-green);
+}
+
+.solid {
+  background: var(--hp-green);
+  color: var(--hp-white);
+}
+
+.neutral {
+  background: #f2f4f3;
+  color: #475851;
+}
+
+.source {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 24px;
+  padding: 0 9px 0 8px;
+  border-radius: 6px;
+  background: #ecf7f1;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--hp-green);
+  white-space: nowrap;
+}
+
+.sourceIcon {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  color: #73555a;
+}
+
+.avatar {
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* ---------- Table ---------- */
+
+.tableScroll {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  text-align: left;
+}
+
+.table thead th {
+  height: 32px;
+  padding: 0 0 0 18px;
+  background: #f5f9f7;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #475851;
+  vertical-align: middle;
+}
+
+.table thead th:nth-child(1) {
+  width: 25.4%;
+}
+
+.table thead th:nth-child(3) {
+  width: 23.2%;
+}
+
+/* Row rules stop 18px short of the card edges, so they are drawn as backgrounds. */
+.table tbody th,
+.table tbody td {
+  padding: 9px 0 8px 18px;
+  font-weight: 400;
+  vertical-align: middle;
+  background: linear-gradient(#d9e7e1, #d9e7e1) 0 0 / 100% 1px no-repeat;
+}
+
+.table tbody th {
+  background-position: 18px 0;
+}
+
+.table tbody td:last-child {
+  padding-right: 18px;
+  background-size: calc(100% - 18px) 1px;
+}
+
+.table tbody tr:first-child th,
+.table tbody tr:first-child td {
+  background: none;
+}
+
+.table tbody td {
+  font-size: 14px;
+  line-height: 19px;
+  color: var(--hp-ink);
+}
+
+.rowName {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: var(--hp-ink);
+}
+
+.rowSub {
+  display: block;
+  font-size: 12px;
+  line-height: 18px;
+  color: #596c65;
+}
+
+/* ---------- Timeline ---------- */
+
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 14px 18px 18px 26px;
+}
+
+.tlItem {
+  position: relative;
+  display: grid;
+  grid-template-columns: 69px minmax(0, 1fr);
+  padding-left: 28px;
+}
+
+/* Rail between the dots. */
+.tlItem::before {
+  content: "";
+  position: absolute;
+  top: 12px;
+  bottom: -22px;
+  left: 7px;
+  width: 2px;
+  background: #c0ded1;
+}
+
+.tlItem:last-child::before {
+  bottom: auto;
+  height: 16px;
+}
+
+.tlDot {
+  position: absolute;
+  top: 3px;
+  left: 2px;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--hp-white);
+  border-radius: 50%;
+  background: var(--hp-green);
+}
+
+.tlHighlight .tlDot {
+  background: #e78437;
+}
+
+.tlDate {
+  font-size: 13px;
+  line-height: 20px;
+  color: #596c65;
+  white-space: nowrap;
+}
+
+.tlText {
+  min-width: 0;
+}
+
+.tlTitle {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  color: var(--hp-ink);
+}
+
+.tlHighlight .tlTitle {
+  color: #a64a10;
+}
+
+.tlBody {
+  margin-top: 2px;
+  font-size: 14px;
+  line-height: 21px;
+  color: #475851;
+}
+
+/* ---------- Email ---------- */
+
+.email {
+  padding: 12px 19px 20px;
+}
+
+.emailHead {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+  row-gap: 7px;
+  align-items: center;
+  margin: 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #d9e7e1;
+}
+
+.emailHead dt {
+  font-size: 13px;
+  line-height: 20px;
+  color: #596c65;
+}
+
+.emailHead dd {
+  margin: 0;
+  min-width: 0;
+}
+
+.emailTo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 8px;
+  font-size: 14px;
+  line-height: 24px;
+  color: var(--hp-ink);
+}
+
+.emailTo .avatar {
+  margin-right: 2px;
+}
+
+.emailDot {
+  color: #475851;
+}
+
+.emailSubject {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22px;
+  color: var(--hp-ink);
+}
+
+.emailBody {
+  max-width: 590px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding-top: 14px;
+  font-size: 14px;
+  line-height: 21.5px;
+  color: var(--hp-ink);
+}
+
+/* ---------- Checklist / tree rows ---------- */
+
+.list,
+.tree {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 18px 18px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 8px 10px 8px 14px;
+  border: 1px solid #e5ede9;
+  border-radius: 8px;
+  background: #f9fbfa;
+}
+
+.rowPrimary {
+  border-color: #bddfce;
+  background: #ecf7f1;
+}
+
+.rowMain {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.rowText {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--hp-ink);
+}
+
+.rowPrimary .rowText {
+  color: var(--hp-green);
+  font-weight: 600;
+}
+
+.rowDetail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 10px;
+  margin-top: 2px;
+  font-size: 12px;
+  line-height: 18px;
+  color: #596c65;
+}
+
+.owner {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #475851;
+}
+
+.treeChildren {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-left: 32px;
+}
+
+/* Elbow connectors from the root row to each child. */
+.treeChild {
+  position: relative;
+}
+
+.treeChild::before,
+.treeChild::after {
+  content: "";
+  position: absolute;
+  left: -19px;
+  background: #9acbb9;
+}
+
+/* horizontal arm */
+.treeChild::before {
+  top: calc(50% - 1px);
+  width: 18px;
+  height: 2px;
+}
+
+/* vertical rail: from the row above down to this row (to its middle for the last one) */
+.treeChild::after {
+  top: -10px;
+  bottom: -1px;
+  width: 2px;
+}
+
+.treeChild:last-child::after {
+  bottom: calc(50% - 1px);
+}
+
+/* ---------- Bars ---------- */
+
+.bars {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 20px 18px 22px;
+}
+
+.barLine {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.barLabel {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--hp-ink);
+}
+
+.barValue {
+  flex: none;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 20px;
+  color: var(--hp-green);
+}
+
+.barTrack {
+  display: block;
+  height: 6px;
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: #edf2ef;
+}
+
+.barFill {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: #7fc3a5;
+}
+
+.barHighlight .barFill {
+  background: var(--hp-green);
+}
+
+.barDetail {
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 18px;
+  color: #596c65;
+}
+
+/* ---------- Brief ---------- */
+
+.brief {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 6px 18px 10px;
+}
+
+.briefRow {
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  gap: 16px;
+  padding: 11px 0;
+  border-top: 1px solid #e5ede9;
+  background: none;
+}
+
+.briefRow:first-child {
+  border-top: 0;
+}
+
+.briefRow dt {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 21px;
+  color: #596c65;
+}
+
+.briefRow dd {
+  margin: 0;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--hp-ink);
+}
+
+.briefRow.warn dt,
+.briefRow.warn dd {
+  background: none;
+  color: #a64a10;
+}
+
+.briefRow.ok dt,
+.briefRow.ok dd,
+.briefRow.solid dt,
+.briefRow.solid dd {
+  background: none;
+  color: var(--hp-green);
+  font-weight: 600;
+}
+
+.briefRow.neutral {
+  background: none;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 560px) {
+  .frame {
+    padding: 12px;
+    border-radius: 14px;
+  }
+
+  .card {
+    min-height: 0;
+  }
+
+  .head {
+    flex-wrap: wrap;
+    padding: 10px 14px;
+  }
+
+  .title {
+    font-size: 16px;
+  }
+
+  .timeline {
+    padding: 14px 14px 16px 16px;
+  }
+
+  .tlItem {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tlDate {
+    font-size: 13px;
+  }
+
+  .email {
+    padding: 10px 14px 16px;
+  }
+
+  .emailHead {
+    grid-template-columns: 64px minmax(0, 1fr);
+  }
+
+  .list,
+  .tree,
+  .bars {
+    padding: 14px;
+  }
+
+  .row {
+    flex-wrap: wrap;
+  }
+
+  .brief {
+    padding: 4px 14px 8px;
+  }
+
+  .briefRow {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+}

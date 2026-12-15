@@ -1,0 +1,157 @@
+/* "Ontology" section. */
+
+:global(.hp) .section {
+  padding: 80px 0;
+  margin: 0;
+  background: var(--hp-surface);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+.panelWrap,
+.faqWrap {
+  width: 100%;
+}
+
+:global(.hp) h2.title {
+  text-wrap: balance;
+}
+
+/* ---------- FAQ disclosure card (23538:140990) ---------- */
+
+.faq {
+  width: 100%;
+  padding: 10px 20px 10px 18px;
+  border: 1px solid #d9e7e1;
+  border-radius: 12px;
+  background: var(--hp-white);
+}
+
+:global(.hp) .faqHeading {
+  margin: 0;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  letter-spacing: -0.2px;
+}
+
+:global(.hp) .faqToggle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: none;
+  color: #101417;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.faqToggle:focus-visible {
+  outline: 2px solid var(--hp-green);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.faqIcon {
+  display: flex;
+  flex: none;
+  align-items: center;
+  padding: 6px;
+  border-radius: 100px;
+  background: var(--hp-green-50);
+}
+
+.faqIcon img {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.faqQuestion {
+  flex: 1 0 0;
+  min-width: 1px;
+  word-break: break-word;
+}
+
+.faqChevron {
+  display: block;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  transform: rotate(180deg);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faqOpen .faqChevron {
+  transform: none;
+}
+
+/* Height animation: grid row 0fr ↔ 1fr. */
+.faqPanel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faqOpen .faqPanel {
+  grid-template-rows: 1fr;
+}
+
+.faqPanelInner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.faqBody {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 0 14px 2px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #475851;
+  word-break: break-word;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.faqOpen .faqBody {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faqChevron,
+  .faqPanel,
+  .faqBody {
+    transition: none;
+  }
+}
+
+@media (max-width: 720px) {
+  :global(.hp) .section {
+    padding: 64px 0;
+  }
+
+  .inner {
+    gap: 32px;
+  }
+
+  .faq {
+    padding: 16px;
+  }
+
+  :global(.hp) .faqHeading {
+    font-size: 18px;
+    line-height: 28px;
+  }
+}

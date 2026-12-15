@@ -1,4 +1,4 @@
-import { PulseMark } from "./PulseMark";
+import { PulseLogo } from "./PulseMark";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { useTranslations, useLocale } from "next-intl";
@@ -11,8 +11,7 @@ export function Navbar() {
     <header className="nav">
       <div className="wrap">
         <Link className="logo pulse-logo" href={`/${locale}`} aria-label={t("pulseUnchain")}>
-          <PulseMark/>
-          {t("pulse")}
+          <PulseLogo />
         </Link>
         <nav className="pill-nav" aria-label={t("mainNavigation")}>
           <details className="nav-drop">

@@ -1,0 +1,120 @@
+/* Homepage (Figma "Pulse -> Neuron" final design).
+ *
+ * Everything on this page lives under one root element that carries both this
+ * module's .root class and the plain global class `hp`. The ported prototype
+ * layers (src/styles) style bare elements and `.lang-ja h1/h2/h3` at specificity
+ * (0,1,1); any rule here that styles a heading must be written as
+ * `:global(.hp) .yourClass` (0,2,0) so it wins regardless of load order.
+ */
+
+.root {
+  /* Warm gray scale from the Figma file */
+  --hp-white: #ffffff;
+  --hp-gray-25: #fcfaf8;
+  --hp-gray-50: #f9f5f2;
+  --hp-gray-100: #f3e9e1;
+  --hp-gray-200: #e6dbd5;
+  --hp-gray-500: #73555a;
+  --hp-gray-600: #65474d;
+  --hp-gray-700: #583840;
+  --hp-gray-800: #4a2a33;
+  --hp-gray-950: #191315;
+
+  /* Pulse green */
+  --hp-green: #08745b;
+  --hp-green-50: #ecf7f1;
+  --hp-error: #f04438;
+
+  /* Neuron redesign: cool ink, gray-green surfaces */
+  --hp-ink: #0a0d12;
+  --hp-text-2: #4a5259;
+  --hp-border-cool: #dce8e2;
+  --hp-surface: #f5f8f7;
+  --hp-panel: #f4f8f6;
+  --hp-eyebrow: #1a5e45;
+
+  /* Shared effects */
+  --hp-shadow-xs: 0 1px 2px 0 #0a0d120d;
+  --hp-shadow-skeuo: inset 0 0 0 1px #0a0d122e, inset 0 -2px 0 0 #0a0d120d;
+  --hp-eyebrow-gradient: linear-gradient(178.3deg, #08745b 0%, #157a5d 49.741%, #257d58 100%);
+
+  --hp-max: 1160px;
+  --hp-gutter: 140px;
+
+  position: relative;
+  display: block;
+  background: var(--hp-white);
+  color: var(--hp-gray-950);
+  font-family: var(--hp-font-inter), "Inter", "Noto Sans JP", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-feature-settings: normal;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+:global(.lang-ja) .root {
+  font-family: var(--hp-font-inter), "Inter", "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  font-feature-settings: "palt";
+  line-break: strict;
+}
+
+/* Japanese: break lines between phrases (Chromium), never inside a word like フォロー|アップ.
+ * Wins over component-level `word-break: break-word` copied from Figma. */
+:global(.lang-ja) .root :is(h1, h2, h3, h4, p, li, span, a, dd, dt, td, th, summary, button) {
+  word-break: auto-phrase;
+  overflow-wrap: break-word;
+}
+
+:where(.root) :where(*, *::before, *::after) {
+  box-sizing: border-box;
+}
+
+:where(.root) :where(p, ul, ol, figure, blockquote, dl, dd) {
+  margin: 0;
+}
+
+:where(.root) :where(ul, ol) {
+  padding: 0;
+  list-style: none;
+}
+
+:where(.root) :where(img, svg) {
+  display: block;
+  max-width: none;
+}
+
+:where(.root) :where(a) {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* The prototype layers force `font-family:var(--sans)!important; font-weight:700!important`
+ * on every h1–h4 (and .lang-ja h1–h3). Undo that inside the homepage. Headings are semibold
+ * (600) in this design; a heading that needs another weight sets `--hp-heading-weight`. */
+.root.root :is(h1, h2, h3, h4, h5, h6) {
+  font-family: inherit !important;
+  font-weight: var(--hp-heading-weight, 600) !important;
+}
+
+/* Section anchors clear the sticky header. */
+:where(.root) :where([id]) {
+  scroll-margin-top: 80px;
+}
+
+@media (max-width: 1240px) {
+  .root {
+    --hp-gutter: 48px;
+  }
+}
+
+@media (max-width: 720px) {
+  .root {
+    --hp-gutter: 20px;
+  }
+}
+
+/* Site-wide header/footer wrapper (SiteChromeParts.tsx): tokens and font only, no box. */
+.root.chrome {
+  display: contents;
+}

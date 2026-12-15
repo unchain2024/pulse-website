@@ -1,0 +1,215 @@
+/* Hero content row: 1440×614 below the 68px header.
+ * Left "Content" 754 wide (title box starts 150px down, 32px above the buttons).
+ * Right "Hero / Illustration" 650×614. */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+  background: var(--hp-white);
+}
+
+/* Soft green gradient towards the bottom right (1443×685 rect at (-3, 0) of the page, so it
+ * starts 68px above this section, under the header). */
+.bg {
+  position: absolute;
+  top: -68px;
+  left: -3px;
+  width: calc(100% * 1.21879);
+  min-width: 1755px;
+  height: 1105.37px;
+  background: url("/assets/home/hero-bg.svg") no-repeat 0 0 / 100% 100%;
+  pointer-events: none;
+}
+
+.inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 754fr) minmax(0, 650fr);
+  align-items: start;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-right: 36px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  min-width: 0;
+  min-height: 614px;
+  padding: 152px 40px 120px 140px;
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  word-break: break-word;
+}
+
+:global(.hp) .title {
+  --hp-heading-weight: 500;
+  margin: 0;
+  font-family: inherit;
+  font-size: 50px;
+  font-weight: 500;
+  line-height: 56px;
+  letter-spacing: -1px;
+  color: var(--hp-ink);
+  text-wrap: balance;
+}
+
+:global(.lang-ja) :global(.hp) .title {
+  letter-spacing: 0;
+  line-height: 1.32;
+}
+
+:global(.hp) .lead {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--hp-text-2);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.visual {
+  position: relative;
+  min-width: 0;
+}
+
+/* Entrance for the copy */
+.copy,
+.actions {
+  animation: hpHeroIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.actions {
+  animation-delay: 0.12s;
+}
+
+.visual {
+  animation: hpHeroIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+}
+
+@keyframes hpHeroIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .copy,
+  .actions,
+  .visual {
+    animation: none;
+  }
+}
+
+@media (max-width: 1240px) {
+  .content {
+    padding: 96px 40px 96px var(--hp-gutter);
+  }
+
+  .inner {
+    padding-right: 24px;
+  }
+
+  :global(.hp) .title {
+    font-size: 42px;
+    line-height: 52px;
+    letter-spacing: -0.84px;
+  }
+}
+
+@media (max-width: 1024px) {
+  /* The stacked hero is taller than the 685px desktop gradient: let a CSS gradient of the same
+   * colours cover the whole section instead. */
+  .bg {
+    inset: -68px 0 0;
+    width: auto;
+    min-width: 0;
+    height: auto;
+    background: linear-gradient(
+      160deg,
+      #ffffff00 42%,
+      #b9dece99 78%,
+      #08745bb3 100%
+    );
+  }
+
+  .inner {
+    grid-template-columns: minmax(0, 1fr);
+    padding-right: 0;
+  }
+
+  .content {
+    align-items: center;
+    min-height: 0;
+    padding: 72px var(--hp-gutter) 40px;
+    text-align: center;
+  }
+
+  .copy {
+    align-items: center;
+    max-width: 640px;
+  }
+
+  .actions {
+    align-items: center;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  /* Leave room on the right for the call widget, which hangs outside the window. */
+  .visual {
+    width: min(650px, calc(100% - var(--hp-gutter)));
+    margin: 0 auto 48px;
+    padding-right: 6%;
+  }
+}
+
+@media (max-width: 720px) {
+  :global(.hp) .title {
+    font-size: 34px;
+    line-height: 42px;
+    letter-spacing: -0.68px;
+  }
+
+  .content {
+    padding-top: 48px;
+  }
+
+  .buttons {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .visual {
+    width: calc(100% - 8px);
+    padding-right: 10%;
+    margin-bottom: 32px;
+  }
+}
