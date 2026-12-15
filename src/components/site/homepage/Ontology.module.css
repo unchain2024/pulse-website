@@ -22,14 +22,6 @@
   text-wrap: wrap;
 }
 
-/* Figma 23538:140989: empty Gray/100 panel, 1160 × 455, radius 12. */
-.panel {
-  width: 100%;
-  aspect-ratio: 1160 / 455;
-  border-radius: 12px;
-  background: var(--hp-gray-100);
-}
-
 /* ---------- FAQ disclosure card (23538:140990) ---------- */
 
 .faq {

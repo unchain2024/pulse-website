@@ -1,5 +1,6 @@
 import { useTranslations } from "next-intl";
 
+import { OntologyDiagram } from "./OntologyDiagram";
 import { OntologyFaq } from "./OntologyFaq";
 import { Reveal } from "./Reveal";
 import { Container, SectionHeading, richTags } from "./ui";
@@ -22,9 +23,8 @@ export function Ontology() {
           />
         </Reveal>
 
-        {/* Figma 23538:140989: an empty panel in the design (no content yet). */}
         <Reveal delay={80} className={s.panelWrap}>
-          <div className={s.panel} aria-hidden="true" />
+          <OntologyDiagram />
         </Reveal>
 
         <Reveal delay={120} className={s.faqWrap}>
