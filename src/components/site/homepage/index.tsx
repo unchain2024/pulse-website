@@ -20,8 +20,8 @@ export function HomePage() {
       <Header />
       <Hero />
       <Problems />
-      <Features />
       <Ontology />
+      <Features />
       <Solutions />
       <CtaBand />
       <WhyPulse />
